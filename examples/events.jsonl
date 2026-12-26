@@ -1,0 +1,12 @@
+{"run_id": "sample01", "t_ms": 0, "event": "policy", "group": "G2", "generation": 0, "p_id": "P1", "e_id": "E1", "paths": ["skills/spatial/P1/SKILL.md", "skills/resource/E1/SKILL.md"]}
+{"run_id": "sample01", "t_ms": 16, "event": "frame", "frame_id": 0, "image": "frame-0000.png", "size": [480, 400], "view": "battle"}
+{"run_id": "sample01", "t_ms": 23, "event": "state", "frame_id": 0, "cost": 24, "cards": [{"name": "芬", "available": true, "center": [55, 365], "cost": 9}, {"name": "克洛丝", "available": true, "center": [155, 365], "cost": 12}], "occupied": [], "calib_id": "demo-v1", "phase": "battle", "life": 3, "kills": 0}
+{"run_id": "sample01", "t_ms": 24, "event": "action", "action_id": "a001", "frame_id": 0, "type": "deploy", "operator": "芬", "tile": [2, 2], "direction": "left"}
+{"run_id": "sample01", "t_ms": 27, "event": "frame", "frame_id": 1, "image": "frame-0001.png", "size": [480, 400], "view": "battle"}
+{"run_id": "sample01", "t_ms": 40, "event": "state", "frame_id": 1, "cost": 15, "cards": [{"name": "克洛丝", "available": true, "center": [155, 365], "cost": 12}], "occupied": [[2, 2]], "calib_id": "demo-v1", "phase": "battle", "life": 3, "kills": 1}
+{"run_id": "sample01", "t_ms": 40, "event": "receipt", "action_id": "a001", "after_frame": 1, "status": "ok", "reason": "demo_marker_visible"}
+{"run_id": "sample01", "t_ms": 40, "event": "action", "action_id": "a002", "frame_id": 1, "type": "deploy", "operator": "克洛丝", "tile": [4, 3], "direction": "left"}
+{"run_id": "sample01", "t_ms": 43, "event": "frame", "frame_id": 2, "image": "frame-0002.png", "size": [480, 400], "view": "settlement"}
+{"run_id": "sample01", "t_ms": 52, "event": "state", "frame_id": 2, "cost": 6, "cards": [], "occupied": [[2, 2], [4, 3]], "calib_id": "demo-v1", "phase": "win", "life": 3, "kills": 2}
+{"run_id": "sample01", "t_ms": 52, "event": "receipt", "action_id": "a002", "after_frame": 2, "status": "ok", "reason": "demo_marker_visible"}
+{"run_id": "sample01", "t_ms": 53, "event": "result", "group": "G2", "stage": "demo-board", "p_id": "P1", "e_id": "E1", "outcome": "win", "life": 3, "kills": 2, "manual": false, "log": "events.jsonl", "mode": "demo"}

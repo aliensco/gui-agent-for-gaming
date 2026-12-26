@@ -1,0 +1,10 @@
+# 仅离线联调，使用本地生成的测试图，不访问游戏和网络。
+model: deepseek-flash
+max_actions: 6
+stage: demo-board
+groups:
+  G0: {generation: 0, p_id: null, e_id: null}
+  G1: {generation: 0, p_id: null, e_id: null}
+  G2: {generation: 0, p_id: P1, e_id: E1}
+  # 仅示例，真正评测前由 D 替换为已冻结的版本
+  G3: {generation: 1, p_id: P2, e_id: E2}
