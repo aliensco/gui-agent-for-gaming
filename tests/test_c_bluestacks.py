@@ -134,6 +134,7 @@ class MacTests(unittest.TestCase):
                         gui.request(dict(bad, frame=1))
                 action = dict(op="drag", frame=1, point=[0, 0], end=[480, 270], ms=300)
                 result = gui.request(action)
+                self.assertEqual(result["visual_feedback"], "unchanged")
                 self.assertGreater(result["frame"], result["after"])
                 self.assertTrue(Path(result["image"]).exists())
                 with self.assertRaises(ValueError):
@@ -147,3 +148,14 @@ class MacTests(unittest.TestCase):
                 self.assertEqual(mouse.return_value.gesture.call_count, 1)
             finally:
                 rec.video.release()
+
+    def test_empty_player_overlay_only(self):
+        from environment.bluestacks.capture import transparent_overlay
+
+        layer = dict(kCGWindowOwnerPID=123, kCGWindowLayer=3)
+        with patch("environment.bluestacks.capture.empty_pixels", return_value=True) as check:
+            self.assertFalse(transparent_overlay(layer, (0, 0, 1, 1), 999))
+            check.assert_not_called()
+            self.assertTrue(transparent_overlay(layer, (0, 0, 1, 1), 123))
+            check.return_value = False
+            self.assertFalse(transparent_overlay(layer, (0, 0, 1, 1), 123))

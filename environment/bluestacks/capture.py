@@ -32,12 +32,22 @@ def desktop(rect, size, point):
     return (x + u * w / size[0], y + v * h / size[1])
 
 
-def transparent_dock(win, rect):
+def transparent_overlay(win, rect, player_pid):
+    """Ignore only verified empty Dock or BlueStacks control layers."""
+    player_layer = win["kCGWindowOwnerPID"] == player_pid and win["kCGWindowLayer"] == 3
+    if not player_layer and not is_dock(win):
+        return False
+    return empty_pixels(win, rect)
+
+
+def is_dock(win):
     if win["kCGWindowLayer"] != 20 or win.get("kCGWindowName") != "Dock":
         return False
     app = NSRunningApplication.runningApplicationWithProcessIdentifier_(win["kCGWindowOwnerPID"])
-    if not app or app.bundleIdentifier() != "com.apple.dock":
-        return False
+    return bool(app and app.bundleIdentifier() == "com.apple.dock")
+
+
+def empty_pixels(win, rect):
     x, y, w, h = rect
     img = q.CGWindowListCreateImage(
         ((x, y), (w, h)),
@@ -86,7 +96,7 @@ class Window:
                 and a + c > x
                 and b + d > y
             ):
-                if not transparent_dock(win, self.rect):
+                if not transparent_overlay(win, self.rect, pid):
                     raise RuntimeError("obstructed")
         raise RuntimeError("window missing")
 

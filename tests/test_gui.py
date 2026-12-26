@@ -153,6 +153,7 @@ class GuiLoopTests(unittest.TestCase):
         self.assertEqual(play(self.gui, self.client), "result")
         self.assertEqual([c["frame"] for c in self.contexts], [1, 3, 5, 7])
         self.assertEqual(self.contexts[1]["pending"]["op"], "drag")
+        self.assertEqual(self.contexts[1]["visual_feedback"], "unchanged")
         calls = self.mouse.return_value.gesture.call_args_list
         self.assertEqual(len(calls), 3)
         self.assertEqual(calls[0].args, ([80, 120], [400, 320]))
