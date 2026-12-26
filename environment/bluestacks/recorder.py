@@ -7,7 +7,7 @@ from time import monotonic, sleep
 
 import cv2
 
-from .capture import Window
+from .platform_io import window_type
 
 
 class Recorder:
@@ -26,7 +26,7 @@ class Recorder:
                 t_ms=int((monotonic() - self.start) * 1000),
                 **fields,
             )
-            with (self.folder / "events.jsonl").open("a") as f:
+            with (self.folder / "events.jsonl").open("a", encoding="utf-8") as f:
                 print(json.dumps(row, ensure_ascii=False), file=f)
             return row
 
@@ -56,8 +56,10 @@ class Recorder:
                 )
             self.n += 1
             name = f"{self.n:06}.jpg"
-            if not cv2.imwrite(str(self.folder / name), im, [cv2.IMWRITE_JPEG_QUALITY, 95]):
+            ok, encoded = cv2.imencode(".jpg", im, [cv2.IMWRITE_JPEG_QUALITY, 95])
+            if not ok:
                 raise OSError("frame write failed")
+            encoded.tofile(self.folder / name)
             if video_size != size:
                 im = cv2.copyMakeBorder(im, 0, size[1] % 2, 0, size[0] % 2, cv2.BORDER_CONSTANT)
             self.video.write(im)
@@ -94,12 +96,11 @@ if __name__ == "__main__":
     p.add_argument("folder")
     p.add_argument("--crop", type=int, nargs=4, required=True, metavar=("L", "T", "R", "B"))
     p.add_argument("--seconds", type=float, default=15)
-    p.add_argument("--backend", choices=["quartz", "maa"], default="quartz")
+    p.add_argument("--backend", choices=["native", "quartz", "maa"], default="native")
     args = p.parse_args()
     print("5 秒内切换到 BlueStacks Air 游戏窗口，按住 Esc 停止")
     sleep(5)
-    from .maa_capture import MaaWindow
 
-    backend = MaaWindow if args.backend == "maa" else Window
+    backend = window_type(args.backend)
     with closing(backend(args.window, args.crop)) as win, Recorder(win, args.folder) as rec:
         rec.stop.wait(args.seconds)

@@ -1,10 +1,11 @@
 # 明日方舟 · 多模态 GUI Agent 课程项目
 
-目标是在 Windows 安卓模拟器上完成实时观察、双角色决策、动作执行和反馈验证，再比较四组策略。默认离线，只有显式指定 DeepSeek 后端才访问官方 API。两种后端都使用合成战场，不操作真实桌面。详见 [A 岗位决策与预算说明](docs/decision.md)。
+## 在蓝叠上运行 DeepSeek
 
-## macOS 蓝叠独立操作
+[Windows / macOS 操作指南](docs/gui-play.md) · [C 岗独立工具](docs/c-bluestacks.md) · [决策与预算](docs/decision.md)
 
-C 岗可以单独使用[截图选点、鼠标控制与录像工具](docs/c-bluestacks.md)。默认仅预览。这个入口与下方合成演示分开运行。
+- `python -m agents.play` 使用蓝叠窗口，默认只采集本地预览。`--deepseek` 开启付费看图建议，另加 `--execute` 才发送鼠标操作。先装 `requirements-gui.txt` 并按指南标定裁剪。该入口独立于 G0–G3。
+- `python main.py` 仍是合成战场的双角色联调入口，默认使用离线模型。下面的步骤不会操作桌面。
 
 ## 第一次运行
 

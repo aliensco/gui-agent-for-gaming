@@ -10,8 +10,8 @@ from time import sleep
 
 import cv2
 
-from .capture import Window
-from .client import Game, choose_window
+from .client import Game
+from .platform_io import DEFAULT_CROP, choose_window, window_type
 from .recorder import Recorder
 
 
@@ -43,8 +43,10 @@ class GUI:
         self.view = (self.width, round(h * self.width / w))
         preview = cv2.resize(raw, self.view, interpolation=cv2.INTER_AREA)
         path = self.rec.folder / f"view-{frame['frame_id']:06d}.png"
-        if not cv2.imwrite(str(path), preview):
+        ok, encoded = cv2.imencode(".png", preview)
+        if not ok:
             raise OSError("preview write failed")
+        encoded.tofile(path)
         self.fid = frame["frame_id"]
         return dict(frame=self.fid, image=str(path), size=self.view)
 
@@ -76,8 +78,10 @@ class GUI:
             h0, w0 = raw.shape[:2]
             part = raw[y * h0 // b : (y + h) * h0 // b, x * w0 // a : (x + w) * w0 // a]
             out = self.rec.folder / f"crop-{self.fid}-{x}-{y}-{w}-{h}.png"
-            if not cv2.imwrite(str(out), part):
+            ok, encoded = cv2.imencode(".png", part)
+            if not ok:
                 raise OSError("crop write failed")
+            encoded.tofile(out)
             return dict(frame=self.fid, image=str(out), box=box)
         required = {"op", "frame", "point"}
         if op == "drag":
@@ -117,7 +121,7 @@ class GUI:
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--window", type=int)
-    p.add_argument("--crop", type=int, nargs=4, default=[0, 32, 32, 0])
+    p.add_argument("--crop", type=int, nargs=4, default=DEFAULT_CROP)
     p.add_argument("--execute", action="store_true")
     p.add_argument("--record", action="store_true", help="also capture continuously")
     p.add_argument("--ttl-ms", type=int, default=15000)
@@ -129,7 +133,7 @@ def main():
     )
     args = p.parse_args()
     sleep(args.delay)
-    win = Window(choose_window(args.window), args.crop)
+    win = window_type()(choose_window(args.window), args.crop)
     with closing(win):
         win.guard()
         rec = Recorder(win, args.folder)

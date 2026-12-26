@@ -66,6 +66,11 @@ def official(path, key, body=None, timeout=15):
 
 
 def request_body(model: str, role: str, skill: str, frame_png: Path, task: str) -> dict:
+    mime = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg"}.get(
+        frame_png.suffix.lower()
+    )
+    if not mime:
+        raise APIError("需要 PNG 或 JPEG 图像")
     image = b64encode(frame_png.read_bytes()).decode("ascii")
     return {
         "model": model,
@@ -78,7 +83,7 @@ def request_body(model: str, role: str, skill: str, frame_png: Path, task: str) 
                 "role": "user",
                 "content": [
                     {"type": "text", "text": task},
-                    {"type": "image_url", "image_url": {"url": "data:image/png;base64," + image}},
+                    {"type": "image_url", "image_url": {"url": f"data:{mime};base64," + image}},
                 ],
             },
         ],

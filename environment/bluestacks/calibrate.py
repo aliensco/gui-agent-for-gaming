@@ -7,7 +7,13 @@ from time import sleep
 
 import cv2
 
-from .capture import Window, bounds
+from .platform_io import window_type
+
+
+def mac_bounds(window):
+    from .capture import bounds
+
+    return bounds(window.window)
 
 
 def calibrate(window, target):
@@ -19,7 +25,7 @@ def calibrate(window, target):
     _, _, width, height = window.rect
     meta = dict(
         window_id=window.wid,
-        window=bounds(window.window),
+        window=window.original if hasattr(window, "original") else mac_bounds(window),
         content=window.rect,
         image_size=[w, h],
         pixels_per_point=[w / width, h / height],
@@ -58,14 +64,12 @@ if __name__ == "__main__":
     parser.add_argument("window", type=int)
     parser.add_argument("folder", type=Path)
     parser.add_argument("--crop", type=int, nargs=4, default=[0] * 4, metavar=("L", "T", "R", "B"))
-    parser.add_argument("--backend", choices=["quartz", "maa"], default="quartz")
+    parser.add_argument("--backend", choices=["native", "quartz", "maa"], default="native")
     args = parser.parse_args()
     print("5 秒内切回蓝叠。只采集游戏画面，请避开登录和账号页面。")
     sleep(5)
     from contextlib import closing
 
-    from .maa_capture import MaaWindow
-
-    backend = MaaWindow if args.backend == "maa" else Window
+    backend = window_type(args.backend)
     with closing(backend(args.window, args.crop)) as window:
         print(calibrate(window, args.folder))

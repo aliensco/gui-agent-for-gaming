@@ -88,7 +88,8 @@ class Coordinator:
         self.run_id = frame["run_id"]
         if (
             state["phase"] != "battle"
-            or frame["view"] != "battle"
+            or frame["view"] not in ("battle", "unknown")
+            or not state["calib_id"]
             or state["calib_id"] != self.board["calib_id"]
         ):
             return finish(pause, "view_or_calibration")
@@ -97,7 +98,7 @@ class Coordinator:
         path = (self.folder / frame["image"]).resolve()
         if (
             not path.is_relative_to(self.folder.resolve())
-            or path.suffix.lower() != ".png"
+            or path.suffix.lower() not in (".png", ".jpg", ".jpeg")
             or not path.is_file()
         ):
             return finish(pause, "invalid_frame")

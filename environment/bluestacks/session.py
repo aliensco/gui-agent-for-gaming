@@ -4,17 +4,15 @@ from contextlib import closing, contextmanager
 
 from environment.live import LiveCamera, LiveController
 
-from .capture import Window
-from .maa_capture import MaaWindow
-from .mouse import Mouse
+from .platform_io import Mouse, window_type
 from .recorder import Recorder
 
 
 @contextmanager
 def session(
-    log, *, window_id, crop, calib_id, inspect, confirm, max_age_ms, backend="quartz", armed=False
+    log, *, window_id, crop, calib_id, inspect, confirm, max_age_ms, backend="native", armed=False
 ):
-    cls = {"quartz": Window, "maa": MaaWindow}[backend]
+    cls = window_type(backend)
     with closing(cls(window_id, crop)) as win, Recorder(win, log.folder / "capture") as rec:
         rec.log(
             "binding",

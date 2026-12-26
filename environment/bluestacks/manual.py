@@ -10,9 +10,8 @@ from time import sleep
 
 import cv2
 
-from .capture import Window, desktop
 from .client import Game, check_reference, choose_window
-from .maa_capture import MaaWindow
+from .platform_io import DEFAULT_CROP, desktop, window_type
 from .recorder import Recorder
 
 
@@ -88,7 +87,7 @@ def pick(image, drag, execute):
 def manual(args):
     wid = choose_window(args.window)
     path = Path("runs") / datetime.now().strftime("manual-%Y%m%d-%H%M%S-%f")
-    backend = MaaWindow if args.backend == "maa" else Window
+    backend = window_type(args.backend)
     with closing(backend(wid, args.crop)) as win:
         print("请在 5 秒内切回无遮挡的蓝叠横屏游戏窗口。", flush=True)
         sleep(5)
@@ -144,10 +143,8 @@ def main():
     p = argparse.ArgumentParser(description="蓝叠单次截图选点。默认只预览，不执行。")
     p.add_argument("action", choices=["click", "drag", "start"])
     p.add_argument("--window", type=int)
-    p.add_argument("--backend", choices=["quartz", "maa"], default="quartz")
-    p.add_argument(
-        "--crop", nargs=4, type=int, default=[0, 32, 32, 0], metavar=("L", "T", "R", "B")
-    )
+    p.add_argument("--backend", choices=["native", "quartz", "maa"], default="native")
+    p.add_argument("--crop", nargs=4, type=int, default=DEFAULT_CROP, metavar=("L", "T", "R", "B"))
     p.add_argument("--duration", type=int, default=350, help="拖动毫秒数，100 到 1500")
     p.add_argument("--execute", action="store_true", help="人工选点确认后只执行一次")
     args = p.parse_args()

@@ -6,24 +6,10 @@ from threading import RLock
 from time import monotonic, sleep
 
 import cv2
+import numpy as np
 
-from .capture import Window, bluestacks, bounds, desktop, windows
-from .maa_capture import MaaWindow
-from .mouse import Mouse
+from .platform_io import DEFAULT_CROP, Mouse, choose_window, desktop, window_type
 from .recorder import Recorder
-
-
-def choose_window(wid):
-    if wid is not None:
-        return wid
-    candidates = [
-        w["kCGWindowNumber"]
-        for w in windows()
-        if bluestacks(w) and bounds(w)[2] > bounds(w)[3] >= 300
-    ]
-    if len(candidates) != 1:
-        raise RuntimeError("请打开唯一的蓝叠横屏窗口，或用 --window 指定窗口号")
-    return candidates[0]
 
 
 def check_reference(before, now, points):
@@ -62,7 +48,9 @@ class Game:
             self.pending = None
             began = monotonic()
             frame = self.rec.frame()
-            image = cv2.imread(str(self.rec.folder / frame["image"]))
+            image = cv2.imdecode(
+                np.fromfile(self.rec.folder / frame["image"], dtype=np.uint8), cv2.IMREAD_COLOR
+            )
             if image is None:
                 raise RuntimeError("cannot read observation")
             self.reference = image
@@ -142,9 +130,9 @@ class Game:
 
 @contextmanager
 def open_game(
-    folder, *, window_id=None, crop=(0, 32, 32, 0), backend="quartz", armed=False, max_age_ms=1500
+    folder, *, window_id=None, crop=DEFAULT_CROP, backend="native", armed=False, max_age_ms=1500
 ):
     """Use in foreground. Artifacts are written to a new directory."""
-    cls = {"quartz": Window, "maa": MaaWindow}[backend]
+    cls = window_type(backend)
     with closing(cls(choose_window(window_id), crop)) as win, Recorder(win, Path(folder)) as rec:
         yield Game(rec, armed=armed, max_age_ms=max_age_ms)

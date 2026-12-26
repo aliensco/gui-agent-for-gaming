@@ -1,5 +1,7 @@
 # C 岗 · 蓝叠独立操作与协作接口
 
+> 跨平台 DeepSeek 入口见 [看图操作说明](gui-play.md)。下文的 Quartz、MaaFramework 和 benchmark 命令仅用于 Mac。
+
 在 Mac 上启动 BlueStacks Air，手动完成登录、选关和编队。使用横屏，关闭游戏内代理指挥和键位映射浮层。只在允许自动化的环境中使用。登录、购买、补充理智和账号页面不做操作或录制。
 
 ## 先试截图选点
