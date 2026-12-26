@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw
 class DemoCamera:
     def __init__(self):
         self.marks = []
+        self.deployed = set()
 
     def capture(self, folder, frame_id):
         img = Image.new("RGB", (480, 400), "#263546")
@@ -15,7 +16,9 @@ class DemoCamera:
                 draw.rectangle((80 * x, 80 * y, 80 * x + 79, 80 * y + 79), outline="white")
         for cx, cy in self.marks:
             draw.ellipse((cx - 14, cy - 14, cx + 14, cy + 14), fill="orange")
-        for i in range(len(self.marks), 2):
+        for i, name in enumerate(("芬", "克洛丝")):
+            if name in self.deployed:
+                continue
             left = 20 + i * 100
             draw.rectangle((left, 340, left + 70, 390), fill="cyan")
         done = len(self.marks) == 2

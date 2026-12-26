@@ -28,7 +28,7 @@ class DemoVision:
             cards=cards,
             occupied=occupied,
             calib_id="demo-v1",
-            cost=24 - 9 * len(occupied),
+            cost=24 - (21 - sum(c["cost"] for c in cards)),
             phase="win" if win else "battle",
             life=3,
             kills=len(occupied),

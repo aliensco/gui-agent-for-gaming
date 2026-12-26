@@ -35,6 +35,7 @@ class DemoController:
         except ValueError:
             return "calibration"
         self.camera.marks.append(point)
+        self.camera.deployed.add(action["operator"])
         return "sent"
 
     def verify(self, action, after, sent):

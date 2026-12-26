@@ -18,6 +18,7 @@ class VisionTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             camera = DemoCamera()
             camera.marks.append([200, 200])
+            camera.deployed.add("芬")
             state = DemoVision().analyze(Path(tmp), camera.capture(Path(tmp), 0))
             self.assertEqual(state["occupied"], [[2, 2]])
             self.assertEqual(state["cards"][0]["name"], "克洛丝")

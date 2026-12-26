@@ -1,10 +1,18 @@
-# 仅离线联调，使用本地生成的测试图，不访问游戏和网络。
+# 默认离线。仅 --backend deepseek 会调用官方服务。
 model: deepseek-flash
+timeout_seconds: 20
 max_actions: 6
 stage: demo-board
+# 合成地图专用，真实游戏应由 B 提供可部署格和当前标定。
+board:
+  calib_id: demo-v1
+  description: "合成图，左上角为原点，6列4行，底部青色卡片，橙点已占。敌人从左侧向右，空位足够时尽快部署全部可用干员，优先阻挡。按 legal 中的可用位置选择。"
+  legal:
+    芬: [[2, 2], [3, 2]]
+    克洛丝: [[4, 3], [2, 1]]
 groups:
   G0: {generation: 0, p_id: null, e_id: null}
   G1: {generation: 0, p_id: null, e_id: null}
   G2: {generation: 0, p_id: P1, e_id: E1}
-  # 仅示例，真正评测前由 D 替换为已冻结的版本
+  # G3 为占位，正式评测前由 D 替换冻结版本
   G3: {generation: 1, p_id: P2, e_id: E2}
