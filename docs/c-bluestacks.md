@@ -94,3 +94,18 @@ uv pip install -r requirements.txt
 .venv/bin/python -m unittest discover -v
 .venv/bin/python main.py --group G2
 ```
+
+## 给看图模型逐步调用
+
+在仓库根目录执行 `.venv/bin/python -m environment.bluestacks.agent --delay 5`，切回蓝叠。默认预览，加入 `--execute` 才发送输入，`--record` 开启连续录制。标准输入输出每行一个 JSON 对象。模型读取返回的 image 文件，以 size 对应的预览坐标决定下一步。每次操作必须使用最新 frame。以下为独立的格式示例，坐标和帧号应按实际画面替换。
+
+```jsonl
+{"op":"observe"}
+{"op":"crop","frame":1,"box":[20,20,150,100]}
+{"op":"click","frame":1,"point":[120,45]}
+{"op":"drag","frame":3,"point":[300,460],"end":[450,260],"ms":400}
+{"op":"wait","ms":800}
+{"op":"stop"}
+```
+
+crop 只放大原帧，不改变主画面的坐标系。动作后的 unknown 表示尚待看图复核。若界面仍在过渡，先 wait 或 observe，不自动重发。失焦、遮挡或响应过期后重新观察。登录、购买、资源补充和结算时停止输入。

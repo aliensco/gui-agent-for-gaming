@@ -101,3 +101,49 @@ class MacTests(unittest.TestCase):
                 mouse.return_value.gesture.assert_called_once()
             finally:
                 rec.video.release()
+
+    def test_json_tool_loop(self):
+        import numpy as np
+
+        from environment.bluestacks.agent import GUI
+        from environment.bluestacks.client import Game
+        from environment.bluestacks.recorder import Recorder
+
+        win = Mock(rect=(26, 68, 1196, 673), scale=(2392, 1346))
+        image = np.full((1346, 2392, 3), 85, np.uint8)
+        image[:650] = 211
+        win.grab.return_value = image
+        with (
+            TemporaryDirectory() as tmp,
+            patch("environment.bluestacks.client.Mouse") as mouse,
+            patch("environment.bluestacks.client.sleep"),
+        ):
+            rec = Recorder(win, Path(tmp) / "run")
+            try:
+                gui = GUI(Game(rec, armed=True))
+                frame = gui.request(dict(op="observe"))
+                self.assertEqual(frame["size"], (960, 540))
+                crop = gui.request(dict(op="crop", box=[100, 100, 40, 30], frame=1))
+                self.assertTrue(Path(crop["image"]).exists())
+                for bad in [
+                    dict(op="click", point=[960, 300]),
+                    dict(op="shell"),
+                    dict(op="click", point=[15, 20], repeat=2),
+                ]:
+                    with self.assertRaises(ValueError):
+                        gui.request(dict(bad, frame=1))
+                action = dict(op="drag", frame=1, point=[0, 0], end=[480, 270], ms=300)
+                result = gui.request(action)
+                self.assertGreater(result["frame"], result["after"])
+                self.assertTrue(Path(result["image"]).exists())
+                with self.assertRaises(ValueError):
+                    gui.request(action)
+                mouse.return_value.gesture.assert_called_once_with(
+                    [1, 1], [1197, 674], duration=0.30
+                )
+                win.grab.return_value = 255 - image
+                rejected = gui.request(dict(op="click", frame=result["frame"], point=[400, 300]))
+                self.assertEqual(rejected["status"], "rejected")
+                self.assertEqual(mouse.return_value.gesture.call_count, 1)
+            finally:
+                rec.video.release()
