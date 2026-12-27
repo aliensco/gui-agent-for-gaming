@@ -34,9 +34,12 @@ class ViewTests(unittest.TestCase):
         report["episodes"][0]["e_id"] = "</script><script>alert(42)</script>"
         fixture.dump(self.out / "report.json", report)
         file = view.run(self.root, self.out)
-        self.assertEqual(file, self.out / "index.html")
+        # run() resolves the parent, including macOS /var and Windows 8.3 aliases.
+        self.assertEqual(file, self.out.resolve() / "index.html")
         html = file.read_text(encoding="utf8")
-        self.assertNotIn(str(self.root.parent), html)
+        for parent in {self.root.parent, self.root.parent.resolve()}:
+            self.assertNotIn(str(parent), html)
+            self.assertNotIn(parent.as_posix(), html)
         self.assertNotIn("alert(42)", html)
         self.assertNotIn("private-string", html)
         self.assertNotIn("usage", html.replace("unknown_usage", ""))
