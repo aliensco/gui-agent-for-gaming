@@ -6,6 +6,7 @@ import sys
 from contextlib import closing, nullcontext
 from datetime import datetime
 from pathlib import Path
+from threading import Thread
 from time import sleep
 
 import cv2
@@ -109,6 +110,7 @@ class GUI:
             reason=receipt["reason"],
             source=fid,
             after=receipt["after_frame"],
+            visual_feedback=receipt.get("visual_feedback"),
         )
         if not self.rec.stop.is_set():
             try:
@@ -116,6 +118,17 @@ class GUI:
             except Exception as exc:
                 result["observation_error"] = str(exc)
         return result
+
+
+def monitor_input(rec):
+    """Latch a guard failure during the interval between JSON requests."""
+    while not rec.stop.wait(0.1):
+        try:
+            rec.window.guard()
+        except Exception as exc:
+            rec.stop.set()
+            rec.log("guard_stop", reason=str(exc))
+            return
 
 
 def main():
@@ -137,12 +150,20 @@ def main():
     with closing(win):
         win.guard()
         rec = Recorder(win, args.folder)
+        watcher = None
+        if args.execute and not args.record:
+            watcher = Thread(target=monitor_input, args=(rec,), daemon=True)
+            watcher.start()
         try:
             with rec if args.record else nullcontext():
                 gui = GUI(Game(rec, armed=args.execute, max_age_ms=args.ttl_ms))
                 print(json.dumps(dict(armed=args.execute, **gui.observe())), flush=True)
                 for line in sys.stdin:
                     if rec.stop.is_set():
+                        print(
+                            json.dumps({"status": "stopped", "reason": "session_closed"}),
+                            flush=True,
+                        )
                         break
                     try:
                         cmd = json.loads(line)
@@ -154,6 +175,8 @@ def main():
                     print(json.dumps(reply, ensure_ascii=False), flush=True)
         finally:
             rec.stop.set()
+            if watcher is not None:
+                watcher.join(timeout=1)
             if not args.record and rec.video is not None:
                 rec.video.release()
 

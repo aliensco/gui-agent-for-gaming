@@ -15,6 +15,7 @@ screen 为 battle、direction（部署朝向）、selected（已选干员面板�
 op 为 drag、click、wait 或 stop。drag 必须包含 point 起点和 end 终点，click 仅含 point；wait、stop 不给坐标。
 部署分两步。先从底部可用卡片中心拖到合法空格中心。观察到方向选择器后，从中心向预期方向拖动确认。
 点击仅用于战场干员和已确认可用的技能。费用不足或过渡时 wait。禁止盲目重放上次动作。
+visual_feedback 仅描述动作后的画面变化，settled 已趋稳，moving 仍在变化，unchanged 未见明显变化。只有截图可见预期效果才能确认动作。
 previous 为 none（没有待确认动作）、confirmed（上一步变化可见）、uncertain（尚未看清，等待）或 failed（执行失败，停止）。
 reason 只写一句可见依据。示例 {"frame":1,"screen":"battle","previous":"none","op":"wait","reason":"费用不足"}。"""
 
@@ -67,6 +68,7 @@ def play(gui, client, *, steps=8):
             "frame": obs["frame"],
             "size": obs["size"],
             "pending": pending,
+            "visual_feedback": obs.get("visual_feedback"),
             "history": history[-3:],
         }
         raw, usage = client.ask("gui", PROMPT, "", path, context)

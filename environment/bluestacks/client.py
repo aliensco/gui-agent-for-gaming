@@ -12,21 +12,62 @@ from .platform_io import DEFAULT_CROP, Mouse, choose_window, desktop, window_typ
 from .recorder import Recorder
 
 
+class SceneChanged(RuntimeError):
+    """New observation required before choosing another action."""
+
+
 def check_reference(before, now, points):
     if before.shape != now.shape:
-        raise RuntimeError("画面尺寸变化")
+        raise SceneChanged("画面尺寸变化")
     if before.std() < 3 or now.std() < 3:
-        raise RuntimeError("空白画面")
+        raise SceneChanged("空白画面")
     diff = cv2.absdiff(before, now)
     if diff.mean() > 12:
-        raise RuntimeError("画面已变化")
+        raise SceneChanged("画面已变化")
     h, w = now.shape[:2]
     radius = max(8, h // 30)
     for x, y in points:
         if not (0 <= x < w and 0 <= y < h):
             raise ValueError("坐标越界")
         if diff[max(0, y - radius) : y + radius, max(0, x - radius) : x + radius].mean() > 15:
-            raise RuntimeError("目标附近已变化")
+            raise SceneChanged("目标附近已变化")
+
+
+def wait_for_feedback(rec, reference):
+    """Wait for a visible response and two quiet samples. Never infer tactical success."""
+
+    def thumb(image):
+        return cv2.resize(image, (160, 90), interpolation=cv2.INTER_AREA)
+
+    def fraction(a, b):
+        return float((cv2.absdiff(a, b).max(axis=2) > 18).mean())
+
+    before = previous = thumb(reference)
+    changed = False
+    quiet = 0
+    began = monotonic()
+    # Limit both the number of reads and how long we poll a running battle.
+    for index in range(1, 10):
+        if rec.stop.is_set():
+            raise RuntimeError("stopped")
+        sleep(0.10)
+        with rec.lock:
+            current = thumb(rec.window.grab())
+        changed |= fraction(before, current) >= 0.01
+        quiet = quiet + 1 if fraction(previous, current) < 0.005 else 0
+        previous = current
+        if changed and quiet >= 2:
+            break
+        if monotonic() - began >= 1.15:
+            break
+    state = "unchanged" if not changed else ("settled" if quiet >= 2 else "moving")
+    rec.log(
+        "visual_feedback",
+        state=state,
+        samples=index,
+        elapsed_ms=round((monotonic() - began) * 1000),
+    )
+    return state
 
 
 class Game:
@@ -70,12 +111,13 @@ class Game:
     def _act(self, frame_id, kind, start, end=None, duration_ms=350):
         with self.lock:
 
-            def result(status, reason, after=None):
+            def result(status, reason, after=None, feedback=None):
                 return self.rec.log(
                     "local_receipt",
                     kind=kind,
                     source_frame=frame_id,
                     after_frame=after,
+                    visual_feedback=feedback,
                     status=status,
                     reason=reason,
                 )
@@ -112,20 +154,27 @@ class Game:
                 if not self.armed:
                     return result("preview", "input_disabled")
                 check_reference(self.reference, win.grab(), points)
-            except (ValueError, RuntimeError) as exc:
+            except SceneChanged as exc:
+                return result("rejected", str(exc))
+            except RuntimeError as exc:
+                # Window/focus failures are terminal. A later focus regain must not rearm input.
+                self.rec.stop.set()
+                return result("rejected", str(exc))
+            except ValueError as exc:
                 return result("rejected", str(exc))
             if monotonic() - timestamp >= self.ttl:
                 return result("rejected", "expired_during_check")
             if kind == "start":
                 self.started = True
+            after_id = None
             try:
                 Mouse(self.rec).gesture(*points, duration=duration_ms / 1000)
-                sleep(0.35)
-                after = self.rec.frame("after")
+                after_id = self.rec.frame("after")["frame_id"]
+                feedback = wait_for_feedback(self.rec, self.reference)
             except Exception as exc:
                 self.rec.stop.set()
-                return result("unknown", str(exc))
-            return result("unknown", "review_after_frame", after["frame_id"])
+                return result("unknown", str(exc), after_id)
+            return result("unknown", "review_after_frame", after_id, feedback)
 
 
 @contextmanager
