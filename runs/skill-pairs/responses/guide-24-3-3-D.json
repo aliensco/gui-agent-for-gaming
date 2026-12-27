@@ -1,0 +1,84 @@
+{
+  "id": "guide-24-3-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 24
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 24,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1933,
+          "completion_tokens": 62,
+          "cost_micro_cny": 4362,
+          "elapsed_ms": 1384
+        },
+        "answer": {
+          "frame_id": 24,
+          "reason": "夜莺可部署在已确认的[2,3]高台，向左治疗覆盖讯使与克洛丝并兼顾左侧要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                2,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1902,
+          "completion_tokens": 54,
+          "cost_micro_cny": 4236,
+          "elapsed_ms": 1302
+        },
+        "answer": {
+          "frame_id": 24,
+          "reason": "已部署先锋讯使和射手克洛丝，余费18且夜莺可部署，可立即补医疗覆盖前排与射手。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8598,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "8099ec976e4441121646af6c98040731be22972f16d0122f434bede4a33e9f8d",
+    "context_sha256": "fc46a649c97d8914513dd2bf11036c304d64d536385dcb5a3a66b2482f0b35b2",
+    "elapsed_ms": 1402,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 24
+    },
+    "reason": "joint"
+  }
+}

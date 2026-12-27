@@ -1,0 +1,70 @@
+﻿step,operator,tile,requested,at,origin,confirmed,attempts,cohort,slot,hits,detection_counts,observed,match,pts_ms,video_index,box,video_sha256
+1,讯使,"[7, 2]",left,27707,"[925.5, 220.25]",True,1,fixed-22,fixed-22-1,6,{'left': 6},left,True,28484,577,"[647, 190, 55, 64]",cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+2,能天使,"[6, 3]",right,42833,"[834.25, 315.0]",True,1,fixed-22,fixed-22-1,7,{'right': 7},right,True,43645,1020,"[1074, 254, 58, 76]",cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+3,夜莺,"[5, 2]",right,62693,"[725.75, 241.25]",True,1,fixed-22,fixed-22-1,7,{'right': 7},right,True,63412,1596,"[945, 185, 56, 67]",cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+4,塞雷娅,"[7, 4]",down,79293,"[959.0, 399.5]",True,1,fixed-22,fixed-22-1,0,{},unreadable,,,,,cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+5,艾雅法拉,"[6, 4]",right,93098,"[845.25, 408.0]",True,1,fixed-22,fixed-22-1,8,"{'up': 2, 'right': 6}",conflict,,,,,cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+6,煌,"[7, 3]",left,107404,"[941.5, 305.25]",True,1,fixed-22,fixed-22-1,8,"{'left': 7, 'down': 1}",conflict,,,,,cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+7,棘刺,"[6, 2]",up,119867,"[824.25, 230.75]",True,1,fixed-22,fixed-22-1,0,{},unreadable,,,,,cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+8,炎熔,"[4, 2]",down,137979,"[630.25, 250.5]",True,1,fixed-22,fixed-22-1,6,{'down': 6},down,True,138803,3590,"[568, 429, 80, 58]",cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366
+1,讯使,"[7, 2]",left,27853,"[925.5, 220.25]",True,1,fixed-22,fixed-22-2,7,{'left': 7},left,True,28667,574,"[647, 190, 55, 64]",6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+2,能天使,"[6, 3]",right,41572,"[834.25, 315.0]",True,1,fixed-22,fixed-22-2,7,{'right': 7},right,True,42432,980,"[1074, 254, 58, 76]",6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+3,夜莺,"[5, 2]",right,63839,"[725.75, 241.25]",True,1,fixed-22,fixed-22-2,7,{'right': 7},right,True,64724,1621,"[944, 185, 57, 67]",6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+4,塞雷娅,"[7, 4]",down,77424,"[959.0, 399.5]",True,1,fixed-22,fixed-22-2,0,{},unreadable,,,,,6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+5,艾雅法拉,"[6, 4]",right,90700,"[845.25, 408.0]",True,1,fixed-22,fixed-22-2,8,"{'up': 5, 'right': 3}",conflict,,,,,6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+6,煌,"[7, 3]",left,105632,"[941.5, 305.25]",True,1,fixed-22,fixed-22-2,14,{'down': 14},down,False,105602,2725,"[938, 452, 62, 44]",6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+7,棘刺,"[6, 2]",up,117443,"[824.25, 230.75]",True,1,fixed-22,fixed-22-2,0,{},unreadable,,,,,6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+8,炎熔,"[4, 2]",down,135397,"[630.25, 250.5]",True,1,fixed-22,fixed-22-2,6,{'down': 6},down,True,136157,3493,"[568, 429, 81, 58]",6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d
+1,讯使,"[7, 2]",left,27691,"[925.5, 220.25]",True,1,fixed-22,fixed-22-3,5,{'left': 5},left,True,28677,543,"[647, 190, 55, 64]",069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+2,能天使,"[6, 3]",right,42225,"[834.25, 315.0]",True,1,fixed-22,fixed-22-3,6,{'right': 6},right,True,43122,964,"[1074, 254, 58, 76]",069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+3,夜莺,"[5, 2]",right,62723,"[725.75, 241.25]",True,1,fixed-22,fixed-22-3,8,{'right': 8},right,True,63619,1548,"[944, 185, 57, 67]",069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+4,塞雷娅,"[7, 4]",down,79964,"[959.0, 399.5]",True,1,fixed-22,fixed-22-3,0,{},unreadable,,,,,069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+5,艾雅法拉,"[6, 4]",right,93154,"[845.25, 408.0]",True,1,fixed-22,fixed-22-3,6,"{'right': 5, 'up': 1}",conflict,,,,,069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+6,煌,"[7, 3]",left,107587,"[941.5, 305.25]",True,1,fixed-22,fixed-22-3,8,"{'left': 6, 'down': 2}",conflict,,,,,069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+7,棘刺,"[6, 2]",up,120644,"[824.25, 230.75]",True,1,fixed-22,fixed-22-3,3,{'left': 3},left,False,121937,3078,"[605, 144, 74, 85]",069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+8,炎熔,"[4, 2]",down,138745,"[630.25, 250.5]",True,1,fixed-22,fixed-22-3,7,{'down': 7},down,True,139673,3495,"[567, 429, 82, 58]",069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b
+1,讯使,"[1, 3]",up,27291,"[438.25, 350.5]",True,1,fixed-24,fixed-24-1,6,{'up': 6},up,True,27947,488,"[456, 135, 47, 36]",e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457
+2,能天使,"[2, 4]",left,41118,"[527.0, 432.0]",True,1,fixed-24,fixed-24-1,6,{'left': 6},left,True,41795,892,"[257, 386, 64, 72]",e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457
+3,夜莺,"[2, 3]",left,62354,"[532.5, 342.0]",True,1,fixed-24,fixed-24-1,7,{'left': 7},left,True,63042,1515,"[275, 304, 61, 67]",e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457
+4,塞雷娅,"[1, 5]",up,79310,"[416.5, 538.25]",True,1,fixed-24,fixed-24-1,12,{'up': 12},up,True,80113,1995,"[423, 275, 67, 45]",e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457
+5,艾雅法拉,"[2, 5]",left,93229,"[521.25, 531.75]",True,1,fixed-24,fixed-24-1,34,"{'up': 28, 'left': 6}",conflict,,,,,e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457
+6,煌,"[2, 2]",right,107268,"[537.75, 260.5]",True,1,fixed-24,fixed-24-1,7,"{'right': 6, 'left': 1}",conflict,,,,,e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457
+7,棘刺,"[4, 5]",right,,,False,0,fixed-24,fixed-24-1,0,{},not_sent,,,,,e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457
+1,讯使,"[1, 3]",up,27477,"[438.25, 350.5]",True,1,fixed-24,fixed-24-2,7,{'up': 7},up,True,28248,516,"[456, 135, 47, 36]",19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f
+2,能天使,"[2, 4]",left,42450,"[527.0, 432.0]",True,1,fixed-24,fixed-24-2,8,{'left': 8},left,True,43220,944,"[257, 386, 64, 72]",19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f
+3,夜莺,"[2, 3]",left,64456,"[532.5, 342.0]",True,1,fixed-24,fixed-24-2,7,{'left': 7},left,True,65249,1581,"[275, 304, 61, 67]",19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f
+4,塞雷娅,"[1, 5]",up,77750,"[416.5, 538.25]",True,1,fixed-24,fixed-24-2,8,{'up': 8},up,True,78513,1945,"[423, 276, 67, 45]",19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f
+5,艾雅法拉,"[2, 5]",left,91204,"[521.25, 531.75]",True,1,fixed-24,fixed-24-2,4,{'left': 4},left,True,92111,2311,"[237, 475, 69, 80]",19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f
+6,煌,"[2, 2]",right,106530,"[537.75, 260.5]",True,1,fixed-24,fixed-24-2,3,{'right': 3},right,True,107373,2714,"[742, 206, 56, 66]",19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f
+7,棘刺,"[4, 5]",right,,,False,0,fixed-24,fixed-24-2,0,{},not_sent,,,,,19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f
+1,讯使,"[1, 3]",up,26112,"[438.25, 350.5]",True,1,fixed-24,fixed-24-3,6,{'up': 6},up,True,26971,488,"[456, 135, 47, 36]",ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d
+2,能天使,"[2, 4]",left,40962,"[527.0, 432.0]",True,1,fixed-24,fixed-24-3,8,{'left': 8},left,True,41664,916,"[257, 386, 64, 72]",ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d
+3,夜莺,"[2, 3]",left,63515,"[532.5, 342.0]",True,1,fixed-24,fixed-24-3,6,{'left': 6},left,True,64356,1574,"[275, 304, 61, 67]",ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d
+4,塞雷娅,"[1, 5]",up,76857,"[416.5, 538.25]",True,1,fixed-24,fixed-24-3,7,{'up': 7},up,True,77690,1946,"[423, 275, 67, 46]",ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d
+5,艾雅法拉,"[2, 5]",left,89934,"[521.25, 531.75]",True,1,fixed-24,fixed-24-3,32,"{'up': 26, 'left': 6}",conflict,,,,,ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d
+6,煌,"[2, 2]",right,105703,"[537.75, 260.5]",True,1,fixed-24,fixed-24-3,4,{'right': 4},right,True,106681,2735,"[742, 206, 56, 66]",ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d
+7,棘刺,"[4, 5]",right,,,False,0,fixed-24,fixed-24-3,0,{},not_sent,,,,,ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d
+1,讯使,"[1, 3]",up,25690,"[438.25, 350.5]",True,1,edge-24,edge-24-1,5,{'up': 5},up,True,26528,496,"[449, 135, 54, 36]",ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+2,能天使,"[2, 4]",left,39331,"[527.0, 432.0]",True,1,edge-24,edge-24-1,6,{'left': 6},left,True,40210,884,"[257, 386, 64, 72]",ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+3,夜莺,"[2, 3]",left,60435,"[532.5, 342.0]",True,1,edge-24,edge-24-1,8,{'left': 8},left,True,61206,1489,"[275, 323, 39, 48]",ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+4,塞雷娅,"[1, 5]",up,76909,"[416.5, 538.25]",True,1,edge-24,edge-24-1,7,{'up': 7},up,True,77763,1951,"[424, 275, 66, 46]",ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+5,艾雅法拉,"[2, 5]",left,90349,"[521.25, 531.75]",True,1,edge-24,edge-24-1,9,"{'up': 2, 'left': 7}",conflict,,,,,ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+6,煌,"[2, 2]",right,105674,"[537.75, 260.5]",True,1,edge-24,edge-24-1,3,{'right': 3},right,True,106622,2732,"[740, 206, 57, 67]",ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+7,棘刺,"[4, 5]",right,117966,"[741.6625, 518.81]",True,1,edge-24,edge-24-1,4,{'right': 4},right,True,118826,3046,"[999, 456, 67, 91]",ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+8,炎熔,"[5, 3]",right,135933,"[834.25, 315.0]",True,1,edge-24,edge-24-1,5,{'right': 5},right,True,136847,3508,"[1074, 254, 58, 76]",ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c
+1,讯使,"[1, 3]",up,26198,"[438.25, 350.5]",True,1,edge-24,edge-24-2,6,{'up': 6},up,True,27221,518,"[456, 134, 47, 37]",2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+2,能天使,"[2, 4]",left,40575,"[527.0, 432.0]",True,1,edge-24,edge-24-2,6,{'left': 6},left,True,41651,929,"[257, 386, 64, 72]",2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+3,夜莺,"[2, 3]",left,61604,"[532.5, 342.0]",True,1,edge-24,edge-24-2,7,{'left': 7},left,True,62614,1524,"[276, 304, 60, 67]",2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+4,塞雷娅,"[1, 5]",up,78987,"[416.5, 538.25]",True,1,edge-24,edge-24-2,8,{'up': 8},up,True,79852,1994,"[424, 276, 66, 45]",2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+5,艾雅法拉,"[2, 5]",left,91151,"[521.25, 531.75]",True,1,edge-24,edge-24-2,11,"{'up': 6, 'left': 5}",conflict,,,,,2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+6,煌,"[2, 2]",right,106679,"[537.75, 260.5]",True,1,edge-24,edge-24-2,3,{'right': 3},right,True,107697,2725,"[742, 206, 56, 66]",2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+7,棘刺,"[4, 5]",right,119396,"[741.6625, 518.81]",True,1,edge-24,edge-24-2,6,{'right': 6},right,True,120282,3057,"[1000, 458, 65, 89]",2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+8,炎熔,"[5, 3]",right,136712,"[834.25, 315.0]",True,1,edge-24,edge-24-2,7,{'right': 7},right,True,137654,3518,"[1073, 254, 58, 76]",2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1
+1,讯使,"[1, 3]",up,25358,"[438.25, 350.5]",True,1,edge-24,edge-24-3,7,{'up': 7},up,True,26294,481,"[456, 135, 47, 36]",7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a
+2,能天使,"[2, 4]",left,40022,"[527.0, 432.0]",True,1,edge-24,edge-24-3,7,{'left': 7},left,True,41093,909,"[257, 386, 64, 72]",7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a
+3,夜莺,"[2, 3]",left,62313,"[532.5, 342.0]",True,1,edge-24,edge-24-3,6,{'left': 6},left,True,63166,1547,"[275, 304, 61, 67]",7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a
+4,塞雷娅,"[1, 5]",up,75381,"[416.5, 538.25]",True,1,edge-24,edge-24-3,7,{'up': 7},up,True,76315,1905,"[424, 276, 66, 45]",7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a
+5,艾雅法拉,"[2, 5]",left,89671,"[521.25, 531.75]",True,1,edge-24,edge-24-3,10,"{'left': 6, 'up': 4}",conflict,,,,,7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a
+6,煌,"[2, 2]",right,103699,"[537.75, 260.5]",True,1,edge-24,edge-24-3,7,{'right': 7},right,True,104559,2684,"[742, 206, 55, 66]",7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a
+7,棘刺,"[4, 5]",right,116329,"[741.6625, 518.81]",True,1,edge-24,edge-24-3,4,{'right': 4},right,True,117262,3017,"[999, 455, 67, 92]",7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a
+8,炎熔,"[5, 3]",right,134452,"[834.25, 315.0]",True,1,edge-24,edge-24-3,6,{'right': 6},right,True,135297,3494,"[1074, 254, 58, 76]",7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a

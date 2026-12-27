@@ -1,0 +1,2538 @@
+[
+  {
+    "id": "guide-22-1-1",
+    "stage": "2-2",
+    "slot": "guide-22-1",
+    "step": 1,
+    "image": "008-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        7,
+        2
+      ],
+      [
+        "讯使",
+        7,
+        3
+      ],
+      [
+        "讯使",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 8
+      }
+    }
+  },
+  {
+    "id": "guide-22-1-2",
+    "stage": "2-2",
+    "slot": "guide-22-1",
+    "step": 2,
+    "image": "013-view.png",
+    "category": "只换空间可复现",
+    "options": [
+      [
+        "克洛丝",
+        4,
+        2
+      ],
+      [
+        "克洛丝",
+        5,
+        2
+      ],
+      [
+        "克洛丝",
+        6,
+        3
+      ],
+      [
+        "克洛丝",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 13
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 13
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 13
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 13
+      }
+    }
+  },
+  {
+    "id": "guide-22-1-3",
+    "stage": "2-2",
+    "slot": "guide-22-1",
+    "step": 3,
+    "image": "028-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        6,
+        3
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 28
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 28
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 28
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 28
+      }
+    }
+  },
+  {
+    "id": "guide-22-1-4",
+    "stage": "2-2",
+    "slot": "guide-22-1",
+    "step": 4,
+    "image": "038-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "蛇屠箱",
+        7,
+        3
+      ],
+      [
+        "蛇屠箱",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      }
+    }
+  },
+  {
+    "id": "guide-22-1-5",
+    "stage": "2-2",
+    "slot": "guide-22-1",
+    "step": 5,
+    "image": "043-view.png",
+    "category": "只换费用可复现",
+    "options": [
+      [
+        "能天使",
+        2,
+        2
+      ],
+      [
+        "能天使",
+        4,
+        2
+      ],
+      [
+        "能天使",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "wait",
+        "frame_id": 43
+      },
+      "DC": {
+        "type": "wait",
+        "frame_id": 43
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      }
+    }
+  },
+  {
+    "id": "guide-22-2-1",
+    "stage": "2-2",
+    "slot": "guide-22-2",
+    "step": 1,
+    "image": "007-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        7,
+        2
+      ],
+      [
+        "讯使",
+        7,
+        3
+      ],
+      [
+        "讯使",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 7
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 7
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 7
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 7
+      }
+    }
+  },
+  {
+    "id": "guide-22-2-2",
+    "stage": "2-2",
+    "slot": "guide-22-2",
+    "step": 2,
+    "image": "013-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "克洛丝",
+        4,
+        2
+      ],
+      [
+        "克洛丝",
+        5,
+        2
+      ],
+      [
+        "克洛丝",
+        6,
+        3
+      ],
+      [
+        "克洛丝",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 13
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 13
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 13
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 13
+      }
+    }
+  },
+  {
+    "id": "guide-22-2-3",
+    "stage": "2-2",
+    "slot": "guide-22-2",
+    "step": 3,
+    "image": "028-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        5,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 28
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 28
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 28
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 28
+      }
+    }
+  },
+  {
+    "id": "guide-22-2-4",
+    "stage": "2-2",
+    "slot": "guide-22-2",
+    "step": 4,
+    "image": "038-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "蛇屠箱",
+        7,
+        3
+      ],
+      [
+        "蛇屠箱",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 38
+      }
+    }
+  },
+  {
+    "id": "guide-22-2-5",
+    "stage": "2-2",
+    "slot": "guide-22-2",
+    "step": 5,
+    "image": "043-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "能天使",
+        2,
+        2
+      ],
+      [
+        "能天使",
+        4,
+        2
+      ],
+      [
+        "能天使",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      }
+    }
+  },
+  {
+    "id": "guide-22-3-1",
+    "stage": "2-2",
+    "slot": "guide-22-3",
+    "step": 1,
+    "image": "008-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        7,
+        2
+      ],
+      [
+        "讯使",
+        7,
+        3
+      ],
+      [
+        "讯使",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      }
+    }
+  },
+  {
+    "id": "guide-22-3-2",
+    "stage": "2-2",
+    "slot": "guide-22-3",
+    "step": 2,
+    "image": "014-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "克洛丝",
+        4,
+        2
+      ],
+      [
+        "克洛丝",
+        5,
+        2
+      ],
+      [
+        "克洛丝",
+        6,
+        3
+      ],
+      [
+        "克洛丝",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 14
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 14
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 14
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 14
+      }
+    }
+  },
+  {
+    "id": "guide-22-3-3",
+    "stage": "2-2",
+    "slot": "guide-22-3",
+    "step": 3,
+    "image": "029-view.png",
+    "category": "只换费用可复现",
+    "options": [
+      [
+        "夜莺",
+        6,
+        3
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "wait",
+        "frame_id": 29
+      },
+      "DC": {
+        "type": "wait",
+        "frame_id": 29
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 29
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 29
+      }
+    }
+  },
+  {
+    "id": "guide-22-3-4",
+    "stage": "2-2",
+    "slot": "guide-22-3",
+    "step": 4,
+    "image": "039-view.png",
+    "category": "只换空间可复现",
+    "options": [
+      [
+        "棘刺",
+        7,
+        3
+      ],
+      [
+        "棘刺",
+        7,
+        4
+      ],
+      [
+        "蛇屠箱",
+        7,
+        3
+      ],
+      [
+        "蛇屠箱",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "wait",
+        "frame_id": 39
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 39
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "棘刺",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "down",
+        "frame_id": 39
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 39
+      }
+    }
+  },
+  {
+    "id": "guide-22-3-5",
+    "stage": "2-2",
+    "slot": "guide-22-3",
+    "step": 5,
+    "image": "043-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "能天使",
+        2,
+        2
+      ],
+      [
+        "能天使",
+        4,
+        2
+      ],
+      [
+        "能天使",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "right",
+        "frame_id": 43
+      }
+    }
+  },
+  {
+    "id": "guide-31-1-1",
+    "stage": "3-1",
+    "slot": "guide-31-1",
+    "step": 1,
+    "image": "008-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        6,
+        2
+      ],
+      [
+        "讯使",
+        7,
+        3
+      ],
+      [
+        "讯使",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 8
+      }
+    }
+  },
+  {
+    "id": "guide-31-1-2",
+    "stage": "3-1",
+    "slot": "guide-31-1",
+    "step": 2,
+    "image": "014-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "克洛丝",
+        4,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          4,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          4,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          4,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          4,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 14
+      }
+    }
+  },
+  {
+    "id": "guide-31-1-3",
+    "stage": "3-1",
+    "slot": "guide-31-1",
+    "step": 3,
+    "image": "028-view.png",
+    "category": "只换空间可复现",
+    "options": [
+      [
+        "夜莺",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "wait",
+        "frame_id": 28
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 28
+      },
+      "CD": {
+        "type": "wait",
+        "frame_id": 28
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 28
+      }
+    }
+  },
+  {
+    "id": "guide-31-2-1",
+    "stage": "3-1",
+    "slot": "guide-31-2",
+    "step": 1,
+    "image": "008-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        6,
+        2
+      ],
+      [
+        "讯使",
+        7,
+        3
+      ],
+      [
+        "讯使",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      }
+    }
+  },
+  {
+    "id": "guide-31-2-2",
+    "stage": "3-1",
+    "slot": "guide-31-2",
+    "step": 2,
+    "image": "014-view.png",
+    "category": "只换空间可复现",
+    "options": [
+      [
+        "克洛丝",
+        4,
+        4
+      ],
+      [
+        "克洛丝",
+        5,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          4,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          4,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 14
+      }
+    }
+  },
+  {
+    "id": "guide-31-2-3",
+    "stage": "3-1",
+    "slot": "guide-31-2",
+    "step": 3,
+    "image": "029-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        7,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 29
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 29
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 29
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 29
+      }
+    }
+  },
+  {
+    "id": "guide-31-2-4",
+    "stage": "3-1",
+    "slot": "guide-31-2",
+    "step": 4,
+    "image": "038-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "蛇屠箱",
+        6,
+        2
+      ],
+      [
+        "蛇屠箱",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 38
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 38
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 38
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 38
+      }
+    }
+  },
+  {
+    "id": "guide-31-2-5",
+    "stage": "3-1",
+    "slot": "guide-31-2",
+    "step": 5,
+    "image": "043-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "能天使",
+        3,
+        2
+      ],
+      [
+        "能天使",
+        4,
+        4
+      ],
+      [
+        "能天使",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 43
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 43
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 43
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          6,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 43
+      }
+    }
+  },
+  {
+    "id": "guide-31-3-1",
+    "stage": "3-1",
+    "slot": "guide-31-3",
+    "step": 1,
+    "image": "008-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        6,
+        2
+      ],
+      [
+        "讯使",
+        7,
+        3
+      ],
+      [
+        "讯使",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 8
+      }
+    }
+  },
+  {
+    "id": "guide-31-3-2",
+    "stage": "3-1",
+    "slot": "guide-31-3",
+    "step": 2,
+    "image": "014-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "克洛丝",
+        4,
+        4
+      ],
+      [
+        "克洛丝",
+        5,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 14
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 14
+      }
+    }
+  },
+  {
+    "id": "guide-31-3-3",
+    "stage": "3-1",
+    "slot": "guide-31-3",
+    "step": 3,
+    "image": "028-view.png",
+    "category": "只换空间可复现",
+    "options": [
+      [
+        "夜莺",
+        7,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 28
+      },
+      "DC": {
+        "type": "wait",
+        "frame_id": 28
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 28
+      },
+      "DD": {
+        "type": "wait",
+        "frame_id": 28
+      }
+    }
+  },
+  {
+    "id": "guide-31-3-4",
+    "stage": "3-1",
+    "slot": "guide-31-3",
+    "step": 4,
+    "image": "037-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "蛇屠箱",
+        6,
+        2
+      ],
+      [
+        "蛇屠箱",
+        7,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 37
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 37
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 37
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "蛇屠箱",
+        "tile": [
+          7,
+          4
+        ],
+        "direction": "up",
+        "frame_id": 37
+      }
+    }
+  },
+  {
+    "id": "guide-31-3-5",
+    "stage": "3-1",
+    "slot": "guide-31-3",
+    "step": 5,
+    "image": "042-view.png",
+    "category": "只换费用可复现",
+    "options": [
+      [
+        "能天使",
+        3,
+        2
+      ],
+      [
+        "能天使",
+        4,
+        4
+      ],
+      [
+        "能天使",
+        6,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "wait",
+        "frame_id": 42
+      },
+      "DC": {
+        "type": "wait",
+        "frame_id": 42
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          3,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 42
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          3,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 42
+      }
+    }
+  },
+  {
+    "id": "guide-24-1-1",
+    "stage": "2-4",
+    "slot": "guide-24-1",
+    "step": 1,
+    "image": "008-view.png",
+    "category": "只换空间可复现",
+    "options": [
+      [
+        "讯使",
+        1,
+        3
+      ],
+      [
+        "讯使",
+        1,
+        5
+      ],
+      [
+        "讯使",
+        2,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          2,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 8
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          2,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 8
+      }
+    }
+  },
+  {
+    "id": "guide-24-1-2",
+    "stage": "2-4",
+    "slot": "guide-24-1",
+    "step": 2,
+    "image": "013-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "克洛丝",
+        2,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 13
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 13
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 13
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 13
+      }
+    }
+  },
+  {
+    "id": "guide-24-1-3",
+    "stage": "2-4",
+    "slot": "guide-24-1",
+    "step": 3,
+    "image": "029-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        2,
+        3
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 29
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 29
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 29
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 29
+      }
+    }
+  },
+  {
+    "id": "guide-24-1-4",
+    "stage": "2-4",
+    "slot": "guide-24-1",
+    "step": 4,
+    "image": "040-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        2,
+        5
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 40
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 40
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 40
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 40
+      }
+    }
+  },
+  {
+    "id": "guide-24-1-5",
+    "stage": "2-4",
+    "slot": "guide-24-1",
+    "step": 5,
+    "image": "044-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "棘刺",
+        1,
+        3
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "棘刺",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 44
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "棘刺",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 44
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "棘刺",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 44
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "棘刺",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 44
+      }
+    }
+  },
+  {
+    "id": "guide-24-2-1",
+    "stage": "2-4",
+    "slot": "guide-24-2",
+    "step": 1,
+    "image": "008-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        1,
+        3
+      ],
+      [
+        "讯使",
+        1,
+        5
+      ],
+      [
+        "讯使",
+        2,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 8
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          1,
+          3
+        ],
+        "direction": "up",
+        "frame_id": 8
+      }
+    }
+  },
+  {
+    "id": "guide-24-2-2",
+    "stage": "2-4",
+    "slot": "guide-24-2",
+    "step": 2,
+    "image": "012-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "克洛丝",
+        2,
+        3
+      ],
+      [
+        "克洛丝",
+        2,
+        4
+      ],
+      [
+        "克洛丝",
+        2,
+        5
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 12
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 12
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 12
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 12
+      }
+    }
+  },
+  {
+    "id": "guide-24-2-3",
+    "stage": "2-4",
+    "slot": "guide-24-2",
+    "step": 3,
+    "image": "023-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        2,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 23
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 23
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 23
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 23
+      }
+    }
+  },
+  {
+    "id": "guide-24-2-4",
+    "stage": "2-4",
+    "slot": "guide-24-2",
+    "step": 4,
+    "image": "032-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "炎熔",
+        2,
+        4
+      ],
+      [
+        "炎熔",
+        2,
+        5
+      ],
+      [
+        "能天使",
+        2,
+        4
+      ],
+      [
+        "能天使",
+        2,
+        5
+      ],
+      [
+        "艾雅法拉",
+        2,
+        4
+      ],
+      [
+        "艾雅法拉",
+        2,
+        5
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 32
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 32
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 32
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "能天使",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 32
+      }
+    }
+  },
+  {
+    "id": "guide-24-2-5",
+    "stage": "2-4",
+    "slot": "guide-24-2",
+    "step": 5,
+    "image": "036-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        2,
+        5
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 36
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 36
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 36
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          5
+        ],
+        "direction": "left",
+        "frame_id": 36
+      }
+    }
+  },
+  {
+    "id": "guide-24-3-1",
+    "stage": "2-4",
+    "slot": "guide-24-3",
+    "step": 1,
+    "image": "007-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "讯使",
+        1,
+        3
+      ],
+      [
+        "讯使",
+        1,
+        5
+      ],
+      [
+        "讯使",
+        2,
+        2
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          2,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 7
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          2,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 7
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          2,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 7
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          2,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 7
+      }
+    }
+  },
+  {
+    "id": "guide-24-3-2",
+    "stage": "2-4",
+    "slot": "guide-24-3",
+    "step": 2,
+    "image": "011-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "克洛丝",
+        2,
+        4
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 11
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 11
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 11
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          2,
+          4
+        ],
+        "direction": "left",
+        "frame_id": 11
+      }
+    }
+  },
+  {
+    "id": "guide-24-3-3",
+    "stage": "2-4",
+    "slot": "guide-24-3",
+    "step": 3,
+    "image": "024-view.png",
+    "category": "同结果且交叉不变",
+    "options": [
+      [
+        "夜莺",
+        2,
+        3
+      ]
+    ],
+    "cells": {
+      "CC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 24
+      },
+      "DC": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 24
+      },
+      "CD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 24
+      },
+      "DD": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          2,
+          3
+        ],
+        "direction": "left",
+        "frame_id": 24
+      }
+    }
+  }
+]

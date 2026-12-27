@@ -1,0 +1,2857 @@
+{
+  "stage": "1-7",
+  "scope": "single rehearsal, manually selected normal camera frames, offline",
+  "actions": 0,
+  "counts_toward_study": false,
+  "settings": {
+    "boxes_xyxy": {
+      "cost": [
+        1201,
+        494,
+        1273,
+        538
+      ],
+      "slots": [
+        1238,
+        549,
+        1267,
+        575
+      ],
+      "enemies": [
+        540,
+        18,
+        620,
+        44
+      ],
+      "life": [
+        740,
+        18,
+        782,
+        44
+      ]
+    },
+    "training_card_xyxy": [
+      695,
+      604,
+      724,
+      622
+    ],
+    "cutoff": 145,
+    "min_sim": 0.72,
+    "margin": 0.04
+  },
+  "train": [
+    {
+      "file": "027-decision.png",
+      "sha256": "70e27e3164798c09169b10cdfa50dffe339f6348bb87a41f6273397052266e42",
+      "label": {
+        "cost": 18,
+        "slots": 8,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      }
+    },
+    {
+      "file": "028-pre-drop.png",
+      "sha256": "1ae7ecce7fe10663e950d3042a78e285bc4c23848576151ab26523295f669dbc",
+      "label": {
+        "cost": 20,
+        "slots": 8,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      }
+    },
+    {
+      "file": "031-feedback.png",
+      "sha256": "88c9fd5600fe04d9f8a6cf35ae4e51d5b23052e25114ae80fd0d559eec9c0219",
+      "label": {
+        "cost": 14,
+        "slots": 7,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      }
+    },
+    {
+      "file": "038-pre-drop.png",
+      "sha256": "85ef9d90ffa589818d54fe8b5de174712e5fff147c6ec06e6e53e49bc657eceb",
+      "label": {
+        "cost": 33,
+        "slots": 6,
+        "kills": 8,
+        "total": 41,
+        "life": 10
+      }
+    },
+    {
+      "file": "042-view.png",
+      "sha256": "51d79f38678f1c683952529afd3b68a5640a6cd76444ffaaabe9968189cebe66",
+      "label": {
+        "cost": 20,
+        "slots": 5,
+        "kills": 10,
+        "total": 41,
+        "life": 10
+      }
+    }
+  ],
+  "template_counts": {
+    "/": 5,
+    "0": 11,
+    "1": 14,
+    "2": 2,
+    "3": 2,
+    "4": 6,
+    "5": 1,
+    "6": 1,
+    "7": 1,
+    "8": 4,
+    "9": 1
+  },
+  "templates": [
+    {
+      "symbol": "1",
+      "file": "027-decision.png",
+      "region": "cost",
+      "rect": [
+        1214,
+        500,
+        12,
+        32
+      ]
+    },
+    {
+      "symbol": "8",
+      "file": "027-decision.png",
+      "region": "cost",
+      "rect": [
+        1233,
+        499,
+        24,
+        33
+      ]
+    },
+    {
+      "symbol": "8",
+      "file": "027-decision.png",
+      "region": "slots",
+      "rect": [
+        1246,
+        555,
+        11,
+        14
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "027-decision.png",
+      "region": "enemies",
+      "rect": [
+        554,
+        22,
+        14,
+        17
+      ]
+    },
+    {
+      "symbol": "/",
+      "file": "027-decision.png",
+      "region": "enemies",
+      "rect": [
+        570,
+        22,
+        10,
+        16
+      ]
+    },
+    {
+      "symbol": "4",
+      "file": "027-decision.png",
+      "region": "enemies",
+      "rect": [
+        582,
+        22,
+        12,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "027-decision.png",
+      "region": "enemies",
+      "rect": [
+        596,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "027-decision.png",
+      "region": "life",
+      "rect": [
+        748,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "027-decision.png",
+      "region": "life",
+      "rect": [
+        756,
+        22,
+        15,
+        17
+      ]
+    },
+    {
+      "symbol": "2",
+      "file": "028-pre-drop.png",
+      "region": "cost",
+      "rect": [
+        1208,
+        499,
+        22,
+        33
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "028-pre-drop.png",
+      "region": "cost",
+      "rect": [
+        1234,
+        499,
+        29,
+        33
+      ]
+    },
+    {
+      "symbol": "8",
+      "file": "028-pre-drop.png",
+      "region": "slots",
+      "rect": [
+        1246,
+        555,
+        11,
+        14
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "028-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        554,
+        22,
+        14,
+        17
+      ]
+    },
+    {
+      "symbol": "/",
+      "file": "028-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        570,
+        22,
+        10,
+        16
+      ]
+    },
+    {
+      "symbol": "4",
+      "file": "028-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        582,
+        22,
+        12,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "028-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        596,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "028-pre-drop.png",
+      "region": "life",
+      "rect": [
+        748,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "028-pre-drop.png",
+      "region": "life",
+      "rect": [
+        756,
+        22,
+        15,
+        17
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "028-pre-drop.png",
+      "region": "card",
+      "rect": [
+        698,
+        604,
+        6,
+        17
+      ]
+    },
+    {
+      "symbol": "9",
+      "file": "028-pre-drop.png",
+      "region": "card",
+      "rect": [
+        707,
+        604,
+        12,
+        17
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "031-feedback.png",
+      "region": "cost",
+      "rect": [
+        1214,
+        500,
+        12,
+        32
+      ]
+    },
+    {
+      "symbol": "4",
+      "file": "031-feedback.png",
+      "region": "cost",
+      "rect": [
+        1233,
+        500,
+        25,
+        32
+      ]
+    },
+    {
+      "symbol": "7",
+      "file": "031-feedback.png",
+      "region": "slots",
+      "rect": [
+        1246,
+        555,
+        10,
+        14
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "031-feedback.png",
+      "region": "enemies",
+      "rect": [
+        554,
+        22,
+        14,
+        17
+      ]
+    },
+    {
+      "symbol": "/",
+      "file": "031-feedback.png",
+      "region": "enemies",
+      "rect": [
+        570,
+        22,
+        10,
+        16
+      ]
+    },
+    {
+      "symbol": "4",
+      "file": "031-feedback.png",
+      "region": "enemies",
+      "rect": [
+        582,
+        22,
+        12,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "031-feedback.png",
+      "region": "enemies",
+      "rect": [
+        596,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "031-feedback.png",
+      "region": "life",
+      "rect": [
+        748,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "031-feedback.png",
+      "region": "life",
+      "rect": [
+        756,
+        22,
+        15,
+        17
+      ]
+    },
+    {
+      "symbol": "3",
+      "file": "038-pre-drop.png",
+      "region": "cost",
+      "rect": [
+        1211,
+        499,
+        23,
+        33
+      ]
+    },
+    {
+      "symbol": "3",
+      "file": "038-pre-drop.png",
+      "region": "cost",
+      "rect": [
+        1238,
+        499,
+        23,
+        33
+      ]
+    },
+    {
+      "symbol": "6",
+      "file": "038-pre-drop.png",
+      "region": "slots",
+      "rect": [
+        1246,
+        555,
+        11,
+        14
+      ]
+    },
+    {
+      "symbol": "8",
+      "file": "038-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        556,
+        22,
+        12,
+        17
+      ]
+    },
+    {
+      "symbol": "/",
+      "file": "038-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        569,
+        22,
+        10,
+        16
+      ]
+    },
+    {
+      "symbol": "4",
+      "file": "038-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        581,
+        22,
+        12,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "038-pre-drop.png",
+      "region": "enemies",
+      "rect": [
+        595,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "038-pre-drop.png",
+      "region": "life",
+      "rect": [
+        748,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "038-pre-drop.png",
+      "region": "life",
+      "rect": [
+        756,
+        22,
+        15,
+        17
+      ]
+    },
+    {
+      "symbol": "2",
+      "file": "042-view.png",
+      "region": "cost",
+      "rect": [
+        1208,
+        499,
+        22,
+        33
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "042-view.png",
+      "region": "cost",
+      "rect": [
+        1234,
+        499,
+        29,
+        33
+      ]
+    },
+    {
+      "symbol": "5",
+      "file": "042-view.png",
+      "region": "slots",
+      "rect": [
+        1246,
+        555,
+        10,
+        14
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "042-view.png",
+      "region": "enemies",
+      "rect": [
+        550,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "042-view.png",
+      "region": "enemies",
+      "rect": [
+        559,
+        22,
+        14,
+        17
+      ]
+    },
+    {
+      "symbol": "/",
+      "file": "042-view.png",
+      "region": "enemies",
+      "rect": [
+        576,
+        22,
+        9,
+        16
+      ]
+    },
+    {
+      "symbol": "4",
+      "file": "042-view.png",
+      "region": "enemies",
+      "rect": [
+        587,
+        22,
+        12,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "042-view.png",
+      "region": "enemies",
+      "rect": [
+        601,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "1",
+      "file": "042-view.png",
+      "region": "life",
+      "rect": [
+        748,
+        22,
+        6,
+        16
+      ]
+    },
+    {
+      "symbol": "0",
+      "file": "042-view.png",
+      "region": "life",
+      "rect": [
+        756,
+        22,
+        15,
+        17
+      ]
+    }
+  ],
+  "metrics": {
+    "frames": 13,
+    "exact_frames": 13,
+    "n": 65,
+    "correct": 65,
+    "rejected": 0,
+    "fields": {
+      "cost": {
+        "n": 13,
+        "correct": 13,
+        "rejected": 0,
+        "distinct_values": [
+          11,
+          13,
+          17,
+          18,
+          20,
+          22,
+          24,
+          31,
+          32,
+          34,
+          59,
+          62
+        ],
+        "unseen_n": 10,
+        "unseen_correct": 10
+      },
+      "slots": {
+        "n": 13,
+        "correct": 13,
+        "rejected": 0,
+        "distinct_values": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "unseen_n": 5,
+        "unseen_correct": 5
+      },
+      "kills": {
+        "n": 13,
+        "correct": 13,
+        "rejected": 0,
+        "distinct_values": [
+          0,
+          4,
+          6,
+          8,
+          13,
+          15,
+          33
+        ],
+        "unseen_n": 9,
+        "unseen_correct": 9
+      },
+      "total": {
+        "n": 13,
+        "correct": 13,
+        "rejected": 0,
+        "distinct_values": [
+          41
+        ],
+        "unseen_n": 0,
+        "unseen_correct": 0
+      },
+      "life": {
+        "n": 13,
+        "correct": 13,
+        "rejected": 0,
+        "distinct_values": [
+          10
+        ],
+        "unseen_n": 0,
+        "unseen_correct": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "file": "026-view.png",
+      "sha256": "af9cfdc119bce8b93856e1c2d168e883100f3cfe24e32899951c7bc925156968",
+      "predicted": {
+        "cost": 11,
+        "slots": 8,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 11,
+        "slots": 8,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "11",
+          "hits": [
+            {
+              "rect": [
+                1219,
+                500,
+                12,
+                32
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.32542,
+              "template": 20
+            },
+            {
+              "rect": [
+                1238,
+                500,
+                12,
+                32
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.32542,
+              "template": 20
+            }
+          ]
+        },
+        "slots": {
+          "text": "8",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "8",
+              "nearest": "8",
+              "similarity": 1.0,
+              "gap": 0.13531,
+              "template": 11
+            }
+          ]
+        },
+        "enemies": {
+          "text": "0/41",
+          "hits": [
+            {
+              "rect": [
+                554,
+                22,
+                14,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.26246,
+              "template": 42
+            },
+            {
+              "rect": [
+                570,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                582,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.31839,
+              "template": 34
+            },
+            {
+              "rect": [
+                596,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 0.99774,
+              "gap": 0.26379,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "032-decision.png",
+      "sha256": "36e5a34cc890bdbdf980bebde2a49f0782b0613e124b5f68ca4717cfe34cb01f",
+      "predicted": {
+        "cost": 20,
+        "slots": 7,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 20,
+        "slots": 7,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "20",
+          "hits": [
+            {
+              "rect": [
+                1208,
+                499,
+                22,
+                33
+              ],
+              "symbol": "2",
+              "nearest": "2",
+              "similarity": 1.0,
+              "gap": 0.18774,
+              "template": 38
+            },
+            {
+              "rect": [
+                1234,
+                499,
+                29,
+                33
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.26389,
+              "template": 39
+            }
+          ]
+        },
+        "slots": {
+          "text": "7",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                10,
+                14
+              ],
+              "symbol": "7",
+              "nearest": "7",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 22
+            }
+          ]
+        },
+        "enemies": {
+          "text": "0/41",
+          "hits": [
+            {
+              "rect": [
+                554,
+                22,
+                14,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.26246,
+              "template": 42
+            },
+            {
+              "rect": [
+                570,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                582,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.31839,
+              "template": 34
+            },
+            {
+              "rect": [
+                596,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "033-pre-drop.png",
+      "sha256": "d1b83154cf4e9141b9292b609ca5a1b81d24ce8ec19e277779e0a17e7278159a",
+      "predicted": {
+        "cost": 22,
+        "slots": 7,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 22,
+        "slots": 7,
+        "kills": 0,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "22",
+          "hits": [
+            {
+              "rect": [
+                1212,
+                499,
+                22,
+                33
+              ],
+              "symbol": "2",
+              "nearest": "2",
+              "similarity": 1.0,
+              "gap": 0.18774,
+              "template": 38
+            },
+            {
+              "rect": [
+                1238,
+                499,
+                22,
+                33
+              ],
+              "symbol": "2",
+              "nearest": "2",
+              "similarity": 0.9999,
+              "gap": 0.18887,
+              "template": 38
+            }
+          ]
+        },
+        "slots": {
+          "text": "7",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                10,
+                14
+              ],
+              "symbol": "7",
+              "nearest": "7",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 22
+            }
+          ]
+        },
+        "enemies": {
+          "text": "0/41",
+          "hits": [
+            {
+              "rect": [
+                554,
+                22,
+                14,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.26246,
+              "template": 42
+            },
+            {
+              "rect": [
+                570,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                582,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.31839,
+              "template": 34
+            },
+            {
+              "rect": [
+                596,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "036-feedback.png",
+      "sha256": "12077775be7bbc88e1f0b3bf9158d14022999bde4f1b195874a4dbf27860a919",
+      "predicted": {
+        "cost": 24,
+        "slots": 6,
+        "kills": 4,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 24,
+        "slots": 6,
+        "kills": 4,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "24",
+          "hits": [
+            {
+              "rect": [
+                1210,
+                499,
+                22,
+                33
+              ],
+              "symbol": "2",
+              "nearest": "2",
+              "similarity": 0.9999,
+              "gap": 0.18887,
+              "template": 38
+            },
+            {
+              "rect": [
+                1236,
+                500,
+                25,
+                32
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 21
+            }
+          ]
+        },
+        "slots": {
+          "text": "6",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "6",
+              "nearest": "6",
+              "similarity": 1.0,
+              "gap": 0.17623,
+              "template": 31
+            }
+          ]
+        },
+        "enemies": {
+          "text": "4/41",
+          "hits": [
+            {
+              "rect": [
+                556,
+                23,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.99726,
+              "gap": 0.30979,
+              "template": 34
+            },
+            {
+              "rect": [
+                570,
+                23,
+                9,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.22695,
+              "template": 43
+            },
+            {
+              "rect": [
+                581,
+                23,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.99865,
+              "gap": 0.32168,
+              "template": 44
+            },
+            {
+              "rect": [
+                595,
+                23,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "037-decision.png",
+      "sha256": "9bb52ec1efaba6578a8d8bcfcde76f0be37359fdb7a4e68685b47372f839d2e7",
+      "predicted": {
+        "cost": 31,
+        "slots": 6,
+        "kills": 6,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 31,
+        "slots": 6,
+        "kills": 6,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "31",
+          "hits": [
+            {
+              "rect": [
+                1215,
+                499,
+                23,
+                33
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.9999,
+              "gap": 0.12916,
+              "template": 30
+            },
+            {
+              "rect": [
+                1242,
+                500,
+                12,
+                32
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.32542,
+              "template": 20
+            }
+          ]
+        },
+        "slots": {
+          "text": "6",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "6",
+              "nearest": "6",
+              "similarity": 1.0,
+              "gap": 0.17623,
+              "template": 31
+            }
+          ]
+        },
+        "enemies": {
+          "text": "6/41",
+          "hits": [
+            {
+              "rect": [
+                556,
+                22,
+                12,
+                17
+              ],
+              "symbol": "6",
+              "nearest": "6",
+              "similarity": 0.96428,
+              "gap": 0.17802,
+              "template": 31
+            },
+            {
+              "rect": [
+                569,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                581,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.31839,
+              "template": 34
+            },
+            {
+              "rect": [
+                595,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "041-feedback.png",
+      "sha256": "ae671a5a82b47f07be35ea268f3a31e80c01361698bb59eafa4c42b319fdad07",
+      "predicted": {
+        "cost": 13,
+        "slots": 5,
+        "kills": 8,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 13,
+        "slots": 5,
+        "kills": 8,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "13",
+          "hits": [
+            {
+              "rect": [
+                1215,
+                500,
+                12,
+                32
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.32542,
+              "template": 20
+            },
+            {
+              "rect": [
+                1234,
+                499,
+                23,
+                33
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 1.0,
+              "gap": 0.1295,
+              "template": 30
+            }
+          ]
+        },
+        "slots": {
+          "text": "5",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                10,
+                14
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 1.0,
+              "gap": 0.15264,
+              "template": 40
+            }
+          ]
+        },
+        "enemies": {
+          "text": "8/41",
+          "hits": [
+            {
+              "rect": [
+                556,
+                22,
+                12,
+                17
+              ],
+              "symbol": "8",
+              "nearest": "8",
+              "similarity": 1.0,
+              "gap": 0.15264,
+              "template": 32
+            },
+            {
+              "rect": [
+                569,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                581,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.31839,
+              "template": 34
+            },
+            {
+              "rect": [
+                595,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "043-decision.png",
+      "sha256": "c348e0f7e0214b398faee1220566ccb37ac91c119082383a8d66fb9c983ac2a4",
+      "predicted": {
+        "cost": 32,
+        "slots": 5,
+        "kills": 13,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 32,
+        "slots": 5,
+        "kills": 13,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "32",
+          "hits": [
+            {
+              "rect": [
+                1211,
+                499,
+                23,
+                33
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.9999,
+              "gap": 0.12916,
+              "template": 30
+            },
+            {
+              "rect": [
+                1238,
+                499,
+                22,
+                33
+              ],
+              "symbol": "2",
+              "nearest": "2",
+              "similarity": 0.99981,
+              "gap": 0.18938,
+              "template": 38
+            }
+          ]
+        },
+        "slots": {
+          "text": "5",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                10,
+                14
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 1.0,
+              "gap": 0.15264,
+              "template": 40
+            }
+          ]
+        },
+        "enemies": {
+          "text": "13/41",
+          "hits": [
+            {
+              "rect": [
+                551,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            },
+            {
+              "rect": [
+                560,
+                22,
+                11,
+                17
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.96187,
+              "gap": 0.10755,
+              "template": 30
+            },
+            {
+              "rect": [
+                573,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                585,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.99865,
+              "gap": 0.32168,
+              "template": 44
+            },
+            {
+              "rect": [
+                599,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "044-pre-drop.png",
+      "sha256": "0bec3be249240da2c4fcf42a493e6c283b0b1e730c1353e874c7df8126d08874",
+      "predicted": {
+        "cost": 34,
+        "slots": 5,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 34,
+        "slots": 5,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "34",
+          "hits": [
+            {
+              "rect": [
+                1210,
+                499,
+                23,
+                33
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.99988,
+              "gap": 0.12689,
+              "template": 29
+            },
+            {
+              "rect": [
+                1237,
+                500,
+                25,
+                32
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 21
+            }
+          ]
+        },
+        "slots": {
+          "text": "5",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                10,
+                14
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 1.0,
+              "gap": 0.15264,
+              "template": 40
+            }
+          ]
+        },
+        "enemies": {
+          "text": "15/41",
+          "hits": [
+            {
+              "rect": [
+                551,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            },
+            {
+              "rect": [
+                560,
+                22,
+                11,
+                17
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 0.96028,
+              "gap": 0.10361,
+              "template": 40
+            },
+            {
+              "rect": [
+                573,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                585,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.99865,
+              "gap": 0.32168,
+              "template": 44
+            },
+            {
+              "rect": [
+                599,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "047-feedback.png",
+      "sha256": "aab49f01abf62fd70923e25fb178aa2280566878df1f8ea24cb4752e8567d6ca",
+      "predicted": {
+        "cost": 17,
+        "slots": 4,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 17,
+        "slots": 4,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "17",
+          "hits": [
+            {
+              "rect": [
+                1215,
+                500,
+                12,
+                32
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 0.99924,
+              "gap": 0.32284,
+              "template": 20
+            },
+            {
+              "rect": [
+                1233,
+                500,
+                23,
+                32
+              ],
+              "symbol": "7",
+              "nearest": "7",
+              "similarity": 0.96511,
+              "gap": 0.11243,
+              "template": 22
+            }
+          ]
+        },
+        "slots": {
+          "text": "4",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.96345,
+              "gap": 0.32865,
+              "template": 44
+            }
+          ]
+        },
+        "enemies": {
+          "text": "15/41",
+          "hits": [
+            {
+              "rect": [
+                551,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            },
+            {
+              "rect": [
+                560,
+                22,
+                11,
+                17
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 0.96028,
+              "gap": 0.10361,
+              "template": 40
+            },
+            {
+              "rect": [
+                573,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                585,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.99865,
+              "gap": 0.32168,
+              "template": 44
+            },
+            {
+              "rect": [
+                599,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "048-check.png",
+      "sha256": "d5e8fd588ef7721bc879434d83c739a390dbc8b3ccd4735e795772003daf5f3d",
+      "predicted": {
+        "cost": 18,
+        "slots": 4,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 18,
+        "slots": 4,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "18",
+          "hits": [
+            {
+              "rect": [
+                1214,
+                500,
+                12,
+                32
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.32542,
+              "template": 20
+            },
+            {
+              "rect": [
+                1233,
+                499,
+                24,
+                33
+              ],
+              "symbol": "8",
+              "nearest": "8",
+              "similarity": 1.0,
+              "gap": 0.12841,
+              "template": 1
+            }
+          ]
+        },
+        "slots": {
+          "text": "4",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.96345,
+              "gap": 0.32865,
+              "template": 44
+            }
+          ]
+        },
+        "enemies": {
+          "text": "15/41",
+          "hits": [
+            {
+              "rect": [
+                551,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            },
+            {
+              "rect": [
+                560,
+                22,
+                11,
+                17
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 0.96028,
+              "gap": 0.10361,
+              "template": 40
+            },
+            {
+              "rect": [
+                573,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                585,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.99865,
+              "gap": 0.32168,
+              "template": 44
+            },
+            {
+              "rect": [
+                599,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "049-after-speed.png",
+      "sha256": "1d6021b98efd49cbdc5eafba456912fe14df85ed5cf8e76f48ba23193a6c3df8",
+      "predicted": {
+        "cost": 20,
+        "slots": 4,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 20,
+        "slots": 4,
+        "kills": 15,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "20",
+          "hits": [
+            {
+              "rect": [
+                1208,
+                499,
+                22,
+                33
+              ],
+              "symbol": "2",
+              "nearest": "2",
+              "similarity": 1.0,
+              "gap": 0.18774,
+              "template": 38
+            },
+            {
+              "rect": [
+                1234,
+                499,
+                29,
+                33
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.26389,
+              "template": 39
+            }
+          ]
+        },
+        "slots": {
+          "text": "4",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.96345,
+              "gap": 0.32865,
+              "template": 44
+            }
+          ]
+        },
+        "enemies": {
+          "text": "15/41",
+          "hits": [
+            {
+              "rect": [
+                551,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            },
+            {
+              "rect": [
+                560,
+                22,
+                11,
+                17
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 0.96028,
+              "gap": 0.10361,
+              "template": 40
+            },
+            {
+              "rect": [
+                573,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                585,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.99865,
+              "gap": 0.32168,
+              "template": 44
+            },
+            {
+              "rect": [
+                599,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 0.99774,
+              "gap": 0.26379,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "late/capture-00001.png",
+      "sha256": "c2a36235de04676d1a8c06722dfe08f761065e318089fe7229e60cf960791662",
+      "predicted": {
+        "cost": 59,
+        "slots": 4,
+        "kills": 33,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 59,
+        "slots": 4,
+        "kills": 33,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "59",
+          "hits": [
+            {
+              "rect": [
+                1210,
+                500,
+                23,
+                32
+              ],
+              "symbol": "5",
+              "nearest": "5",
+              "similarity": 0.9519,
+              "gap": 0.10422,
+              "template": 40
+            },
+            {
+              "rect": [
+                1236,
+                499,
+                24,
+                33
+              ],
+              "symbol": "9",
+              "nearest": "9",
+              "similarity": 0.97474,
+              "gap": 0.27827,
+              "template": 19
+            }
+          ]
+        },
+        "slots": {
+          "text": "4",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.96345,
+              "gap": 0.32865,
+              "template": 44
+            }
+          ]
+        },
+        "enemies": {
+          "text": "33/41",
+          "hits": [
+            {
+              "rect": [
+                549,
+                22,
+                11,
+                17
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.96187,
+              "gap": 0.10755,
+              "template": 30
+            },
+            {
+              "rect": [
+                563,
+                22,
+                11,
+                17
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.95552,
+              "gap": 0.103,
+              "template": 29
+            },
+            {
+              "rect": [
+                576,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                588,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.31895,
+              "template": 44
+            },
+            {
+              "rect": [
+                602,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "late/capture-00002.png",
+      "sha256": "2fd971c2f6975cf8cd7724ac41db830a35bb2eae8002a9715047ba7df76c3123",
+      "predicted": {
+        "cost": 62,
+        "slots": 4,
+        "kills": 33,
+        "total": 41,
+        "life": 10
+      },
+      "label": {
+        "cost": 62,
+        "slots": 4,
+        "kills": 33,
+        "total": 41,
+        "life": 10
+      },
+      "details": {
+        "cost": {
+          "text": "62",
+          "hits": [
+            {
+              "rect": [
+                1211,
+                500,
+                24,
+                32
+              ],
+              "symbol": "6",
+              "nearest": "6",
+              "similarity": 0.97634,
+              "gap": 0.13504,
+              "template": 31
+            },
+            {
+              "rect": [
+                1238,
+                499,
+                22,
+                33
+              ],
+              "symbol": "2",
+              "nearest": "2",
+              "similarity": 0.9999,
+              "gap": 0.18887,
+              "template": 38
+            }
+          ]
+        },
+        "slots": {
+          "text": "4",
+          "hits": [
+            {
+              "rect": [
+                1246,
+                555,
+                11,
+                14
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 0.96345,
+              "gap": 0.32865,
+              "template": 44
+            }
+          ]
+        },
+        "enemies": {
+          "text": "33/41",
+          "hits": [
+            {
+              "rect": [
+                549,
+                22,
+                11,
+                17
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.959,
+              "gap": 0.10846,
+              "template": 30
+            },
+            {
+              "rect": [
+                563,
+                22,
+                11,
+                17
+              ],
+              "symbol": "3",
+              "nearest": "3",
+              "similarity": 0.95552,
+              "gap": 0.103,
+              "template": 29
+            },
+            {
+              "rect": [
+                576,
+                22,
+                10,
+                16
+              ],
+              "symbol": "/",
+              "nearest": "/",
+              "similarity": 1.0,
+              "gap": 0.2158,
+              "template": 33
+            },
+            {
+              "rect": [
+                588,
+                22,
+                12,
+                16
+              ],
+              "symbol": "4",
+              "nearest": "4",
+              "similarity": 1.0,
+              "gap": 0.31895,
+              "template": 44
+            },
+            {
+              "rect": [
+                602,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.30381,
+              "template": 45
+            }
+          ]
+        },
+        "life": {
+          "text": "10",
+          "hits": [
+            {
+              "rect": [
+                748,
+                22,
+                6,
+                16
+              ],
+              "symbol": "1",
+              "nearest": "1",
+              "similarity": 1.0,
+              "gap": 0.31782,
+              "template": 46
+            },
+            {
+              "rect": [
+                756,
+                22,
+                15,
+                17
+              ],
+              "symbol": "0",
+              "nearest": "0",
+              "similarity": 1.0,
+              "gap": 0.265,
+              "template": 47
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+﻿关卡,局次,帧,目视标注,程序读数,有符号误差,相对 runs 路径,SHA-256
+2-1,test-E1,008-view.png,11,11,0,formal28/runs/test-E1/008-view.png,68805a837f329317764f61032776d5a6a661d012799e2a44c8725f7b0e8ed2a2
+2-1,test-E2,008-view.png,11,11,0,formal28/runs/test-E2/008-view.png,0b98741b1e50570cc241027475612d46749eb254a10db65c56791fe4fee7c34c
+2-1,test-E3,008-view.png,12,12,0,formal28/runs/test-E3/008-view.png,4dfc84e9c0d0f12761b4314b344183f44714fe4a2c61d9cd86399c30b441af28
+2-1,test-F1,008-view.png,11,11,0,formal28/runs/test-F1/008-view.png,7fa57208dd99ed968c12e90fe8357fdc8cfb985cae2b1e1008b8cd18b0c546f2
+2-1,test-F2,008-view.png,11,11,0,formal28/runs/test-F2/008-view.png,cc80c2d265adfe916c977a1b432d92cd0e8a7a590defcf55b74c53db68d23edf
+2-1,test-F3,008-view.png,11,11,0,formal28/runs/test-F3/008-view.png,2bd48cd7e9231e8e5f530bc69d66730e2788ddab8ad3cea79ec2d853dd641c41
+2-4,test-E1,013-view.png,9,9,0,round2c/runs/test-E1/013-view.png,48dacb6352c80882262d0dab357e62553791d20260a5d0bf3da37b6252616050
+2-4,test-E1,040-view.png,19,19,0,round2c/runs/test-E1/040-view.png,1171a8e5656d65d950ebd80bd71a945650e4b4d53e2f4e26f836a7a04d0b9bfd
+2-4,test-E2,013-view.png,9,9,0,round2c/runs/test-E2/013-view.png,10e6e245f233b9b92432dbc052a6c1a05fcd688b96f1086d7f0a0247580268aa
+2-4,test-E2,038-view.png,23,23,0,round2c/runs/test-E2/038-view.png,268a7f22b791e3d0913a4fff9f17e9bc176203b635181e277174937a36a2cfe4
+2-4,test-E2,047-view.png,80,80,0,round2c/runs/test-E2/047-view.png,1583bb294eef870968812fc2bb2f6b17559d74e537827e3cd0ce27e7dd5d88bb
+2-4,test-E3,013-view.png,9,9,0,round2c/runs/test-E3/013-view.png,f52cedbb1a53e48351fbc180196803f7587a8af9f13451aac56c444e85794cc5
+2-4,test-E3,040-view.png,13,13,0,round2c/runs/test-E3/040-view.png,b59e16e37167934d347b3ae926fb2e04eee231f4cb3f29986a62c198812e2a39
+2-4,test-E3,056-view.png,99,99,0,round2c/runs/test-E3/056-view.png,8837c71c2acab30c747934ad7c22887486bfc9c63e0d5f03fc37efa8abf5c8c0
+2-4,test-F1,013-view.png,9,9,0,round2c/runs/test-F1/013-view.png,2aa6d401ff1438c727fcb54a8e9fe0df26295b06bebfdddfab53dc09c92a44a2
+2-4,test-F1,042-view.png,13,13,0,round2c/runs/test-F1/042-view.png,8d31176787f943c03d2c492673c0eb842f1d47eb943b8aafe09a784d6b531f9a
+2-4,test-F2,013-view.png,9,9,0,round2c/runs/test-F2/013-view.png,a45905861647d4b8a7a487a707e8dc482046bfba6167a75dc8a89bfb59d35329
+2-4,test-F2,036-view.png,21,21,0,round2c/runs/test-F2/036-view.png,1c2e7f6c80ad75ce8925cb66a268154ed4f745c15351baf8c7df353bf1f25333
+2-4,test-F2,046-view.png,85,85,0,round2c/runs/test-F2/046-view.png,717ffb10b632c9d200b5239f4f9127a09fdc89a928767abd085e7b8d35dd2813
+2-4,test-F3,013-view.png,8,8,0,round2c/runs/test-F3/013-view.png,db1d0a44194c25fd78f6d9fa1186d8a4bcfa937c4451889ce5f261c4b08e6384
+2-4,test-F3,036-view.png,21,21,0,round2c/runs/test-F3/036-view.png,594b7aca67213c90d5febfb9153d4f62a7782f7b782ecd1f2dcc03424489432a
+2-4,test-F3,046-view.png,84,84,0,round2c/runs/test-F3/046-view.png,0070ef316985850edfcaab5846418daca0dcb8432cc2606aff2c9b6be36909d9

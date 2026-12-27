@@ -1,0 +1,30 @@
+{
+  "fixed-22": {
+    "placements": 24,
+    "sent": 24,
+    "readable": 14,
+    "match": 12,
+    "joint_first": 12
+  },
+  "fixed-24": {
+    "placements": 21,
+    "sent": 18,
+    "readable": 15,
+    "match": 15,
+    "joint_first": 15
+  },
+  "edge-24": {
+    "placements": 24,
+    "sent": 24,
+    "readable": 21,
+    "match": 21,
+    "joint_first": 21
+  },
+  "2-4-first": {
+    "placements": 6,
+    "sent": 6,
+    "readable": 6,
+    "match": 6,
+    "joint_first": 6
+  }
+}

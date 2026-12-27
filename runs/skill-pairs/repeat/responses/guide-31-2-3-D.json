@@ -1,0 +1,84 @@
+{
+  "id": "guide-31-2-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1954,
+          "completion_tokens": 63,
+          "cost_micro_cny": 4412,
+          "elapsed_ms": 1363
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺唯一已确认可部署格为[7,2]，面向左时治疗范围可同时覆盖已部署的讯使与克洛丝。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1923,
+          "completion_tokens": 60,
+          "cost_micro_cny": 4326,
+          "elapsed_ms": 1428
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "已有讯使阻挡与克洛丝射手，夜莺可支付且落在[7,2]可同时治疗两人并覆盖要道，当前应补医疗。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8738,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "44868f0bda7d8dd043930dd3333dce0a56689de59992cd0a335ed0b83956a8f6",
+    "context_sha256": "7c6a65e5db3d9f2f1a045140057024753a56741cd47b8dbdb8bb26eeff95895d",
+    "elapsed_ms": 1524,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

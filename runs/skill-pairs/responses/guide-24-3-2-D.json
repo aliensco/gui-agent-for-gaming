@@ -1,0 +1,84 @@
+{
+  "id": "guide-24-3-2",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      2,
+      4
+    ],
+    "direction": "left",
+    "frame_id": 11
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 11,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2001,
+          "completion_tokens": 64,
+          "cost_micro_cny": 4514,
+          "elapsed_ms": 1315
+        },
+        "answer": {
+          "frame_id": 11,
+          "reason": "仅克洛丝可用且10费可支付，合法空格为[2,4]，向左可覆盖讯使所在要道及来敌通路。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1970,
+          "completion_tokens": 45,
+          "cost_micro_cny": 4300,
+          "elapsed_ms": 1758
+        },
+        "answer": {
+          "frame_id": 11,
+          "reason": "费用10，仅克洛丝可支付且已确认讯使，需要补射手防守",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8814,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "98ca8e075ba330b6a310ba8a426a6b20c392c613a612078251788c8595c43abe",
+    "context_sha256": "6fa94078fa8399760ec5c37cc20b992927442ae9f8fabd3c78c87f70ba098e70",
+    "elapsed_ms": 1838,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        2,
+        4
+      ],
+      "direction": "left",
+      "frame_id": 11
+    },
+    "reason": "joint"
+  }
+}

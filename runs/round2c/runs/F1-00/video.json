@@ -1,0 +1,66 @@
+{
+  "stage": "2-2",
+  "slot": "F1-00",
+  "group": "F",
+  "group_trial": true,
+  "mode": "ark-adb",
+  "events_sha256": "71f8860bf72d63e2d85e845c869e0cabbc3acc37283137db40d315d2834a3f4b",
+  "log_outcomes": [
+    "abort"
+  ],
+  "terminal": "battle",
+  "stable_badges": null,
+  "covers_formation_to_result": false,
+  "synchronization": null,
+  "source_backup_present": true,
+  "recovery": {
+    "timing": "estimated",
+    "fps": 25,
+    "lossless_avc_payload": true,
+    "parameter_source": "168ca894706b4f5df9cc1a35a52238ecedd729dc0da8ac509ad311000f9415d6",
+    "description": "第12局录屏中断。恢复的是原始画面顺序，固定25帧/秒回放；原始逐帧时刻丢失。不可用来测延迟或认定胜负。"
+  },
+  "video": {
+    "size": [
+      1280,
+      720
+    ],
+    "retained_xywh": [
+      0,
+      46,
+      400,
+      346
+    ],
+    "audio_streams": 0,
+    "source_metadata_removed": true
+  },
+  "clips": [
+    {
+      "filename": "trial.mp4",
+      "capture_request_utc": "2026-12-26T15:03:53.338068+00:00",
+      "source_sha256": "f724dd3e5f99a532601b7c19ea5f599d5c99ba56a6555f3ae5467944e951134b",
+      "source_bytes": 47296305,
+      "frames": 4226,
+      "first_pts_s": 0.0,
+      "last_pts_s": 169.0,
+      "start_s": 0,
+      "end_s": 169.0,
+      "max_pts_gap_s": 0.04,
+      "masked_frames": 0,
+      "bytes": 47311599,
+      "sha256": "8148bdbe6afc56a5b3f78d98795a8a5b4e17198c12a6498cb3d02a660685bb80",
+      "frames_and_pts_checked_against_source": false,
+      "timebase_reconstructed": true,
+      "slice_sha256": "3b96217e946ab1f9b711de53dcb76f631dd29683b1f3683c0421d2acb4ba4aea",
+      "first_hud_s": 10.88,
+      "last_hud_s": 169.0,
+      "black_transition_pts_s": null,
+      "terminal": "battle",
+      "first_terminal_pts_s": null,
+      "first_settlement_pts_s": null,
+      "stable_badges": null,
+      "stable_badges_from_s": null,
+      "cutoff_s": null
+    }
+  ]
+}

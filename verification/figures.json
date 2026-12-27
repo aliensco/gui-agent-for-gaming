@@ -1,0 +1,50 @@
+{
+  "runs/ark-coordinates/formal28.png": {
+    "sha256": "72b5c7f2ee294607299add36d4107e4f176a14636c970f5695488b0bcdb71aa1",
+    "preview": "runs/ark-coordinates/formal28.webp"
+  },
+  "runs/ark-coordinates/round2c.png": {
+    "sha256": "ac2f5f36ee424736b623bdfabbf9e9b5f9efaece92b5b139287256ea825c93be",
+    "preview": "runs/ark-coordinates/round2c.webp"
+  },
+  "runs/coverage/healing.png": {
+    "sha256": "7c511fe4e255e9ef0b642bde33cf4cc3ee29358b086d1bc2a8a23a25b9e43704",
+    "preview": "runs/coverage/healing.webp"
+  },
+  "runs/coverage/reflow.png": {
+    "sha256": "156ebd4e9617f60e50f824969ad44ab4952c4950d203a8ed7f9e9e4bc5c6bb0f",
+    "preview": "runs/coverage/reflow.webp"
+  },
+  "runs/grid-holdout/comparison.png": {
+    "sha256": "58f1f65a3ce775485eef628eca0b8855e7b39d2fbe767058b1f876bb3324bbc8",
+    "preview": "runs/grid-holdout/comparison.webp"
+  },
+  "runs/pressure-audit/incident.png": {
+    "sha256": "57bc9f13e5117d656533f52f50b150ccfc0114c4938420122dfd49641793c410",
+    "preview": "runs/pressure-audit/incident.webp"
+  },
+  "runs/pressure-audit/reflection/validation/sheet-1.png": {
+    "sha256": "82d155e534025b18340e797d337b890f1ca550c422b4d27bc1e37e552542dd8d",
+    "preview": "runs/pressure-audit/reflection/validation/sheet-1.webp"
+  },
+  "runs/pressure-audit/sheet-1.png": {
+    "sha256": "f5f22db2ce80faad51d2c94bda7fefda369d13ee86a911f234991cc8172047bd",
+    "preview": "runs/pressure-audit/sheet-1.webp"
+  },
+  "runs/pressure-audit/sheet-2.png": {
+    "sha256": "784160fcf998c79e6890ccf6ed4d4264599b3b8ec272ef8963a04c6ab457c914",
+    "preview": "runs/pressure-audit/sheet-2.webp"
+  },
+  "runs/pressure-audit/sheet-3.png": {
+    "sha256": "cd0af1e6584e58bf4350f7e1f5a70de17775b9c2a4eed2810d5c64db6fa299bc",
+    "preview": "runs/pressure-audit/sheet-3.webp"
+  },
+  "runs/vision56/sample-r1.png": {
+    "sha256": "3623a49458065378846a999c0ecf4df8766432edf1ca22dbf0d3b8e4e6adc27e",
+    "preview": "runs/vision56/sample-r1.webp"
+  },
+  "runs/vision56/sample-r2.png": {
+    "sha256": "906c709f597c1ede024db13feb444d8edfc5213a1cf2851cf0ba956f40e3f315",
+    "preview": "runs/vision56/sample-r2.webp"
+  }
+}

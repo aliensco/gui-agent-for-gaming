@@ -1,0 +1,71 @@
+{
+  "id": "guide-22-3-3",
+  "condition": "C",
+  "action": {
+    "type": "wait",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1642,
+          "completion_tokens": 64,
+          "cost_micro_cny": 3796,
+          "elapsed_ms": 1330
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺仅可部署于[6,3]，向右可同时覆盖讯使、克洛丝及两处要道，方向匹配且费用足够。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1646,
+          "completion_tokens": 40,
+          "cost_micro_cny": 3612,
+          "elapsed_ms": 1220
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "仅夜莺可用且费用18正好够，部署后会耗尽费用。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": true
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7408,
+    "skills": {},
+    "rejected": [
+      "resource_wait"
+    ],
+    "image_sha256": "90eb74d89bb170f5176291dd06895abc5590b4664f6075cb99843c1f4aa84df8",
+    "context_sha256": "9d8e2f6c8ad2866ee9da2acd20d9ee29c61695880fd155a497d09f2869eb9c27",
+    "elapsed_ms": 1355,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

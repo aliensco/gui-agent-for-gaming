@@ -1,0 +1,106 @@
+{
+  "id": "guide-22-3-4",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "棘刺",
+    "tile": [
+      7,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 39
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 39,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1693,
+          "completion_tokens": 128,
+          "cost_micro_cny": 4410,
+          "elapsed_ms": 1866
+        },
+        "answer": {
+          "frame_id": 39,
+          "reason": "可用干员仅有蛇屠箱与棘刺，二者合法空格均为[7,3]和[7,4]；按可用方向选择朝左封堵右侧通道与朝下覆盖下方通道。",
+          "candidates": [
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "down"
+            },
+            {
+              "operator": "棘刺",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "棘刺",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "down"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1697,
+          "completion_tokens": 64,
+          "cost_micro_cny": 3906,
+          "elapsed_ms": 1565
+        },
+        "answer": {
+          "frame_id": 39,
+          "reason": "当前费用19，仅蛇屠箱(17)与棘刺(19)可用，优先部署棘刺封堵右侧要道，再考虑蛇屠箱。",
+          "priority": [
+            "棘刺",
+            "蛇屠箱"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8316,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "61a79ebf28364db12b85ae91f9555abc8ddfacd83fc74f82dcecbc1ef7fb39c6",
+    "context_sha256": "1b349b5ff8b8728d9c260a823501a6f7cab93c2599a94875ad18a032f36d6008",
+    "elapsed_ms": 1890,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "棘刺",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 39
+    },
+    "reason": "joint"
+  }
+}

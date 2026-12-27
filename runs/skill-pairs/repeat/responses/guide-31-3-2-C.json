@@ -1,0 +1,91 @@
+{
+  "id": "guide-31-3-2",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      5,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 14
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 14,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1739,
+          "completion_tokens": 92,
+          "cost_micro_cny": 4214,
+          "elapsed_ms": 1284
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "仅克洛丝可用且费用足够，合法高台中[4,4]向右可覆盖讯使所在中排要道，[5,2]朝左可兼顾上排来路。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                4,
+                4
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "克洛丝",
+              "tile": [
+                5,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1743,
+          "completion_tokens": 62,
+          "cost_micro_cny": 3982,
+          "elapsed_ms": 1282
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "当前费用10，仅克洛丝可用且费用9，能天使、艾雅法拉、炎熔不可用；部署后余1，先布防高台。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8196,
+    "skills": {},
+    "rejected": [
+      "unverified_direction"
+    ],
+    "image_sha256": "864bb7b7bb45c8b8d9f5973d653366ec8a496628b9a305e402b728378530901d",
+    "context_sha256": "e051a7804f3a645afbe8bbdf19f98d8ac42e1d1f24b9d73f993ef02100b66965",
+    "elapsed_ms": 1385,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        5,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 14
+    },
+    "reason": "joint"
+  }
+}

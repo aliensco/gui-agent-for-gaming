@@ -1,0 +1,81 @@
+{
+  "id": "guide-24-1-3",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1613,
+          "completion_tokens": 57,
+          "cost_micro_cny": 3682,
+          "elapsed_ms": 1399
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺可部署于[2,3]，向左覆盖已部署的讯使、克洛丝及相邻要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                2,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1617,
+          "completion_tokens": 53,
+          "cost_micro_cny": 3658,
+          "elapsed_ms": 1483
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "费用18且夜莺可用，部署后可覆盖讯使和克洛丝并同时治疗两路，应优先部署夜莺。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7340,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "59e59d8fac72262e957b8dd8bfd87635899d553997bcb7ef7caf5fe06c2c79dc",
+    "context_sha256": "bb0da8f3cc50b773db91894232df6ecf9655fe2c6257efb2ea745b613bae617f",
+    "elapsed_ms": 1589,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

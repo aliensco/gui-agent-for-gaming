@@ -1,0 +1,191 @@
+{
+  "data": {
+    "scores": {
+      "rows_sha256": "a9e3a88679495efb625400de94c7b2e057915872b8ef54ce914aac7f951baf03",
+      "candidates": {
+        "P1": {
+          "runs": [
+            "F1-01",
+            "F1-00"
+          ],
+          "win_rate": 0.0,
+          "life_ratio": null,
+          "kill_ratio": 0.8235294117647058,
+          "invalid": 0,
+          "key": [
+            0.0,
+            0
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        },
+        "P2": {
+          "runs": [
+            "F1-10",
+            "F1-11"
+          ],
+          "win_rate": 0.5,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 1,
+          "key": [
+            0.5,
+            -1
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        },
+        "E1": {
+          "runs": [
+            "F1-10",
+            "F1-00"
+          ],
+          "win_rate": 0.5,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            0.5,
+            0
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        },
+        "E2": {
+          "runs": [
+            "F1-11",
+            "F1-01"
+          ],
+          "win_rate": 0.0,
+          "life_ratio": null,
+          "kill_ratio": 0.8235294117647058,
+          "invalid": 1,
+          "key": [
+            0.0,
+            -1
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        }
+      }
+    },
+    "reviewer": "Codex 逐帧复核，组员待复查",
+    "children": {
+      "P3-F": "---\nname: arknights-p3-f\ndescription: 明日方舟空间决策，防线补缺。\n---\n\n# 空间候选\n\n- 触发　可以看到防线位置、来敌或阻挡缺口时，仅在同一帧的合法候选中排序。\n- 排序　有可见威胁时，优先覆盖威胁与防线之间未受保护的道路。\n- 备选　当前没有阻挡缺口时考虑高台远程覆盖。医疗只计算友方覆盖。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n",
+      "E3-F": "---\nname: arknights-e3-f\ndescription: 明日方舟费用决策，低费先上。\n---\n\n# 费用候选\n\n- 触发　可用头像、费用和当前部署点数都可读时，仅在同一帧的合法候选中排序。\n- 排序　已有阻挡时优先补齐可支付的远程输出，再为下一位阻挡者留费。\n- 备选　费用相同时优先能处理眼前威胁的干员，均不可支付则等待。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n"
+    },
+    "candidates": {
+      "P": [
+        "P2",
+        "P3-F"
+      ],
+      "E": [
+        "E1",
+        "E3-F"
+      ]
+    },
+    "proposals": {
+      "P": {
+        "context": {
+          "model": "deepseek-flash",
+          "group": "F",
+          "axis": "P",
+          "parent": "P2",
+          "skill": "---\nname: arknights-p2\ndescription: 明日方舟空间决策，防线补缺。\n---\n\n# 空间候选\n\n- 触发　可以看到防线位置、来敌或阻挡缺口时，仅在同一帧的合法候选中排序。\n- 排序　优先让能阻挡的地面干员填补最靠近防线的缺口。\n- 备选　当前没有阻挡缺口时考虑高台远程覆盖。医疗只计算友方覆盖。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n",
+          "slot": "F1-01",
+          "observed_skill": "P1",
+          "frame": "009-view.png",
+          "frame_sha256": "57e7ddfd01ca07a2a958fe0b966fed2e723db48d57a16d9cd9140baa01dc0d29",
+          "frame_id": 9,
+          "t_ms": 34645,
+          "outcome": "loss",
+          "life": 2,
+          "kills": 42,
+          "finding": "开局红色行进线从上路折向蓝门。空间提案在[7,3]朝左部署讯使，未覆盖更靠上的通路，可选[7,2]。第一手确认后下一读数耐久由5降至4，复核位置排序是否应更重视未封住的通路。",
+          "options": {
+            "reach": "有可见威胁时，优先覆盖威胁与防线之间未受保护的道路。",
+            "support": "优先消除阻挡者的支援盲区，再扩大转角覆盖。",
+            "cross": "优先覆盖两条尚有缺口的道路交会区域，避免重复已有火力。"
+          },
+          "instruction": "只替换父版本的一条排序规则。选择 options 中一个键，给出预期影响和可核验原因。不得新增字段。",
+          "schema": {
+            "choice": "选项键",
+            "prediction": "预期影响",
+            "reason": "可见依据"
+          }
+        },
+        "answer": {
+          "choice": "reach",
+          "prediction": "部署与排序将优先覆盖来敌行进路线与防线之间尚未受保护的道路，可减少敌方无阻挡通过导致防线耐久下降的情况。",
+          "reason": "画面中红色行进线从上方通路折向蓝门，而[7,3]朝左的部署未覆盖更靠上的通路，可选[7,2]；首手确认后耐久由5降至4，表明应优先封堵防线前未覆盖的道路。"
+        },
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1135,
+          "completion_tokens": 105,
+          "cost_micro_cny": 3110,
+          "elapsed_ms": 1422
+        }
+      },
+      "E": {
+        "context": {
+          "model": "deepseek-flash",
+          "group": "F",
+          "axis": "E",
+          "parent": "E1",
+          "skill": "---\nname: arknights-e1\ndescription: 明日方舟费用决策，低费先上。\n---\n\n# 费用候选\n\n- 触发　可用头像、费用和当前部署点数都可读时，仅在同一帧的合法候选中排序。\n- 排序　先排除无法支付的干员，再按费用由低到高排序。\n- 备选　费用相同时优先能处理眼前威胁的干员，均不可支付则等待。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n",
+          "slot": "F1-01",
+          "observed_skill": "E2",
+          "frame": "013-view.png",
+          "frame_sha256": "ccab610477a04473f6a3969f35ddc07fb8b7019957ac4c2bdcb59a3887bc8110",
+          "frame_id": 13,
+          "t_ms": 50498,
+          "outcome": "loss",
+          "life": 2,
+          "kills": 42,
+          "finding": "讯使已在[7,3]，耐久4。场上没有远程输出，费用14。空间侧只提出能天使13费，费用侧要求预留5费，交集为空。下一次克洛丝确认时耐久3，复核有先锋但缺火力时的费用优先级。",
+          "options": {
+            "urgent": "临近漏敌时优先支付能填补缺口的最低费用，其他时候保留阻挡费用。",
+            "reserve": "已有阻挡时优先补齐可支付的远程输出，再为下一位阻挡者留费。",
+            "heal": "已有阻挡且可见友方受伤时优先支付治疗费用，否则优先低费干员。"
+          },
+          "instruction": "只替换父版本的一条排序规则。选择 options 中一个键，给出预期影响和可核验原因。不得新增字段。",
+          "schema": {
+            "choice": "选项键",
+            "prediction": "预期影响",
+            "reason": "可见依据"
+          }
+        },
+        "answer": {
+          "choice": "reserve",
+          "prediction": "在讯使已阻挡但缺少远程输出的情况下，优先部署可支付的远程干员（如13费能天使），并在有余费时再为下一位阻挡者留费，从而提升清怪与续挡能力。",
+          "reason": "画面显示当前费用14、讯使已在场阻挡且仅有它提供前线支撑；候选里能支付13费的能天使，而原规则预留5费与可支付远程候选的交集为空，导致无法补火力。"
+        },
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1146,
+          "completion_tokens": 112,
+          "cost_micro_cny": 3188,
+          "elapsed_ms": 1751
+        }
+      }
+    }
+  },
+  "sha256": "3866918cbb50f90812052c787af516de7dcd85fedca4698d94a7f5ef88911afc"
+}

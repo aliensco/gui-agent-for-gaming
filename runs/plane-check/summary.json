@@ -1,0 +1,46 @@
+{
+  "frame_sha256": "e8901041604d6f1002e026de0e55936e4d4844a9b956a3200d3775fa88401bf5",
+  "matrix": [
+    [
+      92.91338582677166,
+      -29.71128608923884,
+      267.5590551181102
+    ],
+    [
+      0.0,
+      63.422572178477694,
+      92.55118110236221
+    ],
+    [
+      -0.0,
+      -0.047244094488188976,
+      1.0
+    ]
+  ],
+  "groups": {
+    "fit": {
+      "n": 4,
+      "plane_mean": 0.0,
+      "plane_max": 0.0,
+      "projection_mean": null
+    },
+    "test": {
+      "n": 11,
+      "plane_mean": 1.28,
+      "plane_max": 2.05,
+      "projection_mean": null
+    },
+    "ground": {
+      "n": 5,
+      "plane_mean": 1.83,
+      "plane_max": 3.6,
+      "projection_mean": 1.14
+    },
+    "high": {
+      "n": 5,
+      "plane_mean": 16.23,
+      "plane_max": 19.01,
+      "projection_mean": 8.5
+    }
+  }
+}

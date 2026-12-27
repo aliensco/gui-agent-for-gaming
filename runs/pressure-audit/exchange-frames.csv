@@ -1,0 +1,16 @@
+﻿cohort,slot,pre,frame,target,red_change,departed,old_pre_bar,consecutive,recorded_ok
+round2c,test-F2,029-pre-drop.png,031-feedback.png,夜莺,2691,克洛丝,False,False,False
+round2c,test-F2,029-pre-drop.png,032-feedback.png,夜莺,2690,克洛丝,False,True,False
+round2c,test-F2,029-pre-drop.png,033-feedback.png,夜莺,2703,克洛丝,False,True,False
+round2c,test-E2,031-pre-drop.png,033-feedback.png,棘刺,3066,克洛丝,False,False,False
+round2c,test-E2,031-pre-drop.png,034-feedback.png,棘刺,3068,克洛丝,False,True,False
+round2c,test-E2,031-pre-drop.png,035-feedback.png,棘刺,4225,克洛丝,False,True,False
+round2c,test-F3,029-pre-drop.png,031-feedback.png,夜莺,2736,克洛丝,False,False,False
+round2c,test-F3,029-pre-drop.png,032-feedback.png,夜莺,2677,克洛丝,False,True,False
+round2c,test-F3,029-pre-drop.png,033-feedback.png,夜莺,2682,克洛丝,False,True,False
+round2c,test-E1,035-pre-drop.png,037-feedback.png,克洛丝,5300,能天使,False,False,False
+round2c,test-E1,035-pre-drop.png,038-feedback.png,克洛丝,5307,能天使,False,True,False
+round2c,test-E1,035-pre-drop.png,039-feedback.png,克洛丝,5369,能天使,False,True,False
+guide9,guide-24-3,030-pre-drop.png,032-feedback.png,塞雷娅,5854,克洛丝,False,False,False
+guide9,guide-24-3,030-pre-drop.png,033-feedback.png,塞雷娅,5824,克洛丝,False,True,False
+guide9,guide-24-3,030-pre-drop.png,034-feedback.png,塞雷娅,5859,克洛丝,False,True,False

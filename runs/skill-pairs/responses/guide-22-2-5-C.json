@@ -1,0 +1,81 @@
+{
+  "id": "guide-22-2-5",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      6,
+      4
+    ],
+    "direction": "right",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1809,
+          "completion_tokens": 82,
+          "cost_micro_cny": 4274,
+          "elapsed_ms": 1388
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使费用足够且[6,4]向右可覆盖已确认要道[(7,2),(7,3),(7,4)]中的两处，另一合法格位[4,2]射程内要道覆盖少。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1813,
+          "completion_tokens": 55,
+          "cost_micro_cny": 4066,
+          "elapsed_ms": 1665
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "费用14刚好够部署能天使（13），且[6,4]格可向右覆盖两条要道；艾雅法拉不可用。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8340,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "3bcf183eba5a3d23bc5df55dcf33a16aed96a81301631c664074419508e51e9d",
+    "context_sha256": "a0ebbbbdb0bbf13ca61f1c8575576d270671d43bf5c86878ff28f4f57d54df58",
+    "elapsed_ms": 1751,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

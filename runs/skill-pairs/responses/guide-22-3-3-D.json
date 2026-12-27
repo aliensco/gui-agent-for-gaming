@@ -1,0 +1,84 @@
+{
+  "id": "guide-22-3-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      6,
+      3
+    ],
+    "direction": "right",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1962,
+          "completion_tokens": 64,
+          "cost_micro_cny": 4436,
+          "elapsed_ms": 1998
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺唯一合法落位为已确认的[6,3]并朝右，可同时覆盖讯使、克洛丝及右侧要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1931,
+          "completion_tokens": 54,
+          "cost_micro_cny": 4294,
+          "elapsed_ms": 2039
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "当前费用18，仅有夜莺可支付；已有讯使与克洛丝前排，补医疗可同时覆盖两者及要道。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8730,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "90eb74d89bb170f5176291dd06895abc5590b4664f6075cb99843c1f4aa84df8",
+    "context_sha256": "9d8e2f6c8ad2866ee9da2acd20d9ee29c61695880fd155a497d09f2869eb9c27",
+    "elapsed_ms": 2116,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        6,
+        3
+      ],
+      "direction": "right",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

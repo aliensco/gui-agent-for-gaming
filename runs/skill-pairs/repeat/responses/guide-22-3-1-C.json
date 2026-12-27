@@ -1,0 +1,71 @@
+{
+  "id": "guide-22-3-1",
+  "condition": "C",
+  "action": {
+    "type": "wait",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1676,
+          "completion_tokens": 57,
+          "cost_micro_cny": 3808,
+          "elapsed_ms": 1438
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "当前仅讯使可用且费用足够，合法要道中[7,3]面向左可覆盖中部来路。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1680,
+          "completion_tokens": 55,
+          "cost_micro_cny": 3800,
+          "elapsed_ms": 1217
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "仅讯使可用且费用10在11以内，其余干员均不可部署；部署后仅余1费，建议等待回费。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 1,
+          "wait": true
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7608,
+    "skills": {},
+    "rejected": [
+      "resource_wait"
+    ],
+    "image_sha256": "8fa72d902040029182af9af3b7cfd4fccf26f8047e3863fb0c097abaeed9382b",
+    "context_sha256": "6f589d998ea7014126bb3e4457b25df0209b816f4f89075b1d7faead1cecdc3e",
+    "elapsed_ms": 1458,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

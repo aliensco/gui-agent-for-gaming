@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "slot": "E1-E1",
+  "events_sha256": "fd3d7392c66621e290076480f96588953fc1561e1a55ab508b5d7d4ffa60635c",
+  "outcome": "interrupted",
+  "reason": "隐私保护。结算标题后未获得连续结算确认，终止前的过场截图不随导出包分发。",
+  "omitted": [
+    {
+      "image": "034-transition.png",
+      "sha256": "da55098a937cc8871805d8b33cf1042f2aebc6148d488e151c32f5709c27159c"
+    },
+    {
+      "image": "035-transition.png",
+      "sha256": "da55098a937cc8871805d8b33cf1042f2aebc6148d488e151c32f5709c27159c"
+    },
+    {
+      "image": "036-transition.png",
+      "sha256": "67cd8aa75f925b879e1aeedbc632951a83b0a3ea826b21a8607a4ccb24e93d4e"
+    },
+    {
+      "image": "037-transition.png",
+      "sha256": "e54326e9005a9bc27338411e9f44b42394a8ecd92c6aa0dcbee87ec5fece8838"
+    },
+    {
+      "image": "038-transition.png",
+      "sha256": "99a80eb556ac8f8496ea9c675ea76d5900e8c9f6f28a28856478334ff75556f8"
+    },
+    {
+      "image": "039-transition.png",
+      "sha256": "adde457fff4686a40774e32a43925a00fc25f8fb0ed06120ea3c785043692110"
+    },
+    {
+      "image": "040-transition.png",
+      "sha256": "49a9ee2e8f5523df7fa131e790108ceef4cd739c4b0d61a8f2ea22a5e9cfe014"
+    },
+    {
+      "image": "041-transition.png",
+      "sha256": "6359e80cc873e2191c6345f73ac332860563f54da50f74c8c816722ce055e9d9"
+    }
+  ]
+}

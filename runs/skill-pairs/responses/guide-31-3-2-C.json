@@ -1,0 +1,89 @@
+{
+  "id": "guide-31-3-2",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      5,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 14
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 14,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1739,
+          "completion_tokens": 89,
+          "cost_micro_cny": 4190,
+          "elapsed_ms": 1527
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "克洛丝可用且费用足够；[5,2]与[4,4]均为已确认同层空格，面向左可覆盖左侧来敌通道并顾及中排。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                5,
+                2
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "克洛丝",
+              "tile": [
+                4,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1743,
+          "completion_tokens": 59,
+          "cost_micro_cny": 3958,
+          "elapsed_ms": 1309
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "当前费用10，仅克洛丝可用且费用9，能部署到合法高台并留1费；其余干员不可用或费用不足。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8148,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "864bb7b7bb45c8b8d9f5973d653366ec8a496628b9a305e402b728378530901d",
+    "context_sha256": "e051a7804f3a645afbe8bbdf19f98d8ac42e1d1f24b9d73f993ef02100b66965",
+    "elapsed_ms": 1546,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        5,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 14
+    },
+    "reason": "joint"
+  }
+}

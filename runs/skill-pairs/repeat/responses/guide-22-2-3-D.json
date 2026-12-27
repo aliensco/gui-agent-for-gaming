@@ -1,0 +1,84 @@
+{
+  "id": "guide-22-2-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      5,
+      2
+    ],
+    "direction": "right",
+    "frame_id": 28
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 28,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1962,
+          "completion_tokens": 78,
+          "cost_micro_cny": 4548,
+          "elapsed_ms": 1511
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "夜莺仅可部署于[5,2]高台，面向右时射程可覆盖已部署的讯使[7,2]与克洛丝[6,3]，并提供两处要道支援。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                5,
+                2
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1931,
+          "completion_tokens": 54,
+          "cost_micro_cny": 4294,
+          "elapsed_ms": 1412
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "现有讯使与克洛丝，缺医疗且余费18足以部署夜莺，可覆盖已部署干员与要道。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8842,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "f3b79e1f6a40bc05e77e0dd17ab786bf891dac53cdb12cb9b12ff32988072396",
+    "context_sha256": "9fae195deb09bf14781978fb21b59d93fb4be167362b873f0104ab65e292198a",
+    "elapsed_ms": 1529,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        5,
+        2
+      ],
+      "direction": "right",
+      "frame_id": 28
+    },
+    "reason": "joint"
+  }
+}

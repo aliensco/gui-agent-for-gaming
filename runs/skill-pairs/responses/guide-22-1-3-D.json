@@ -1,0 +1,84 @@
+{
+  "id": "guide-22-1-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      6,
+      3
+    ],
+    "direction": "right",
+    "frame_id": 28
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 28,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1962,
+          "completion_tokens": 76,
+          "cost_micro_cny": 4532,
+          "elapsed_ms": 1340
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "夜莺仅可部署在[6,3]，朝右时治疗范围能同时覆盖已部署的讯使[7,2]和克洛丝[5,2]，并照看右侧要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1931,
+          "completion_tokens": 65,
+          "cost_micro_cny": 4382,
+          "elapsed_ms": 1449
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "场上已有讯使与克洛丝，18费且仅夜莺可支付；部署夜莺到[6,3]可同时覆盖前排与射手并治疗，无需留费。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8914,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "74725de0ce2b6eafea9cfd65aa077e5c479effe052b55385a40230e6d7173ca0",
+    "context_sha256": "21db12e71c34cdf81bad98b0c78b8f0097938106128d4b6a1e3792a7cc9a8c5b",
+    "elapsed_ms": 1530,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        6,
+        3
+      ],
+      "direction": "right",
+      "frame_id": 28
+    },
+    "reason": "joint"
+  }
+}

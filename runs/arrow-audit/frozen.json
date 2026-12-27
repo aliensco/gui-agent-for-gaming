@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-26T18:45:06.047950+00:00",
+  "protocol": {
+    "development": [
+      "fixed-22",
+      "fixed-24",
+      "edge-24"
+    ],
+    "transfer": [
+      "guide-31",
+      "lane-31"
+    ],
+    "positive_ms": [
+      -1400,
+      1500
+    ],
+    "early_ms": [
+      -6400,
+      -3500
+    ],
+    "sha256": {
+      "arrow_shape": "782e5bbe2c789653e17a43f9ebfa14208564f53059abea0969f65981c94d6d06",
+      "arrow_audit": "e3ae314def8c610b4b416ba815b93de2ac3d47936676df0d829cf66bd59c5f8c",
+      "arrow_review": "61b021bfd89f50afc46b3735cda72edc1cd9c90f2f14747c60f2d74b1fd6bbaf",
+      "film": "65419b05289f4e64f2f7eb857fe3598865f69122e8861b71cfa12ac4df6afa22"
+    }
+  }
+}

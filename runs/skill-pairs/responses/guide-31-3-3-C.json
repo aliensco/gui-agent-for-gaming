@@ -1,0 +1,81 @@
+{
+  "id": "guide-31-3-3",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 28
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 28,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1634,
+          "completion_tokens": 65,
+          "cost_micro_cny": 3788,
+          "elapsed_ms": 1321
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "夜莺可部署于[7,2]，朝左能同时覆盖已部署的克洛丝[5,2]与讯使[7,3]。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1638,
+          "completion_tokens": 63,
+          "cost_micro_cny": 3780,
+          "elapsed_ms": 1137
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "夜莺费用18与当前费用18相等，可在[7,2]向右部署覆盖讯使与克洛丝；部署后无余费，故reserve为0。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7568,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "427f693beb68a27871ebecf49026331eb9673d90328b4b00dee4cd32e689aaca",
+    "context_sha256": "15e57ec9cb152bd565aa6c19a8f0b75806d3339679fda72096c0d3027c79be86",
+    "elapsed_ms": 1342,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 28
+    },
+    "reason": "joint"
+  }
+}

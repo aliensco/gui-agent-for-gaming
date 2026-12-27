@@ -1,0 +1,14 @@
+{
+  "slot": "transfer-C",
+  "group": "C",
+  "phase": "transfer",
+  "stage": "3-1",
+  "generation": 0,
+  "model": "deepseek-flash",
+  "p_id": null,
+  "p_text": "",
+  "p_hash": null,
+  "e_id": null,
+  "e_text": "",
+  "e_hash": null
+}

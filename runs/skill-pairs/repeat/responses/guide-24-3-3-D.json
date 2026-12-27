@@ -1,0 +1,84 @@
+{
+  "id": "guide-24-3-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 24
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 24,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1933,
+          "completion_tokens": 66,
+          "cost_micro_cny": 4394,
+          "elapsed_ms": 1352
+        },
+        "answer": {
+          "frame_id": 24,
+          "reason": "夜莺仅可部署在[2,3]且只能朝左，该格位于已部署的讯使与克洛丝之间，可同时覆盖两人。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                2,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1902,
+          "completion_tokens": 45,
+          "cost_micro_cny": 4164,
+          "elapsed_ms": 1343
+        },
+        "answer": {
+          "frame_id": 24,
+          "reason": "已有前排和射手且仅夜莺可支付，可立即补医疗覆盖两人并提供治疗。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8558,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "8099ec976e4441121646af6c98040731be22972f16d0122f434bede4a33e9f8d",
+    "context_sha256": "fc46a649c97d8914513dd2bf11036c304d64d536385dcb5a3a66b2482f0b35b2",
+    "elapsed_ms": 1430,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 24
+    },
+    "reason": "joint"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "../../runs/lanes3/runs/lane-31-3/video.json",
+  "events_sha256": "3c901520a42c0cae97cb551506efeb8d73969230088fae3c769dcd4b28ec3a1e",
+  "source_sha256": [
+    "12b6ae10600e5308b05692282976a4f8c3117dd6ad136018452e805d8d4216f9",
+    "6a143932d6179d505ada55b7fcdce07eb59b4a29b83c3c6881bd19718a386296"
+  ],
+  "primary_end_exclusive_s": 150.329228,
+  "continuation_start_s": 150.329228,
+  "seam_pts_s": [
+    150.329233,
+    150.376778
+  ],
+  "retained_frames": [
+    3817,
+    583
+  ],
+  "omitted_primary_overlap_frames": 264,
+  "matching_decoded_frames": 4400,
+  "max_pts_error_s": 5.33333337671138e-06,
+  "last_pts_s": 172.95222222222222,
+  "masked_frames": 346,
+  "stable_rating_s": 167.134361,
+  "output_sha256": "d0b3de949bb3027fd9ed8c6bf5b12865d6b49a4cb9f5520da7d8808660b00b8f"
+}

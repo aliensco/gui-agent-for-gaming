@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "paper_tables": true,
+  "held_out": {
+    "formal28": {
+      "E_F": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "two_sided_p": 1.0
+    },
+    "round2c": {
+      "E_F": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "two_sided_p": 0.4
+    }
+  },
+  "files": 1697,
+  "sessions": 80,
+  "previews": 548,
+  "results": {
+    "formal28": {
+      "win": 25,
+      "three_stars": 21,
+      "interrupted": 3
+    },
+    "round2c": {
+      "win": 15,
+      "three_stars": 5,
+      "loss": 10,
+      "interrupted": 3
+    },
+    "fixed6": {
+      "win": 3,
+      "three_stars": 3,
+      "interrupted": 3
+    },
+    "guide9": {
+      "win": 6,
+      "three_stars": 2,
+      "loss": 2,
+      "interrupted": 1
+    },
+    "repair3": {
+      "win": 2,
+      "three_stars": 2,
+      "interrupted": 1
+    },
+    "edge3": {
+      "win": 3,
+      "three_stars": 3
+    },
+    "lanes3": {
+      "win": 3,
+      "three_stars": 3
+    }
+  },
+  "pairs": 41,
+  "valid": 41,
+  "changed": 9,
+  "four_valid": 41,
+  "stable_change": 0
+}

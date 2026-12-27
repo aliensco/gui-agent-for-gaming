@@ -1,0 +1,126 @@
+{
+  "id": "guide-24-2-4",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "艾雅法拉",
+    "tile": [
+      2,
+      4
+    ],
+    "direction": "left",
+    "frame_id": 32
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 32,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2280,
+          "completion_tokens": 156,
+          "cost_micro_cny": 5808,
+          "elapsed_ms": 1406
+        },
+        "answer": {
+          "frame_id": 32,
+          "reason": "能天使与艾雅法拉可在[2,4]向左覆盖讯使、蛇屠箱附近要道，炎熔的群攻更适合下游[2,5]向左。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "艾雅法拉",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "艾雅法拉",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "炎熔",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "炎熔",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2249,
+          "completion_tokens": 66,
+          "cost_micro_cny": 5026,
+          "elapsed_ms": 1149
+        },
+        "answer": {
+          "frame_id": 32,
+          "reason": "费用34且能支付能天使、艾雅法拉和炎熔，已有物理射手但无法术输出，优先补艾雅法拉；也可用能天使。",
+          "priority": [
+            "艾雅法拉",
+            "炎熔",
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 10834,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "70265431d115c9f7f851eed60f1971c292466f50670794a411cf43d52e0f8f63",
+    "context_sha256": "89af9690ba1fb0599c6e62c39af013c6f121fa9fd30c82e86f64848a9ef86ddf",
+    "elapsed_ms": 1430,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "艾雅法拉",
+      "tile": [
+        2,
+        4
+      ],
+      "direction": "left",
+      "frame_id": 32
+    },
+    "reason": "joint"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "guide-22-2-5",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      6,
+      4
+    ],
+    "direction": "right",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2129,
+          "completion_tokens": 92,
+          "cost_micro_cny": 4994,
+          "elapsed_ms": 1459
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "仅能天使可用且费用足够；合法格中 [6,4] 向右覆盖要道 [7,4] 附近，其余合法格不覆盖当前要道，艾雅法拉不可用。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2098,
+          "completion_tokens": 56,
+          "cost_micro_cny": 4644,
+          "elapsed_ms": 1498
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "费用14且能天使可支付，已有物理射手但尚无法术输出且艾雅法拉不可用，立即补能天使覆盖要道。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9638,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "3bcf183eba5a3d23bc5df55dcf33a16aed96a81301631c664074419508e51e9d",
+    "context_sha256": "a0ebbbbdb0bbf13ca61f1c8575576d270671d43bf5c86878ff28f4f57d54df58",
+    "elapsed_ms": 1583,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

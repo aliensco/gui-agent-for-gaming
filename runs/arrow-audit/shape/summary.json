@@ -1,0 +1,18 @@
+{
+  "development": {
+    "sent": 66,
+    "pilot_read": 50,
+    "pilot_agree": 48,
+    "shape_read": 66,
+    "shape_agree": 66,
+    "early_read": 0
+  },
+  "transfer": {
+    "sent": 42,
+    "pilot_read": 38,
+    "pilot_agree": 38,
+    "shape_read": 42,
+    "shape_agree": 42,
+    "early_read": 0
+  }
+}

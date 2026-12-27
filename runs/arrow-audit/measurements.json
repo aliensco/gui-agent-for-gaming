@@ -1,0 +1,2170 @@
+[
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      7,
+      2
+    ],
+    "requested": "left",
+    "at": 27707,
+    "origin": [
+      925.5,
+      220.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 6,
+    "detection_counts": {
+      "left": 6
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 28484,
+    "video_index": 577,
+    "box": [
+      647,
+      190,
+      55,
+      64
+    ],
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      6,
+      3
+    ],
+    "requested": "right",
+    "at": 42833,
+    "origin": [
+      834.25,
+      315.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 7,
+    "detection_counts": {
+      "right": 7
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 43645,
+    "video_index": 1020,
+    "box": [
+      1074,
+      254,
+      58,
+      76
+    ],
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      5,
+      2
+    ],
+    "requested": "right",
+    "at": 62693,
+    "origin": [
+      725.75,
+      241.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 7,
+    "detection_counts": {
+      "right": 7
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 63412,
+    "video_index": 1596,
+    "box": [
+      945,
+      185,
+      56,
+      67
+    ],
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      7,
+      4
+    ],
+    "requested": "down",
+    "at": 79293,
+    "origin": [
+      959.0,
+      399.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "unreadable",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      6,
+      4
+    ],
+    "requested": "right",
+    "at": 93098,
+    "origin": [
+      845.25,
+      408.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 8,
+    "detection_counts": {
+      "up": 2,
+      "right": 6
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      7,
+      3
+    ],
+    "requested": "left",
+    "at": 107404,
+    "origin": [
+      941.5,
+      305.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 8,
+    "detection_counts": {
+      "left": 7,
+      "down": 1
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      6,
+      2
+    ],
+    "requested": "up",
+    "at": 119867,
+    "origin": [
+      824.25,
+      230.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "unreadable",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 8,
+    "operator": "炎熔",
+    "tile": [
+      4,
+      2
+    ],
+    "requested": "down",
+    "at": 137979,
+    "origin": [
+      630.25,
+      250.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-1",
+    "hits": 6,
+    "detection_counts": {
+      "down": 6
+    },
+    "observed": "down",
+    "match": true,
+    "pts_ms": 138803,
+    "video_index": 3590,
+    "box": [
+      568,
+      429,
+      80,
+      58
+    ],
+    "video_sha256": "cfb3ce10f37284a1cbf802867b9ccd0c4d4e795990d0e3ca83f69976ceb9a366"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      7,
+      2
+    ],
+    "requested": "left",
+    "at": 27853,
+    "origin": [
+      925.5,
+      220.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 7,
+    "detection_counts": {
+      "left": 7
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 28667,
+    "video_index": 574,
+    "box": [
+      647,
+      190,
+      55,
+      64
+    ],
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      6,
+      3
+    ],
+    "requested": "right",
+    "at": 41572,
+    "origin": [
+      834.25,
+      315.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 7,
+    "detection_counts": {
+      "right": 7
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 42432,
+    "video_index": 980,
+    "box": [
+      1074,
+      254,
+      58,
+      76
+    ],
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      5,
+      2
+    ],
+    "requested": "right",
+    "at": 63839,
+    "origin": [
+      725.75,
+      241.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 7,
+    "detection_counts": {
+      "right": 7
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 64724,
+    "video_index": 1621,
+    "box": [
+      944,
+      185,
+      57,
+      67
+    ],
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      7,
+      4
+    ],
+    "requested": "down",
+    "at": 77424,
+    "origin": [
+      959.0,
+      399.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "unreadable",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      6,
+      4
+    ],
+    "requested": "right",
+    "at": 90700,
+    "origin": [
+      845.25,
+      408.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 8,
+    "detection_counts": {
+      "up": 5,
+      "right": 3
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      7,
+      3
+    ],
+    "requested": "left",
+    "at": 105632,
+    "origin": [
+      941.5,
+      305.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 14,
+    "detection_counts": {
+      "down": 14
+    },
+    "observed": "down",
+    "match": false,
+    "pts_ms": 105602,
+    "video_index": 2725,
+    "box": [
+      938,
+      452,
+      62,
+      44
+    ],
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      6,
+      2
+    ],
+    "requested": "up",
+    "at": 117443,
+    "origin": [
+      824.25,
+      230.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "unreadable",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 8,
+    "operator": "炎熔",
+    "tile": [
+      4,
+      2
+    ],
+    "requested": "down",
+    "at": 135397,
+    "origin": [
+      630.25,
+      250.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-2",
+    "hits": 6,
+    "detection_counts": {
+      "down": 6
+    },
+    "observed": "down",
+    "match": true,
+    "pts_ms": 136157,
+    "video_index": 3493,
+    "box": [
+      568,
+      429,
+      81,
+      58
+    ],
+    "video_sha256": "6a0d83f162d8b8590d032e979be625e795c416213defdf92a551577cefcaea1d"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      7,
+      2
+    ],
+    "requested": "left",
+    "at": 27691,
+    "origin": [
+      925.5,
+      220.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 5,
+    "detection_counts": {
+      "left": 5
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 28677,
+    "video_index": 543,
+    "box": [
+      647,
+      190,
+      55,
+      64
+    ],
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      6,
+      3
+    ],
+    "requested": "right",
+    "at": 42225,
+    "origin": [
+      834.25,
+      315.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 6,
+    "detection_counts": {
+      "right": 6
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 43122,
+    "video_index": 964,
+    "box": [
+      1074,
+      254,
+      58,
+      76
+    ],
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      5,
+      2
+    ],
+    "requested": "right",
+    "at": 62723,
+    "origin": [
+      725.75,
+      241.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 8,
+    "detection_counts": {
+      "right": 8
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 63619,
+    "video_index": 1548,
+    "box": [
+      944,
+      185,
+      57,
+      67
+    ],
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      7,
+      4
+    ],
+    "requested": "down",
+    "at": 79964,
+    "origin": [
+      959.0,
+      399.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "unreadable",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      6,
+      4
+    ],
+    "requested": "right",
+    "at": 93154,
+    "origin": [
+      845.25,
+      408.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 6,
+    "detection_counts": {
+      "right": 5,
+      "up": 1
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      7,
+      3
+    ],
+    "requested": "left",
+    "at": 107587,
+    "origin": [
+      941.5,
+      305.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 8,
+    "detection_counts": {
+      "left": 6,
+      "down": 2
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      6,
+      2
+    ],
+    "requested": "up",
+    "at": 120644,
+    "origin": [
+      824.25,
+      230.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 3,
+    "detection_counts": {
+      "left": 3
+    },
+    "observed": "left",
+    "match": false,
+    "pts_ms": 121937,
+    "video_index": 3078,
+    "box": [
+      605,
+      144,
+      74,
+      85
+    ],
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 8,
+    "operator": "炎熔",
+    "tile": [
+      4,
+      2
+    ],
+    "requested": "down",
+    "at": 138745,
+    "origin": [
+      630.25,
+      250.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-22",
+    "slot": "fixed-22-3",
+    "hits": 7,
+    "detection_counts": {
+      "down": 7
+    },
+    "observed": "down",
+    "match": true,
+    "pts_ms": 139673,
+    "video_index": 3495,
+    "box": [
+      567,
+      429,
+      82,
+      58
+    ],
+    "video_sha256": "069c8c53ccc43e946ffaefa9054c5918aa42b9fbcef54017940b2309ea0e281b"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      1,
+      3
+    ],
+    "requested": "up",
+    "at": 27291,
+    "origin": [
+      438.25,
+      350.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-1",
+    "hits": 6,
+    "detection_counts": {
+      "up": 6
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 27947,
+    "video_index": 488,
+    "box": [
+      456,
+      135,
+      47,
+      36
+    ],
+    "video_sha256": "e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      2,
+      4
+    ],
+    "requested": "left",
+    "at": 41118,
+    "origin": [
+      527.0,
+      432.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-1",
+    "hits": 6,
+    "detection_counts": {
+      "left": 6
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 41795,
+    "video_index": 892,
+    "box": [
+      257,
+      386,
+      64,
+      72
+    ],
+    "video_sha256": "e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "requested": "left",
+    "at": 62354,
+    "origin": [
+      532.5,
+      342.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-1",
+    "hits": 7,
+    "detection_counts": {
+      "left": 7
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 63042,
+    "video_index": 1515,
+    "box": [
+      275,
+      304,
+      61,
+      67
+    ],
+    "video_sha256": "e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      1,
+      5
+    ],
+    "requested": "up",
+    "at": 79310,
+    "origin": [
+      416.5,
+      538.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-1",
+    "hits": 12,
+    "detection_counts": {
+      "up": 12
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 80113,
+    "video_index": 1995,
+    "box": [
+      423,
+      275,
+      67,
+      45
+    ],
+    "video_sha256": "e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      2,
+      5
+    ],
+    "requested": "left",
+    "at": 93229,
+    "origin": [
+      521.25,
+      531.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-1",
+    "hits": 34,
+    "detection_counts": {
+      "up": 28,
+      "left": 6
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      2,
+      2
+    ],
+    "requested": "right",
+    "at": 107268,
+    "origin": [
+      537.75,
+      260.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-1",
+    "hits": 7,
+    "detection_counts": {
+      "right": 6,
+      "left": 1
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      4,
+      5
+    ],
+    "requested": "right",
+    "at": null,
+    "origin": null,
+    "confirmed": false,
+    "attempts": 0,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-1",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "not_sent",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "e5205c3a1621c4e58e38bc67b02b1d7ee6f11062df9595cae6aab837d8f2f457"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      1,
+      3
+    ],
+    "requested": "up",
+    "at": 27477,
+    "origin": [
+      438.25,
+      350.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-2",
+    "hits": 7,
+    "detection_counts": {
+      "up": 7
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 28248,
+    "video_index": 516,
+    "box": [
+      456,
+      135,
+      47,
+      36
+    ],
+    "video_sha256": "19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      2,
+      4
+    ],
+    "requested": "left",
+    "at": 42450,
+    "origin": [
+      527.0,
+      432.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-2",
+    "hits": 8,
+    "detection_counts": {
+      "left": 8
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 43220,
+    "video_index": 944,
+    "box": [
+      257,
+      386,
+      64,
+      72
+    ],
+    "video_sha256": "19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "requested": "left",
+    "at": 64456,
+    "origin": [
+      532.5,
+      342.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-2",
+    "hits": 7,
+    "detection_counts": {
+      "left": 7
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 65249,
+    "video_index": 1581,
+    "box": [
+      275,
+      304,
+      61,
+      67
+    ],
+    "video_sha256": "19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      1,
+      5
+    ],
+    "requested": "up",
+    "at": 77750,
+    "origin": [
+      416.5,
+      538.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-2",
+    "hits": 8,
+    "detection_counts": {
+      "up": 8
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 78513,
+    "video_index": 1945,
+    "box": [
+      423,
+      276,
+      67,
+      45
+    ],
+    "video_sha256": "19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      2,
+      5
+    ],
+    "requested": "left",
+    "at": 91204,
+    "origin": [
+      521.25,
+      531.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-2",
+    "hits": 4,
+    "detection_counts": {
+      "left": 4
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 92111,
+    "video_index": 2311,
+    "box": [
+      237,
+      475,
+      69,
+      80
+    ],
+    "video_sha256": "19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      2,
+      2
+    ],
+    "requested": "right",
+    "at": 106530,
+    "origin": [
+      537.75,
+      260.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-2",
+    "hits": 3,
+    "detection_counts": {
+      "right": 3
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 107373,
+    "video_index": 2714,
+    "box": [
+      742,
+      206,
+      56,
+      66
+    ],
+    "video_sha256": "19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      4,
+      5
+    ],
+    "requested": "right",
+    "at": null,
+    "origin": null,
+    "confirmed": false,
+    "attempts": 0,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-2",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "not_sent",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "19d28396bd6f8eb2c18f79f0b55671534cd5fc9c880baeac6f046cc48ab8049f"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      1,
+      3
+    ],
+    "requested": "up",
+    "at": 26112,
+    "origin": [
+      438.25,
+      350.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-3",
+    "hits": 6,
+    "detection_counts": {
+      "up": 6
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 26971,
+    "video_index": 488,
+    "box": [
+      456,
+      135,
+      47,
+      36
+    ],
+    "video_sha256": "ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      2,
+      4
+    ],
+    "requested": "left",
+    "at": 40962,
+    "origin": [
+      527.0,
+      432.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-3",
+    "hits": 8,
+    "detection_counts": {
+      "left": 8
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 41664,
+    "video_index": 916,
+    "box": [
+      257,
+      386,
+      64,
+      72
+    ],
+    "video_sha256": "ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "requested": "left",
+    "at": 63515,
+    "origin": [
+      532.5,
+      342.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-3",
+    "hits": 6,
+    "detection_counts": {
+      "left": 6
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 64356,
+    "video_index": 1574,
+    "box": [
+      275,
+      304,
+      61,
+      67
+    ],
+    "video_sha256": "ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      1,
+      5
+    ],
+    "requested": "up",
+    "at": 76857,
+    "origin": [
+      416.5,
+      538.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-3",
+    "hits": 7,
+    "detection_counts": {
+      "up": 7
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 77690,
+    "video_index": 1946,
+    "box": [
+      423,
+      275,
+      67,
+      46
+    ],
+    "video_sha256": "ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      2,
+      5
+    ],
+    "requested": "left",
+    "at": 89934,
+    "origin": [
+      521.25,
+      531.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-3",
+    "hits": 32,
+    "detection_counts": {
+      "up": 26,
+      "left": 6
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      2,
+      2
+    ],
+    "requested": "right",
+    "at": 105703,
+    "origin": [
+      537.75,
+      260.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-3",
+    "hits": 4,
+    "detection_counts": {
+      "right": 4
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 106681,
+    "video_index": 2735,
+    "box": [
+      742,
+      206,
+      56,
+      66
+    ],
+    "video_sha256": "ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      4,
+      5
+    ],
+    "requested": "right",
+    "at": null,
+    "origin": null,
+    "confirmed": false,
+    "attempts": 0,
+    "cohort": "fixed-24",
+    "slot": "fixed-24-3",
+    "hits": 0,
+    "detection_counts": {},
+    "observed": "not_sent",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "ceb617bcbd2a7c01082c275d6ece453d0884f09afe356aebcf8b2a7c3f01228d"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      1,
+      3
+    ],
+    "requested": "up",
+    "at": 25690,
+    "origin": [
+      438.25,
+      350.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 5,
+    "detection_counts": {
+      "up": 5
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 26528,
+    "video_index": 496,
+    "box": [
+      449,
+      135,
+      54,
+      36
+    ],
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      2,
+      4
+    ],
+    "requested": "left",
+    "at": 39331,
+    "origin": [
+      527.0,
+      432.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 6,
+    "detection_counts": {
+      "left": 6
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 40210,
+    "video_index": 884,
+    "box": [
+      257,
+      386,
+      64,
+      72
+    ],
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "requested": "left",
+    "at": 60435,
+    "origin": [
+      532.5,
+      342.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 8,
+    "detection_counts": {
+      "left": 8
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 61206,
+    "video_index": 1489,
+    "box": [
+      275,
+      323,
+      39,
+      48
+    ],
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      1,
+      5
+    ],
+    "requested": "up",
+    "at": 76909,
+    "origin": [
+      416.5,
+      538.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 7,
+    "detection_counts": {
+      "up": 7
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 77763,
+    "video_index": 1951,
+    "box": [
+      424,
+      275,
+      66,
+      46
+    ],
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      2,
+      5
+    ],
+    "requested": "left",
+    "at": 90349,
+    "origin": [
+      521.25,
+      531.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 9,
+    "detection_counts": {
+      "up": 2,
+      "left": 7
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      2,
+      2
+    ],
+    "requested": "right",
+    "at": 105674,
+    "origin": [
+      537.75,
+      260.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 3,
+    "detection_counts": {
+      "right": 3
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 106622,
+    "video_index": 2732,
+    "box": [
+      740,
+      206,
+      57,
+      67
+    ],
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      4,
+      5
+    ],
+    "requested": "right",
+    "at": 117966,
+    "origin": [
+      741.6625,
+      518.81
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 4,
+    "detection_counts": {
+      "right": 4
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 118826,
+    "video_index": 3046,
+    "box": [
+      999,
+      456,
+      67,
+      91
+    ],
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 8,
+    "operator": "炎熔",
+    "tile": [
+      5,
+      3
+    ],
+    "requested": "right",
+    "at": 135933,
+    "origin": [
+      834.25,
+      315.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-1",
+    "hits": 5,
+    "detection_counts": {
+      "right": 5
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 136847,
+    "video_index": 3508,
+    "box": [
+      1074,
+      254,
+      58,
+      76
+    ],
+    "video_sha256": "ff0b02a52a58aca460fe2f05da7097dedb5b88b28efc0d23f2ff2ee39b3a959c"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      1,
+      3
+    ],
+    "requested": "up",
+    "at": 26198,
+    "origin": [
+      438.25,
+      350.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 6,
+    "detection_counts": {
+      "up": 6
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 27221,
+    "video_index": 518,
+    "box": [
+      456,
+      134,
+      47,
+      37
+    ],
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      2,
+      4
+    ],
+    "requested": "left",
+    "at": 40575,
+    "origin": [
+      527.0,
+      432.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 6,
+    "detection_counts": {
+      "left": 6
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 41651,
+    "video_index": 929,
+    "box": [
+      257,
+      386,
+      64,
+      72
+    ],
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "requested": "left",
+    "at": 61604,
+    "origin": [
+      532.5,
+      342.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 7,
+    "detection_counts": {
+      "left": 7
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 62614,
+    "video_index": 1524,
+    "box": [
+      276,
+      304,
+      60,
+      67
+    ],
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      1,
+      5
+    ],
+    "requested": "up",
+    "at": 78987,
+    "origin": [
+      416.5,
+      538.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 8,
+    "detection_counts": {
+      "up": 8
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 79852,
+    "video_index": 1994,
+    "box": [
+      424,
+      276,
+      66,
+      45
+    ],
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      2,
+      5
+    ],
+    "requested": "left",
+    "at": 91151,
+    "origin": [
+      521.25,
+      531.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 11,
+    "detection_counts": {
+      "up": 6,
+      "left": 5
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      2,
+      2
+    ],
+    "requested": "right",
+    "at": 106679,
+    "origin": [
+      537.75,
+      260.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 3,
+    "detection_counts": {
+      "right": 3
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 107697,
+    "video_index": 2725,
+    "box": [
+      742,
+      206,
+      56,
+      66
+    ],
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      4,
+      5
+    ],
+    "requested": "right",
+    "at": 119396,
+    "origin": [
+      741.6625,
+      518.81
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 6,
+    "detection_counts": {
+      "right": 6
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 120282,
+    "video_index": 3057,
+    "box": [
+      1000,
+      458,
+      65,
+      89
+    ],
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 8,
+    "operator": "炎熔",
+    "tile": [
+      5,
+      3
+    ],
+    "requested": "right",
+    "at": 136712,
+    "origin": [
+      834.25,
+      315.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-2",
+    "hits": 7,
+    "detection_counts": {
+      "right": 7
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 137654,
+    "video_index": 3518,
+    "box": [
+      1073,
+      254,
+      58,
+      76
+    ],
+    "video_sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1"
+  },
+  {
+    "step": 1,
+    "operator": "讯使",
+    "tile": [
+      1,
+      3
+    ],
+    "requested": "up",
+    "at": 25358,
+    "origin": [
+      438.25,
+      350.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 7,
+    "detection_counts": {
+      "up": 7
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 26294,
+    "video_index": 481,
+    "box": [
+      456,
+      135,
+      47,
+      36
+    ],
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  },
+  {
+    "step": 2,
+    "operator": "能天使",
+    "tile": [
+      2,
+      4
+    ],
+    "requested": "left",
+    "at": 40022,
+    "origin": [
+      527.0,
+      432.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 7,
+    "detection_counts": {
+      "left": 7
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 41093,
+    "video_index": 909,
+    "box": [
+      257,
+      386,
+      64,
+      72
+    ],
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  },
+  {
+    "step": 3,
+    "operator": "夜莺",
+    "tile": [
+      2,
+      3
+    ],
+    "requested": "left",
+    "at": 62313,
+    "origin": [
+      532.5,
+      342.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 6,
+    "detection_counts": {
+      "left": 6
+    },
+    "observed": "left",
+    "match": true,
+    "pts_ms": 63166,
+    "video_index": 1547,
+    "box": [
+      275,
+      304,
+      61,
+      67
+    ],
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  },
+  {
+    "step": 4,
+    "operator": "塞雷娅",
+    "tile": [
+      1,
+      5
+    ],
+    "requested": "up",
+    "at": 75381,
+    "origin": [
+      416.5,
+      538.25
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 7,
+    "detection_counts": {
+      "up": 7
+    },
+    "observed": "up",
+    "match": true,
+    "pts_ms": 76315,
+    "video_index": 1905,
+    "box": [
+      424,
+      276,
+      66,
+      45
+    ],
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  },
+  {
+    "step": 5,
+    "operator": "艾雅法拉",
+    "tile": [
+      2,
+      5
+    ],
+    "requested": "left",
+    "at": 89671,
+    "origin": [
+      521.25,
+      531.75
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 10,
+    "detection_counts": {
+      "left": 6,
+      "up": 4
+    },
+    "observed": "conflict",
+    "match": null,
+    "pts_ms": null,
+    "video_index": null,
+    "box": null,
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  },
+  {
+    "step": 6,
+    "operator": "煌",
+    "tile": [
+      2,
+      2
+    ],
+    "requested": "right",
+    "at": 103699,
+    "origin": [
+      537.75,
+      260.5
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 7,
+    "detection_counts": {
+      "right": 7
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 104559,
+    "video_index": 2684,
+    "box": [
+      742,
+      206,
+      55,
+      66
+    ],
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  },
+  {
+    "step": 7,
+    "operator": "棘刺",
+    "tile": [
+      4,
+      5
+    ],
+    "requested": "right",
+    "at": 116329,
+    "origin": [
+      741.6625,
+      518.81
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 4,
+    "detection_counts": {
+      "right": 4
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 117262,
+    "video_index": 3017,
+    "box": [
+      999,
+      455,
+      67,
+      92
+    ],
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  },
+  {
+    "step": 8,
+    "operator": "炎熔",
+    "tile": [
+      5,
+      3
+    ],
+    "requested": "right",
+    "at": 134452,
+    "origin": [
+      834.25,
+      315.0
+    ],
+    "confirmed": true,
+    "attempts": 1,
+    "cohort": "edge-24",
+    "slot": "edge-24-3",
+    "hits": 6,
+    "detection_counts": {
+      "right": 6
+    },
+    "observed": "right",
+    "match": true,
+    "pts_ms": 135297,
+    "video_index": 3494,
+    "box": [
+      1074,
+      254,
+      58,
+      76
+    ],
+    "video_sha256": "7b62109b9953da19214f7778017127f7c8ca4509efd203ee18c589a12e5a0d7a"
+  }
+]

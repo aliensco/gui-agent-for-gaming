@@ -1,0 +1,89 @@
+{
+  "id": "guide-22-2-5",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      6,
+      4
+    ],
+    "direction": "right",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1809,
+          "completion_tokens": 102,
+          "cost_micro_cny": 4434,
+          "elapsed_ms": 1624
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使可部署于[6,4]并向右，射程覆盖要道(7,2)-(7,4)及右下方来路；[4,2]向下可提前覆盖中部折路，且均不占用已确认格。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                4,
+                2
+              ],
+              "direction": "down"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1813,
+          "completion_tokens": 65,
+          "cost_micro_cny": 4146,
+          "elapsed_ms": 1289
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "当前费用14，能天使可用且费用13，可部署在能覆盖两处要道的[6,4]；部署后仅余1费用，无法再部署艾雅法拉。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8580,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "3bcf183eba5a3d23bc5df55dcf33a16aed96a81301631c664074419508e51e9d",
+    "context_sha256": "a0ebbbbdb0bbf13ca61f1c8575576d270671d43bf5c86878ff28f4f57d54df58",
+    "elapsed_ms": 1646,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

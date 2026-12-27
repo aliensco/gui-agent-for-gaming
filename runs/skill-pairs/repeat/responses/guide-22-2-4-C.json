@@ -1,0 +1,78 @@
+{
+  "id": "guide-22-2-4",
+  "condition": "C",
+  "action": {
+    "type": "wait",
+    "frame_id": 38
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 38,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1693,
+          "completion_tokens": 98,
+          "cost_micro_cny": 4170,
+          "elapsed_ms": 1743
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "仅蛇屠箱可部署，费用18足够；合法空格为[7,3]和[7,4]，可封住近蓝门外侧要道，优先放在更靠上且能衔接现有防线的一格。",
+          "candidates": [
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1697,
+          "completion_tokens": 51,
+          "cost_micro_cny": 3802,
+          "elapsed_ms": 1788
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "当前费用18，仅蛇屠箱可用且费用17，部署后仅余1费，无法兼顾后续部署，宜等待费用。",
+          "priority": [],
+          "reserve": 0,
+          "wait": true
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7972,
+    "skills": {},
+    "rejected": [
+      "unverified_direction",
+      "resource_wait"
+    ],
+    "image_sha256": "dac0151b9167b43ad777835bb50f35c739c375740d294955a5fdced9773b5aa7",
+    "context_sha256": "dff99685a012466af6b0c0b012fa6abd3c5c289733853874ebe9403b82ed6a9b",
+    "elapsed_ms": 1883,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 38
+    },
+    "reason": "joint"
+  }
+}

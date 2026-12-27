@@ -1,0 +1,82 @@
+{
+  "id": "guide-22-3-4",
+  "condition": "C",
+  "action": {
+    "type": "wait",
+    "frame_id": 39
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 39,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1693,
+          "completion_tokens": 83,
+          "cost_micro_cny": 4050,
+          "elapsed_ms": 1698
+        },
+        "answer": {
+          "frame_id": 39,
+          "reason": "余费19，蛇屠箱与棘刺可用，仅[7,3]、[7,4]为空；两格均可向下守住下方来路。",
+          "candidates": [
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "down"
+            },
+            {
+              "operator": "棘刺",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "down"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1697,
+          "completion_tokens": 68,
+          "cost_micro_cny": 3938,
+          "elapsed_ms": 1234
+        },
+        "answer": {
+          "frame_id": 39,
+          "reason": "费用19可部署蛇屠箱或棘刺，二者均能放在[7,3]/[7,4]封堵要道，优先蛇屠箱并保留2费。",
+          "priority": [
+            "蛇屠箱",
+            "棘刺"
+          ],
+          "reserve": 2,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7988,
+    "skills": {},
+    "rejected": [
+      "unverified_direction",
+      "cost_or_reserve",
+      "no_overlap"
+    ],
+    "image_sha256": "61a79ebf28364db12b85ae91f9555abc8ddfacd83fc74f82dcecbc1ef7fb39c6",
+    "context_sha256": "1b349b5ff8b8728d9c260a823501a6f7cab93c2599a94875ad18a032f36d6008",
+    "elapsed_ms": 1715,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 39
+    },
+    "reason": "joint"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "guide-22-1-1",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      7,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2003,
+          "completion_tokens": 68,
+          "cost_micro_cny": 4550,
+          "elapsed_ms": 1748
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "仅讯使可支付且可部署，选择靠近蓝门的要道格拦截来敌。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "down"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1972,
+          "completion_tokens": 43,
+          "cost_micro_cny": 4288,
+          "elapsed_ms": 1839
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "空场开局且费用11，仅讯使可用并足以部署先锋回费。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8838,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "a4449dfbc3990c3a87fba294bb32e28b507db98edbb35b11a8fd30134622d47e",
+    "context_sha256": "7d4fe52aa5a85053fa17ce9fcce6d4ee12338bad94db333e8940e3dd147821e6",
+    "elapsed_ms": 1911,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

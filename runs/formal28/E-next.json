@@ -1,0 +1,103 @@
+{
+  "data": {
+    "scores": {
+      "rows_sha256": "19aac57da3ba1a3db82e276743a9cfa6302319cf8d207c6e787db1049a482e8c",
+      "candidates": {
+        "P1": {
+          "runs": [
+            "E1-P0"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            1.0,
+            1.0,
+            0
+          ],
+          "place": 1,
+          "tied": true,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "P2": {
+          "runs": [
+            "E1-P1"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            1.0,
+            1.0,
+            0
+          ],
+          "place": 2,
+          "tied": true,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "E1": {
+          "runs": [
+            "E1-E0"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            1.0,
+            0
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        },
+        "E2": {
+          "runs": [
+            "E1-E1"
+          ],
+          "win_rate": 0.0,
+          "life_ratio": null,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            0.0,
+            0
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        }
+      }
+    },
+    "reviewer": "Codex 按首代事件与截图核验，未发现合格策略变异证据，待组员复核",
+    "children": {},
+    "candidates": {
+      "P": [
+        "P1",
+        "P2"
+      ],
+      "E": [
+        "E1",
+        "E2"
+      ]
+    },
+    "proposals": {}
+  },
+  "sha256": "435192db4c610993a7951799e763cd6af8bc190919d9369df0a7e593d736d8b7"
+}

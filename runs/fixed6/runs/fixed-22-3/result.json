@@ -1,0 +1,108 @@
+{
+  "slot": "fixed-22-3",
+  "stage": "2-2",
+  "mode": "ark-fixed",
+  "group": "fixed",
+  "started": true,
+  "manual": false,
+  "outcome": "win",
+  "stars": 3,
+  "life": 5,
+  "confirmed": 8,
+  "actions": 8,
+  "retries": 0,
+  "exchanges": [],
+  "dispatched": [
+    {
+      "type": "deploy",
+      "frame_id": 8,
+      "operator": "讯使",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left"
+    },
+    {
+      "type": "deploy",
+      "frame_id": 19,
+      "operator": "能天使",
+      "tile": [
+        6,
+        3
+      ],
+      "direction": "right"
+    },
+    {
+      "type": "deploy",
+      "frame_id": 35,
+      "operator": "夜莺",
+      "tile": [
+        5,
+        2
+      ],
+      "direction": "right"
+    },
+    {
+      "type": "deploy",
+      "frame_id": 48,
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "down"
+    },
+    {
+      "type": "deploy",
+      "frame_id": 58,
+      "operator": "艾雅法拉",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right"
+    },
+    {
+      "type": "deploy",
+      "frame_id": 69,
+      "operator": "煌",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left"
+    },
+    {
+      "type": "deploy",
+      "frame_id": 79,
+      "operator": "棘刺",
+      "tile": [
+        6,
+        2
+      ],
+      "direction": "up"
+    },
+    {
+      "type": "deploy",
+      "frame_id": 93,
+      "operator": "炎熔",
+      "tile": [
+        4,
+        2
+      ],
+      "direction": "down"
+    }
+  ],
+  "failures": [],
+  "calls": 0,
+  "cost_micro_cny": 0,
+  "duration_ms": 180509,
+  "settlement": "104-settlement.png",
+  "events": "events.jsonl",
+  "events_sha256": "6675879f34d009ab6f0f5f51468ed13f7f2d5279e0e46e47a775e63bc491aafb",
+  "source_sha256": "ee6ee71a538fba9e675cded0bb8fa32c6ce8d1e0d3c395e542bb361f93591186",
+  "settings_sha256": "45913c6e470b16dffd19d1e14653b3f8b7af7dd957bc78cd96705c46ca53eead",
+  "ticket_sha256": "6b70f173f9dfcb8be9541b06d28e4ee331e91209aeff8bfa2d566c9a0192fe12",
+  "video": "trial.mp4"
+}

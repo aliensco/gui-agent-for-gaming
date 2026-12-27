@@ -1,2 +1,8 @@
 * text=auto eol=lf
 *.png binary
+
+# Preserve hashes for registered trial logs and report data on all platforms.
+runs/** -text
+data/** -text
+verification/** -text
+course/** -text

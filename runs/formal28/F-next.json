@@ -1,0 +1,111 @@
+{
+  "data": {
+    "scores": {
+      "rows_sha256": "5ef30b7fa83dd2ff7632af581d6c3c89dc33db40fa88f166d7e180671390152b",
+      "candidates": {
+        "P1": {
+          "runs": [
+            "F1-01",
+            "F1-00"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            1.0,
+            1.0,
+            0
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "P2": {
+          "runs": [
+            "F1-10",
+            "F1-11"
+          ],
+          "win_rate": 0.5,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 1,
+          "key": [
+            0.5,
+            1.0,
+            -1
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "E1": {
+          "runs": [
+            "F1-10",
+            "F1-00"
+          ],
+          "win_rate": 0.5,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 1,
+          "key": [
+            0.5,
+            1.0,
+            -1
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "E2": {
+          "runs": [
+            "F1-11",
+            "F1-01"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 1.0,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            1.0,
+            1.0,
+            0
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        }
+      }
+    },
+    "reviewer": "Codex 按首代事件与截图核验，未发现合格策略变异证据，待组员复核",
+    "children": {},
+    "candidates": {
+      "P": [
+        "P1",
+        "P2"
+      ],
+      "E": [
+        "E2",
+        "E1"
+      ]
+    },
+    "proposals": {}
+  },
+  "sha256": "815a0c951ed9a12b529b67204c9c6c97cb38f45f6489de5377a27057c8ec10b9"
+}

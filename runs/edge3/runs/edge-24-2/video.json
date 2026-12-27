@@ -1,0 +1,123 @@
+{
+  "stage": "2-4",
+  "slot": "edge-24-2",
+  "group": "fixed",
+  "group_trial": true,
+  "mode": "ark-fixed",
+  "events_sha256": "32f751295a71a2cdd9c74967f2deb97cdcab93e92728697879615ed5fd6336d0",
+  "log_outcomes": [
+    "settlement"
+  ],
+  "terminal": "settlement",
+  "covers_formation_to_result": true,
+  "stable_badges": 3,
+  "source_backup_present": true,
+  "synchronization": {
+    "request_offset_s": 149.889739,
+    "measured_offset_s": 150.004783,
+    "pairs": [
+      {
+        "trial_pts_s": 149.9979,
+        "continuation_pts_s": 0.0,
+        "mae_96x54": 1.823
+      },
+      {
+        "trial_pts_s": 152.017211,
+        "continuation_pts_s": 2.013756,
+        "mae_96x54": 1.44
+      },
+      {
+        "trial_pts_s": 154.027933,
+        "continuation_pts_s": 4.018789,
+        "mae_96x54": 1.415
+      },
+      {
+        "trial_pts_s": 156.056233,
+        "continuation_pts_s": 6.051256,
+        "mae_96x54": 1.381
+      },
+      {
+        "trial_pts_s": 158.100989,
+        "continuation_pts_s": 8.0964,
+        "mae_96x54": 1.728
+      }
+    ],
+    "estimated_overlap_s": 12.467917
+  },
+  "video": {
+    "frame_origin": 0,
+    "time_base": "seconds, start/end relative to primary",
+    "size": [
+      1280,
+      720
+    ],
+    "retained_xywh": [
+      0,
+      46,
+      400,
+      346
+    ],
+    "audio_streams": 0,
+    "source_metadata_removed": true
+  },
+  "clips": [
+    {
+      "filename": "trial.mp4",
+      "capture_request_utc": "2026-12-26T17:37:34.352830+00:00",
+      "source_sha256": "a0b06fa3f1e826b7ec9aa40d36cbb65027ef460ab8a0583d798638699c184fc7",
+      "source_bytes": 46712544,
+      "frames": 4090,
+      "first_pts_s": 0.0,
+      "last_pts_s": 162.4727,
+      "max_pts_gap_s": 1.398478,
+      "start_s": 0.0,
+      "end_s": 162.4727,
+      "first_hud_s": 17.928433,
+      "last_hud_s": 161.077033,
+      "black_transition_pts_s": 161.143667,
+      "terminal": "transition",
+      "first_terminal_pts_s": null,
+      "first_settlement_pts_s": null,
+      "stable_badges": null,
+      "stable_badges_from_s": null,
+      "cutoff_s": 160.143667,
+      "masked_frames": 28,
+      "first_mask_frame": 4062,
+      "first_mask_pts_s": 160.180633,
+      "mask_checked": true,
+      "peak_bgr_outside_crop": 0,
+      "sha256": "2d90e17aaf870bd6131fdd1cfe5e290a366d9af97858a63082b484bc882842b1",
+      "bytes": 52423188,
+      "frames_and_pts_checked_against_source": true
+    },
+    {
+      "filename": "continuation.mp4",
+      "capture_request_utc": "2026-12-26T17:40:04.242569+00:00",
+      "source_sha256": "000988bd3a2cfd2669115292906f6f77a77e27dfe4d257d1777bb5b851fe628c",
+      "source_bytes": 6801082,
+      "frames": 526,
+      "first_pts_s": 0.0,
+      "last_pts_s": 20.708622,
+      "max_pts_gap_s": 0.927078,
+      "start_s": 150.004783,
+      "end_s": 170.713405,
+      "first_hud_s": 0.0,
+      "last_hud_s": 11.0685,
+      "black_transition_pts_s": 11.138578,
+      "terminal": "settlement",
+      "first_terminal_pts_s": 14.907733,
+      "first_settlement_pts_s": 14.907733,
+      "stable_badges": 3,
+      "stable_badges_from_s": 15.426833,
+      "cutoff_s": 10.138578,
+      "masked_frames": 304,
+      "first_mask_frame": 222,
+      "first_mask_pts_s": 10.177844,
+      "mask_checked": true,
+      "peak_bgr_outside_crop": 0,
+      "sha256": "a4ee2c6e356e42238b3f577637e8a8847df9a8ea26c53b21aac8061c49e286ea",
+      "bytes": 3858060,
+      "frames_and_pts_checked_against_source": true
+    }
+  ]
+}

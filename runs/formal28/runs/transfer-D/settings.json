@@ -1,0 +1,56 @@
+{
+  "model": "deepseek-flash",
+  "max_calls": 20,
+  "max_seconds": 172,
+  "max_age_ms": 12000,
+  "model_timeout": 15,
+  "max_recovery": 0,
+  "drag_px": 165,
+  "calibration": "formal-720p-v1-1-8",
+  "reference_sha256": "1c2d3144f1ad3a8b4b64704c455855c3bbd365f7821aa3bf64a938352a9e2b7f",
+  "profile_sha256": "ecaf45a7fe89b9014503e7e9313a4052cad1899f87f781e6765b041fa77d16c3",
+  "profile": {
+    "stage": "1-8",
+    "projection": [
+      [
+        [
+          2,
+          1,
+          "right"
+        ],
+        [
+          2,
+          5,
+          "right"
+        ]
+      ],
+      [
+        [
+          2,
+          2,
+          "right"
+        ],
+        [
+          2,
+          4,
+          "right"
+        ]
+      ],
+      "蓝门(0,1)和(0,5)，上下两条独立通道。注意还没有近战防守的蓝门。"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "mode": "practice"
+  },
+  "speed": 2,
+  "max_placements": 4,
+  "minimum_drag_ms": 1250,
+  "face_tolerance_px": 32,
+  "allow_natural_recovery": true,
+  "recheck": "card+available+cost_non_decrease+slots+life+tile",
+  "skill_execution": "deployment only",
+  "camera": "normal/side",
+  "transport": "Android input"
+}

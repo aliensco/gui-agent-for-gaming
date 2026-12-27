@@ -1,0 +1,84 @@
+{
+  "id": "guide-24-2-5",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      2,
+      5
+    ],
+    "direction": "left",
+    "frame_id": 36
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 36,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2001,
+          "completion_tokens": 64,
+          "cost_micro_cny": 4514,
+          "elapsed_ms": 1236
+        },
+        "answer": {
+          "frame_id": 36,
+          "reason": "夜莺是医疗干员，仅可在已确认的空格[2,5]部署，朝左覆盖已部署的蛇屠箱与能天使。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1970,
+          "completion_tokens": 54,
+          "cost_micro_cny": 4372,
+          "elapsed_ms": 1254
+        },
+        "answer": {
+          "frame_id": 36,
+          "reason": "已有先锋、射手和阻挡者，且蓝条旁有减员，需部署夜莺同时治疗前排与射手以堵漏。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8886,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "763f7800f8647f883966176f84ee34e2d99d8d630ae85f59be8c90e76fbc98b7",
+    "context_sha256": "c941e22483fc6aa9f437a7b0d72184926438162db6b72b2860b5a89e969b6ca0",
+    "elapsed_ms": 1362,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "left",
+      "frame_id": 36
+    },
+    "reason": "joint"
+  }
+}

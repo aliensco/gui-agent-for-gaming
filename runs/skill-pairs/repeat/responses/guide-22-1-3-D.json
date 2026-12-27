@@ -1,0 +1,84 @@
+{
+  "id": "guide-22-1-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      6,
+      3
+    ],
+    "direction": "right",
+    "frame_id": 28
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 28,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1962,
+          "completion_tokens": 80,
+          "cost_micro_cny": 4564,
+          "elapsed_ms": 1514
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "夜莺是医疗干员，当前仅有[6,3]可部署；朝右时其攻击范围可同时覆盖[5,2]的克洛丝、[7,2]的讯使以及右侧要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1931,
+          "completion_tokens": 58,
+          "cost_micro_cny": 4326,
+          "elapsed_ms": 1223
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "已有讯使与克洛丝，18费可部署夜莺且其射程可同时覆盖两名友方与要道，应优先补医疗。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8890,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "74725de0ce2b6eafea9cfd65aa077e5c479effe052b55385a40230e6d7173ca0",
+    "context_sha256": "21db12e71c34cdf81bad98b0c78b8f0097938106128d4b6a1e3792a7cc9a8c5b",
+    "elapsed_ms": 1533,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        6,
+        3
+      ],
+      "direction": "right",
+      "frame_id": 28
+    },
+    "reason": "joint"
+  }
+}

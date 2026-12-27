@@ -1,0 +1,89 @@
+{
+  "id": "guide-24-2-2",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      2,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 12
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 12,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1763,
+          "completion_tokens": 81,
+          "cost_micro_cny": 4174,
+          "elapsed_ms": 1396
+        },
+        "answer": {
+          "frame_id": 12,
+          "reason": "克洛丝费用可用，部署在[2,3]或[2,4]向左可同时覆盖左侧纵道与中路来敌。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                2,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "克洛丝",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1767,
+          "completion_tokens": 49,
+          "cost_micro_cny": 3926,
+          "elapsed_ms": 1232
+        },
+        "answer": {
+          "frame_id": 12,
+          "reason": "当前费用11，仅克洛丝可部署且费用足够，可提前占据高台覆盖要道。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8100,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "15d259840fd7d1b9367dcad05cef91eedbe07deaed79e2b1ad64cc7517f89c34",
+    "context_sha256": "f37c8e8ed66412e4d4804c4be6ecfdbd9fd14e71f27275372d03f52e6a929c41",
+    "elapsed_ms": 1413,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 12
+    },
+    "reason": "joint"
+  }
+}

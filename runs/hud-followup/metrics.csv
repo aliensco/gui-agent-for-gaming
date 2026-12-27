@@ -1,0 +1,16 @@
+﻿target_s,field,images,readable,correct,missing,wrong
+55,cost,26,26,26,0,0
+55,slots,26,26,26,0,0
+55,life,26,26,26,0,0
+55,kills,26,26,26,0,0
+55,total,26,26,26,0,0
+115,cost,21,21,21,0,0
+115,slots,21,21,21,0,0
+115,life,21,21,21,0,0
+115,kills,21,21,21,0,0
+115,total,21,21,21,0,0
+all,cost,47,47,47,0,0
+all,slots,47,47,47,0,0
+all,life,47,47,47,0,0
+all,kills,47,47,47,0,0
+all,total,47,47,47,0,0

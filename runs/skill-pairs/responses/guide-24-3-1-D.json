@@ -1,0 +1,92 @@
+{
+  "id": "guide-24-3-1",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      2,
+      2
+    ],
+    "direction": "right",
+    "frame_id": 7
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 7,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1978,
+          "completion_tokens": 104,
+          "cost_micro_cny": 4788,
+          "elapsed_ms": 1646
+        },
+        "answer": {
+          "frame_id": 7,
+          "reason": "仅讯使可部署且费用足够；[2,2]邻近较强红色线段与左上入口，朝右可拦截并衔接蓝门前通道。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                2,
+                2
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                1,
+                3
+              ],
+              "direction": "up"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1947,
+          "completion_tokens": 49,
+          "cost_micro_cny": 4286,
+          "elapsed_ms": 1323
+        },
+        "answer": {
+          "frame_id": 7,
+          "reason": "空场11费，仅讯使可支付且可部署，需先放先锋建立防线并回费。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9074,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "24cfd3ede89637865cb42f9730c77906d6ef826119a476061777face9e436c88",
+    "context_sha256": "498df665ea0a6ffcb17e4a69a6cf09850e722ae20f3a3faa2591eead7f09d25e",
+    "elapsed_ms": 1662,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "frame_id": 7
+    },
+    "reason": "joint"
+  }
+}

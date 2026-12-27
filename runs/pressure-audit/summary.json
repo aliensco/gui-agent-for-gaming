@@ -1,0 +1,37 @@
+{
+  "all": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 24,
+    "tn": 17,
+    "unreadable": 0
+  },
+  "round2c": {
+    "tp": 5,
+    "fp": 0,
+    "fn": 8,
+    "tn": 5,
+    "unreadable": 0
+  },
+  "fixed6": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 9,
+    "tn": 3,
+    "unreadable": 0
+  },
+  "guide9": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 6,
+    "tn": 3,
+    "unreadable": 0
+  },
+  "repair3": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 1,
+    "tn": 6,
+    "unreadable": 0
+  }
+}

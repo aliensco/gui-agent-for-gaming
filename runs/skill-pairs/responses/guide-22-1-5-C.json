@@ -1,0 +1,71 @@
+{
+  "id": "guide-22-1-5",
+  "condition": "C",
+  "action": {
+    "type": "wait",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1809,
+          "completion_tokens": 78,
+          "cost_micro_cny": 4242,
+          "elapsed_ms": 1447
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使可部署于[6,4]并朝右，其射程覆盖右侧要道且不占用已部署格位；[2,2]与[4,2]射程内未见要道。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1813,
+          "completion_tokens": 65,
+          "cost_micro_cny": 4146,
+          "elapsed_ms": 1616
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "当前费用14，能天使费用13且可部署，但部署后仅余1费，无法为后续治疗或堵漏留费，因此暂不部署，优先等待费用累积。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": true
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8388,
+    "skills": {},
+    "rejected": [
+      "resource_wait"
+    ],
+    "image_sha256": "4ed0822c53e79622f3a1f7c5790a9817c07c47da636da8ce278b0ddd20affa50",
+    "context_sha256": "0d90b8cd92f85f9dd1b1704ea89bb0a54e407ba147eecd4a1bb03e52004969c8",
+    "elapsed_ms": 1698,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

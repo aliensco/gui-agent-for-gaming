@@ -1,0 +1,29 @@
+﻿slot,stage,phase,group,generation,axis,p_id,e_id,candidates,status
+base-A,1-7,base,A,0,,,,null,win
+base-B,1-7,base,B,0,,,,null,interrupted
+base-C,1-7,base,C,0,,,,null,win
+base-D,1-7,base,D,0,,P1,E1,null,win
+transfer-C,1-8,transfer,C,0,,,,null,win
+transfer-D,1-8,transfer,D,0,,P1,E1,null,win
+F1-10,1-7,train,F,1,,P2,E1,"[1, 0]",interrupted
+F1-11,1-7,train,F,1,,P2,E2,"[1, 1]",win
+E1-E1,1-7,train,E,1,E,P1,E2,"[null, 1]",interrupted
+E1-P0,1-7,train,E,1,P,P1,E1,"[0, null]",win
+F1-01,1-7,train,F,1,,P1,E2,"[0, 1]",win
+F1-00,1-7,train,F,1,,P1,E1,"[0, 0]",win
+E1-E0,1-7,train,E,1,E,P1,E1,"[null, 0]",win
+E1-P1,1-7,train,E,1,P,P2,E1,"[1, null]",win
+F2-01,1-7,train,F,2,,P1,E1,"[0, 1]",win
+E2-E0,1-7,train,E,2,E,P1,E1,"[null, 0]",win
+E2-P0,1-7,train,E,2,P,P1,E1,"[0, null]",win
+E2-P1,1-7,train,E,2,P,P2,E1,"[1, null]",win
+E2-E1,1-7,train,E,2,E,P1,E2,"[null, 1]",win
+F2-00,1-7,train,F,2,,P1,E2,"[0, 0]",win
+F2-10,1-7,train,F,2,,P2,E2,"[1, 0]",win
+F2-11,1-7,train,F,2,,P2,E1,"[1, 1]",win
+test-F2,2-1,test,F,2,,P2,E1,null,win
+test-F1,2-1,test,F,2,,P2,E1,null,win
+test-E2,2-1,test,E,2,,P1,E1,null,win
+test-F3,2-1,test,F,2,,P2,E1,null,win
+test-E3,2-1,test,E,2,,P1,E1,null,win
+test-E1,2-1,test,E,2,,P1,E1,null,win

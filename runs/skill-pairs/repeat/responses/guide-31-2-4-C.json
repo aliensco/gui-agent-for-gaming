@@ -1,0 +1,79 @@
+{
+  "id": "guide-31-2-4",
+  "condition": "C",
+  "action": {
+    "type": "wait",
+    "frame_id": 38
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 38,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1685,
+          "completion_tokens": 88,
+          "cost_micro_cny": 4074,
+          "elapsed_ms": 1370
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "只有蛇屠箱可部署；[7,4]朝上可守住下路并承接中排来敌，[6,2]朝左可补充中排防线。",
+          "candidates": [
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "up"
+            },
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                6,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1689,
+          "completion_tokens": 54,
+          "cost_micro_cny": 3810,
+          "elapsed_ms": 1271
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "当前费用17，仅蛇屠箱可用且合法格位可部署，但高压下需保留费用等待后续关键干员。",
+          "priority": [
+            "蛇屠箱"
+          ],
+          "reserve": 0,
+          "wait": true
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7884,
+    "skills": {},
+    "rejected": [
+      "resource_wait"
+    ],
+    "image_sha256": "fea2347292e0739e87611ab5bba8c61c021cf5c62e8c8a858d3437e16bdabc8f",
+    "context_sha256": "8ca5d743ba059726fafb22f43ea14c4435819246909032c355f3fa405130431b",
+    "elapsed_ms": 1390,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 38
+    },
+    "reason": "joint"
+  }
+}

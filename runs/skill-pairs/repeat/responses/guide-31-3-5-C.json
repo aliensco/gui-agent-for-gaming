@@ -1,0 +1,89 @@
+{
+  "id": "guide-31-3-5",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      3,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 42
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 42,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1801,
+          "completion_tokens": 79,
+          "cost_micro_cny": 4234,
+          "elapsed_ms": 1419
+        },
+        "answer": {
+          "frame_id": 42,
+          "reason": "能天使已可部署，三个合法空格中优先选择[3,2]和[6,4]以面向左侧覆盖来敌通路。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                3,
+                2
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1805,
+          "completion_tokens": 59,
+          "cost_micro_cny": 4082,
+          "elapsed_ms": 1452
+        },
+        "answer": {
+          "frame_id": 42,
+          "reason": "费用13，仅能天使可用且费用恰好13；其可部署且能立即输出，但部署后无余费，建议保留至关键波次。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8316,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "f6ce75283c232d7757083fd13f11f17df68a3d081bb83b6e4ac3fbe993cd0a79",
+    "context_sha256": "b53fc4e9d6f2af89a4bb5b95ff230ef6985a0245d8699293cdbd9a42096cead5",
+    "elapsed_ms": 1528,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        3,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 42
+    },
+    "reason": "joint"
+  }
+}

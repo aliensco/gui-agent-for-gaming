@@ -1,0 +1,81 @@
+{
+  "id": "guide-31-2-5",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      3,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1801,
+          "completion_tokens": 64,
+          "cost_micro_cny": 4114,
+          "elapsed_ms": 1496
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "仅能天使可用且费用足够，合法高台位中[3,2]朝左可覆盖左侧来敌通道并避开已占要道。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                3,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1805,
+          "completion_tokens": 51,
+          "cost_micro_cny": 4018,
+          "elapsed_ms": 1740
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使可用且14费足够部署（需13费），艾雅法拉不可用；优先堵漏部署能天使。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8132,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "c0bfbd4fc6f8bce15749215eeadfd9a7252183db92c5c1222111ea9ab1cf6554",
+    "context_sha256": "98107363d137a774d4f4e33a66f1d75268da8b39785d2de74e97fffac51fc78f",
+    "elapsed_ms": 1833,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        3,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

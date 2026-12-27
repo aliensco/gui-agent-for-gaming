@@ -1,0 +1,81 @@
+{
+  "id": "guide-22-3-3",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      6,
+      3
+    ],
+    "direction": "right",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1642,
+          "completion_tokens": 59,
+          "cost_micro_cny": 3756,
+          "elapsed_ms": 1396
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺仅[6,3]可用，向右时治疗范围可覆盖讯使与克洛丝并兼顾右侧要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1646,
+          "completion_tokens": 56,
+          "cost_micro_cny": 3740,
+          "elapsed_ms": 1220
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "当前费用18且夜莺费用为18，可部署于合法格[6,3]并向右覆盖已部署干员与要道。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7496,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "90eb74d89bb170f5176291dd06895abc5590b4664f6075cb99843c1f4aa84df8",
+    "context_sha256": "9d8e2f6c8ad2866ee9da2acd20d9ee29c61695880fd155a497d09f2869eb9c27",
+    "elapsed_ms": 1413,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        6,
+        3
+      ],
+      "direction": "right",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

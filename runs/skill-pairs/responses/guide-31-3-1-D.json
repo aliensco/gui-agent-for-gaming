@@ -1,0 +1,84 @@
+{
+  "id": "guide-31-3-1",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      7,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1988,
+          "completion_tokens": 63,
+          "cost_micro_cny": 4480,
+          "elapsed_ms": 1510
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "仅讯使可支付且可部署，合法格中[7,3]朝向left能面向上方来敌通道并靠近蓝门防守。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1957,
+          "completion_tokens": 45,
+          "cost_micro_cny": 4274,
+          "elapsed_ms": 1236
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "空场且费用11，仅讯使可支付，需先部署先锋拦截回费。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8754,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "f0d3f2133de275f7e8e339f9c089142761e9a260fb1c8b34759a8bfbd32a3dd5",
+    "context_sha256": "f0a6c995b65cc8f3483e3745d954b4890a11715fd684b562fcf938083f3ddcb3",
+    "elapsed_ms": 1531,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

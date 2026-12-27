@@ -1,0 +1,74 @@
+{
+  "id": "guide-22-2-4",
+  "condition": "D",
+  "action": {
+    "type": "wait",
+    "frame_id": 38
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 38,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2013,
+          "completion_tokens": 69,
+          "cost_micro_cny": 4578,
+          "elapsed_ms": 2206
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "可部署蛇屠箱且费用足够，[7,3] 面向左能封住通往蓝门的下侧要道并受夜莺与克洛丝支援。",
+          "candidates": [
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1982,
+          "completion_tokens": 67,
+          "cost_micro_cny": 4500,
+          "elapsed_ms": 1920
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "当前18费仅蛇屠箱可支付，已有两名阻挡者且仅差4费可部署22费的塞雷娅，宜短暂留费避免用物理重装占用增援位。",
+          "priority": [
+            "蛇屠箱"
+          ],
+          "reserve": 0,
+          "wait": true
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9078,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [
+      "resource_wait"
+    ],
+    "image_sha256": "dac0151b9167b43ad777835bb50f35c739c375740d294955a5fdced9773b5aa7",
+    "context_sha256": "dff99685a012466af6b0c0b012fa6abd3c5c289733853874ebe9403b82ed6a9b",
+    "elapsed_ms": 2223,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 38
+    },
+    "reason": "joint"
+  }
+}

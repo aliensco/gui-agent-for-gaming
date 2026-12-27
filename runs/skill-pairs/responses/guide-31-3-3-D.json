@@ -1,0 +1,75 @@
+{
+  "id": "guide-31-3-3",
+  "condition": "D",
+  "action": {
+    "type": "wait",
+    "frame_id": 28
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 28,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1954,
+          "completion_tokens": 62,
+          "cost_micro_cny": 4404,
+          "elapsed_ms": 1725
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "夜莺仅能部署在[7,2]，向右可同时覆盖已部署的克洛丝与讯使，并照顾中路要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1923,
+          "completion_tokens": 62,
+          "cost_micro_cny": 4342,
+          "elapsed_ms": 1475
+        },
+        "answer": {
+          "frame_id": 28,
+          "reason": "费用18可部署夜莺且合法高台格[7,2]能同时治疗已部署的讯使和克洛丝，当前仅有该可支付备选。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8746,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [
+      "unverified_direction",
+      "no_overlap"
+    ],
+    "image_sha256": "427f693beb68a27871ebecf49026331eb9673d90328b4b00dee4cd32e689aaca",
+    "context_sha256": "15e57ec9cb152bd565aa6c19a8f0b75806d3339679fda72096c0d3027c79be86",
+    "elapsed_ms": 1746,
+    "ok": true,
+    "action": {
+      "type": "wait",
+      "frame_id": 28
+    },
+    "reason": "joint"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "guide-31-1-2",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      4,
+      4
+    ],
+    "direction": "left",
+    "frame_id": 14
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 14,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2018,
+          "completion_tokens": 71,
+          "cost_micro_cny": 4604,
+          "elapsed_ms": 2153
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "当前仅有克洛丝可支付且合法空格为[4,4]，面向左可覆盖左侧来敌通道并配合已部署讯使；其他可用干员均不可支付。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                4,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1987,
+          "completion_tokens": 56,
+          "cost_micro_cny": 4422,
+          "elapsed_ms": 2139
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "费用10，仅克洛丝可用且费用9，场上已有讯使拦截而缺速射覆盖，应优先部署克洛丝。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9026,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "7076d07381412c32a64a3af538455638c45ed5b13dedc451a762259c99b5526c",
+    "context_sha256": "29ce04fb0e35eb8b90fcd6ba0c78b603a0ae5227ad6a0c91c7a0c01dc6a6a101",
+    "elapsed_ms": 2485,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        4,
+        4
+      ],
+      "direction": "left",
+      "frame_id": 14
+    },
+    "reason": "joint"
+  }
+}

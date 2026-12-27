@@ -1,0 +1,109 @@
+{
+  "id": "guide-22-3-4",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "蛇屠箱",
+    "tile": [
+      7,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 39
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 39,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2013,
+          "completion_tokens": 146,
+          "cost_micro_cny": 5194,
+          "elapsed_ms": 1870
+        },
+        "answer": {
+          "frame_id": 39,
+          "reason": "讯使、克洛丝和夜莺已在中路汇合处形成阻挡与覆盖，余下可部署格位均在要道 [7,3] 或 [7,4]，适合由蛇屠箱封堵蓝门前通道；棘刺费用不足时也可作备选。",
+          "candidates": [
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "down"
+            },
+            {
+              "operator": "棘刺",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "棘刺",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "down"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1982,
+          "completion_tokens": 70,
+          "cost_micro_cny": 4524,
+          "elapsed_ms": 1527
+        },
+        "answer": {
+          "frame_id": 39,
+          "reason": "费用19，蛇屠箱可支付且要道有空位可补前排；棘刺19费虽可支付但当前优先封路，塞雷娅与煌不可用且费用不足。",
+          "priority": [
+            "蛇屠箱",
+            "棘刺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9718,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "61a79ebf28364db12b85ae91f9555abc8ddfacd83fc74f82dcecbc1ef7fb39c6",
+    "context_sha256": "1b349b5ff8b8728d9c260a823501a6f7cab93c2599a94875ad18a032f36d6008",
+    "elapsed_ms": 1894,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "蛇屠箱",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 39
+    },
+    "reason": "joint"
+  }
+}

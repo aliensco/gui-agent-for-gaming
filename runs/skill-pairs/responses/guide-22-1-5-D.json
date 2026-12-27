@@ -1,0 +1,92 @@
+{
+  "id": "guide-22-1-5",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      6,
+      4
+    ],
+    "direction": "right",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2129,
+          "completion_tokens": 105,
+          "cost_micro_cny": 5098,
+          "elapsed_ms": 1785
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使三个合法空格中，[6,4]向右可覆盖已部署的讯使、夜莺、蛇屠箱所守的中下方要道，[4,2]向下可补中部折路；[2,2]距现有防线较远。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                4,
+                2
+              ],
+              "direction": "down"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2098,
+          "completion_tokens": 57,
+          "cost_micro_cny": 4652,
+          "elapsed_ms": 1600
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "费用14，能天使费用13可部署，艾雅法拉未可用；已有克洛丝与先锋，优先补能天使增强多路输出。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9750,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "4ed0822c53e79622f3a1f7c5790a9817c07c47da636da8ce278b0ddd20affa50",
+    "context_sha256": "0d90b8cd92f85f9dd1b1704ea89bb0a54e407ba147eecd4a1bb03e52004969c8",
+    "elapsed_ms": 1826,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

@@ -1,0 +1,931 @@
+﻿group,slot,stage,image,sha256,category,operator,tile,requested,logged,recovered,center,clipped,support,offset_px,difference_px
+formal28,base-A,1-7,014-pre-drop.png,3075d137fed9c04fe4620326cfdc8119afffaa19cd76fe8676300f6ab6859e66,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,base-A,1-7,015-selector.png,ad8d2be2dffbabf9329a2a9a8e0d828e6ed8f1b503bf035d9d3588771cbb67fa,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,base-A,1-7,018-pre-drop.png,d03e48046ea8c0834a2a0eecd13e21bbcfb1efaafc9cadbad55e7ea266fe5e2f,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,base-A,1-7,019-selector.png,8579683e7d4a6454b3ac80426103702cb54d08c97da949a2e6d50aec84fbbb13,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.86, 278.69]",False,1.0,10.851,0.711
+formal28,base-A,1-7,022-pre-drop.png,12c81b451d9ebf16e867daa0ff0e1df7e839fe8a74f97ba98fee2b6e3b1061c6,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,base-A,1-7,023-selector.png,a000f75826c78fa4dc69878d2c0ec957c3f30f57e34cfee033beb9930c6db39f,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,base-B,1-7,010-pre-drop.png,94473b96a14ac41ae2e19b67b81df7c21e47f909816fa3632cc802d77f23bf4c,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,base-B,1-7,011-selector.png,f708609cddef0e69147dc23c5d94785824e1cb509eb05544bba718b0ad6b4eea,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,base-B,1-7,014-pre-drop.png,ebacb9951f3a75417f63d0fe2405c2488b33d1af9b3bab12677c9d59cde2d6b7,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,base-B,1-7,015-selector.png,be7b83d18a9ae3b196b8f5bd29cede9c6b12a0f11eeb10395ac47b63efc6f40a,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,base-B,1-7,018-pre-drop.png,04f80d524ed5625d554daf0dd365671ad05fecc8ece5770033ee1ffc92086f92,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,base-B,1-7,019-selector.png,009e2633300b499c725a6d3fcd1a58c91b4b1726108cb379807fd078d45ce31d,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,base-C,1-7,011-pre-drop.png,54b3a6f7976f6001d5dadf212d122ef2be6fead09ed0337b9aab6fea4d91aefd,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,base-C,1-7,012-selector.png,f8aca28f3351a7d3233cd041eb3034ab0848932624b75a913e0832f20466ec43,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,base-C,1-7,015-pre-drop.png,5fe7ebf00b7fbedbd68c35b00aa673adf2ebe1407182a43bd44389cb1470d7ac,before,棘刺,"[1, 3]","[361, 365]",,False,,,,,
+formal28,base-C,1-7,016-selector.png,b3a5f489ae9bd6606658daf3c5d897b64b55cd39bc019452fc454c46ceab328c,measured,棘刺,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.39, 358.5]",False,1.0,15.991,0.273
+formal28,base-C,1-7,019-pre-drop.png,203c95f738443e03fe5b3c096716949bf263437a3ea2b130169ecc6b75fa61ee,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,base-C,1-7,020-selector.png,a134b42e64a50488880586c7df9878fc001a3016e7622a3255bcbd4c093855f1,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.86, 278.69]",False,1.0,10.851,0.711
+formal28,base-C,1-7,027-pre-drop.png,2ebbc7bbf2bc4866f57f09b83ebcc9a7d0f19350883a3153f8ebdf4b20f8d360,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,base-C,1-7,028-selector.png,a4983f4698990a27d120a79c70ca622f815f772552f368de83e1323decef7824,no_placement,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,base-C,1-7,031-pre-drop.png,7fcb2fe943ca3faaef2b1542e16999ce14281b08ebf407dd8e4122899862e7ff,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,base-C,1-7,032-selector.png,019b00a297ba0d1b8fa4b147f648714a449838ed875d314bf17f1ae9ecbda12f,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,base-D,1-7,011-pre-drop.png,948796ec97c02d6e5587926d077484e8cfd89d2da6090025ec8dd6e07b9abd99,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,base-D,1-7,012-selector.png,229a0c55a732c69952380d1d4c28d65733252e649127446a7c76075ed007cd87,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,base-D,1-7,015-pre-drop.png,3a2e66a47fd68ac538511342909a0b3d95d6764bafe1f3d6e4892b012f15a5de,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,base-D,1-7,016-selector.png,b3d9b4592de1804a58e7e0ec622d2131b38f96bc113df6eca6773f26fcf3a377,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,base-D,1-7,019-pre-drop.png,c27b059e1303b2107091acd5051c46ac006a2fd73ab18194d1064156b0555b7d,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,base-D,1-7,020-selector.png,b936ab61e752f5c041138ef8859cf5168a7e3c2b37c26f7a3ffc38c8b35785b0,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,base-D,1-7,023-pre-drop.png,88903c04ea1af669e1e43bd40c401c59771f496f1429705ec143bc7e05b67d7f,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,base-D,1-7,024-selector.png,6c64006f6a09bd8c5c64e22bc52971902d2d787124992aaaee3aa6c7c412a5ae,no_placement,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,base-D,1-7,027-pre-drop.png,9b6959e85225b0456e80ab6460df08bcc03228247096024257e9bbbd7d01c256,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,base-D,1-7,028-selector.png,f72b95c22beb62b196ee62b9b1f9b3043d2d61c6f11a262bb48870aa6e604154,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,E1-E0,1-7,011-pre-drop.png,893edbf5542338a0780c1357a53178373a961e70863eb01d93b6f2ad3a59b727,before,山,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E1-E0,1-7,012-selector.png,85ca690cb96c5692443f49fdf7f1733d04abf9a5d4be808c6feba378c68df428,measured,山,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.49]",False,1.0,16.004,0.286
+formal28,E1-E0,1-7,015-pre-drop.png,ac1260df333590ac33c045354d37dd1d0ac1bfeaf8966dbaedc1b9fe311efcda,before,风笛,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E1-E0,1-7,016-selector.png,5abc9d32bfb1ce24864b62afd9b64acc649960a606ac6e3373772407bb0bad9e,measured,风笛,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E1-E0,1-7,019-pre-drop.png,7203ff1d30e824065d2ab143d43c818be31187c429914fbc3e386b25e3fabe8b,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E1-E0,1-7,020-selector.png,9a704519bf1ed8cd3025243b48029f658d7d99639b8dac062de49f04b63f2cb7,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,E1-E0,1-7,024-pre-drop.png,127445867d050292803247040137a51722e523843b59499c5dd4d106c10b50cb,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E1-E0,1-7,025-selector.png,30b25383577aaf976f22b15ffdf713cbcdd2b013e6889e77456c6d228cac8221,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,E1-E1,1-7,011-pre-drop.png,f94aec34c773ade160d015f3e76f6c09f4795f5d5bbceb193ad3d973bde86c3d,before,山,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E1-E1,1-7,012-selector.png,f64b9e5dd48e369939b5faf3d68046d2695a15ab4583e432d14e28e0c264b5fc,measured,山,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.49]",False,1.0,16.004,0.286
+formal28,E1-E1,1-7,015-pre-drop.png,fc4278ebf26e57e74d48cf023cdf3979986bafdb103730c908c88f9a13301a2d,before,风笛,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E1-E1,1-7,016-selector.png,9438a1d38b87675449976ba47ce4691e91a66b589ffe6d67022cb8606579c87a,measured,风笛,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E1-E1,1-7,019-pre-drop.png,ac30b1e4e4d1e09efb36f436558ac2054ee3e264d743633a22f32393f90e9faf,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E1-E1,1-7,020-selector.png,fa2adb97d62a060f1834e68c37e5773dae488f06ecec31c8717f89b9894ced65,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,E1-E1,1-7,023-pre-drop.png,4528e7e35211e9d364cc823e1b602298b22a762d6344627ce4dff09f3ffd52a9,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E1-E1,1-7,024-selector.png,3c8e05020fa5911e69e0ab4730319688403d3262580f4c6892715c17c4b9f5e5,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,E1-P0,1-7,012-pre-drop.png,15921da2f0af9f8a680b714b11f018f28155524e4352d6979159464805ca78c9,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E1-P0,1-7,013-selector.png,320a926732b1192ecd8e468c56064b281abddfaeeb793680a0ffdcd04cb56122,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E1-P0,1-7,016-pre-drop.png,28e1528df8ff28d1173990cac8a0a3788bca54d2056ff6e523f4d82de09e4473,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E1-P0,1-7,017-selector.png,267e60a63f3c39e43af87b1903fb7880a9684581b3227e1990fd33cbb30a0fde,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,E1-P0,1-7,020-pre-drop.png,0864a7e1b50c8a25af4f8d39efdc4bc6a33666080192d83f7239148f3aa48321,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E1-P0,1-7,021-selector.png,3e01b5355d2b9c73b8106013897bcce90cba8334352b5f4c50d1b72585ac396c,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,E1-P0,1-7,027-pre-drop.png,a11e95d53bdd5ec7cf0d658e2b6f243ef376624fc3b72442e58be8757fb12831,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E1-P0,1-7,028-selector.png,e43dba0e9a62921ff6fce0f671d1e213ec579e4a6f3ceb87395fe3c03abd7cde,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.52, 446.59]",False,1.0,13.675,0.631
+formal28,E1-P1,1-7,011-pre-drop.png,52211f246a00da172a09947d1715035359c62c83388c9f7fa2adbc70bdb8ffe7,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E1-P1,1-7,012-selector.png,bf4bf6ab12391307c7a9cad71b8cf6c08d5a5f8fe4be98a9c23e32acc4fe9c49,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E1-P1,1-7,015-pre-drop.png,232583c1bb9cdf8391d2215b2c5f7a828a1badecdeec833186bdc18edd7a8248,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E1-P1,1-7,016-selector.png,7e81ab85212daa98a0f8fcd4629d004c5e6f4f359a3618da3ccfa6f231cad6e1,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,E1-P1,1-7,019-pre-drop.png,777415f927c111045b4b0dd8e4fddf79be07cc07a674982f3f58c53475935972,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E1-P1,1-7,020-selector.png,f4df4d912b5bda62440a4bb1b04135c20d743a6ffc011a1c85dc69cb388e87a8,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,E1-P1,1-7,026-pre-drop.png,6af4610f9dff6ad4a9fc69030eb4f43867936e16b631cd2e0afc947d40f3173c,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E1-P1,1-7,027-selector.png,a01d586ef70e13d9457c4d453c85e73d8734bdd788055731c7a14abf51e77b2a,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.52, 446.59]",False,1.0,13.675,0.631
+formal28,E2-E0,1-7,010-pre-drop.png,33158b7001f2c395c2b13834ef84168665205bd1c25317933689d34fac4dee29,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E2-E0,1-7,011-selector.png,0bf73a232459ae35121e1154eb00bf3dbe35a53acb3d4a51c8afc825331b786a,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E2-E0,1-7,014-pre-drop.png,4a23a72b14253044ebfbd01b152ac36235164f15c9d5dca32efae458b70dc658,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E2-E0,1-7,015-selector.png,c478e898576e41e5d40b467e84490a3c566eba1fc737ab306f75da8fc7def766,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,E2-E0,1-7,018-pre-drop.png,7cc8570accdd9d7cf072f85b38fe12f21906e650b98bc034e57ca554dc12546c,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E2-E0,1-7,019-selector.png,3ddc19b32490bd74cc967273b8828054b412deffd797b9a48540a53c8f1117a6,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,E2-E0,1-7,026-pre-drop.png,a61f5ad840c9be473298bafb5f03d6128efc4a676645132b71d8087c9740b5d7,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E2-E0,1-7,027-selector.png,47eaf6084d10aff0d439c887193a9c856f1c232171988a7c0c396803e1aeca99,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,E2-E1,1-7,012-pre-drop.png,c9e130ef148ac753b02df3dbccb7e85cd47441c1c86e88894385d0100544715c,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E2-E1,1-7,013-selector.png,b8c82da7f4eebe52ee38e8fe0bb77346f9f688899eecc1d15950eb66fbae3bae,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E2-E1,1-7,018-pre-drop.png,f2c6776fb0ab7df6c4a6ed9b6eeb1c53bcbe2b9bb29db70d5f1cad4e5cfcc23f,before,棘刺,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E2-E1,1-7,019-selector.png,b003dd2eb5e4bf261add676aac29d278c024d3ada75207c1438a9c8a61b0bbc2,measured,棘刺,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.39, 358.5]",False,1.0,15.991,0.273
+formal28,E2-E1,1-7,022-pre-drop.png,7968e8b512dc3de31b58fe46732e113c79c192a6d062b33430b08e9d7a591cb3,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E2-E1,1-7,023-selector.png,7abe4d50899ef4ddd29dea1d64235a22687f4ee50c6d26bfe41e61cbc25e5196,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,E2-E1,1-7,026-pre-drop.png,e9fb15ab83724faa945d8eb7974e077924fe2666cd207b42a813bceae9d41b54,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E2-E1,1-7,027-selector.png,3feca9f64b4328fec3bd06e52d1cc3de9c3e071a2bbb396c47e7bb125e4cd680,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,E2-P0,1-7,010-pre-drop.png,351404a3a577d7b3299a40cfe855dffefd010f04f85ef93eac525eb53bea6328,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E2-P0,1-7,011-selector.png,763638cfd3d641a8c094fe7d4fe852219ef76b4532fdd4fa08b77c5708958b89,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E2-P0,1-7,014-pre-drop.png,fe7b91facd4cc4a9e5a6f3ad9152d47eb790fc444567f5e43df76a5a5c5e3b47,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E2-P0,1-7,015-selector.png,372432b852b2dac87b7d6d87ce3b8db6e9c0a263fd67ab7d8b111aa1eb571dc8,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,E2-P0,1-7,018-pre-drop.png,a4e8d5b35fd1e346a1fd5e07f3d44f446faad785b35d4e775d208c0022f6d20c,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E2-P0,1-7,019-selector.png,8d0b0befe8e86d5338bf52b4799713ca39d3455144ce1685e788feab0ea2cdae,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.86, 278.68]",False,1.0,10.841,0.716
+formal28,E2-P0,1-7,025-pre-drop.png,ff62e405534fbdeaea5053a57cef4a1fc98932a5ca112726c0aaa6ea632bd45a,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E2-P0,1-7,026-selector.png,ed324ea7fc1956dd3c22238f9408586677757f2820495c87d9589cef9115500c,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,E2-P1,1-7,011-pre-drop.png,fb852dae18c3c1a06e35c99ad701f47ac3b855a8c5409670a7a99bfff2dad114,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,E2-P1,1-7,012-selector.png,f92f4f3d111f7cf1aadbb43c7239d309a22c5b1df922e378e9f4a23152bf4fce,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,E2-P1,1-7,015-pre-drop.png,8ad1376f0ac1019e90db131b7c92a8d92c40191b854d1f05a7561b86b25973d4,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,E2-P1,1-7,016-selector.png,8dc9c7d745a31f452f89c4c3e8701d402230365210ad6194916dc0490e664f70,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,E2-P1,1-7,019-pre-drop.png,f898a9951fe1e5c88b57e4d3f574dd70c7acc14f9b15d5b1ad1b6a2e8635f803,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,E2-P1,1-7,020-selector.png,3207c7cc7a18dd238e6d1eb72b11cca773d87c90226c441b0da38ccb5469e96b,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,E2-P1,1-7,024-pre-drop.png,b929bef2d9591440c7fe1b1bda0e327ed9b4ba3f1e14ba94856f88c890415173,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,E2-P1,1-7,025-selector.png,a0136ec4fbb2c528b266f4dc19bf0f6eeccde08ff4124a8340de418772de3c33,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,F1-00,1-7,010-pre-drop.png,75d9aa7817a5686bdeb3753dc356892605bcd8f9f8f3c066e719f2c806e5c384,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F1-00,1-7,011-selector.png,0ca5e7b985f1a06dd7121a711275629f7956dbc17273f13e1a696d6c73f64eae,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F1-00,1-7,014-pre-drop.png,544c2e2866161bdc285d7f7fe4fecfeafdfc4f2b9637a7043d89c0b201681c86,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F1-00,1-7,015-selector.png,c2979ec604862860652663dda8b5a2d2b3b969d3211088f9b09c6983ed7fc2e7,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,F1-00,1-7,018-pre-drop.png,0c10400b3988554294a5ffe815e4494080c939449c042e69c5884daed63b79b8,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,F1-00,1-7,019-selector.png,8c1d7df07bc7d852dca458a14181615e77737107e746a90b5841510636411d35,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,F1-00,1-7,022-pre-drop.png,38c41b33c0dd02bf7df32cf2670f9f3781374849fe63ac2a455481a7cbe8b4eb,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,F1-00,1-7,023-selector.png,1c663d1c312ae8cf41dc3a8d379a1aa9937f5117a057089c2ca48c211dfa059e,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,F1-01,1-7,011-pre-drop.png,37003b2dfd4742b816c1b1c37dac3aee8c5a4b8e849ff621c6179bf914c701b9,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F1-01,1-7,012-selector.png,39d4f93e8abbb4970e5b226733a62bdd5a1198fdcfb6253a2d8bda74cbf35a1f,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F1-01,1-7,015-pre-drop.png,324e6900c6f0834b69b6fe23bed45db667c1dd1ec4ea6d603a8852ec8ca347ef,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F1-01,1-7,016-selector.png,a3c00a537603da238f53f95fa2a75d7bbe8aad838ce6eae4fac879448da57684,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,F1-01,1-7,019-pre-drop.png,7481d4e7dba1c5834a33bd99c7bd714fa04fff342f38a05dcd65e943ef876ad6,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,F1-01,1-7,020-selector.png,c602dace2132df35a0a23d3ec31c951cf2102f9f81e55686bd0eaa11141819ec,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,F1-01,1-7,025-pre-drop.png,a12a317930072c5815eead74c7503d1df9903fcab82c256b0c275cc725d5b571,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,F1-01,1-7,026-selector.png,d6277f6a0111f55335eea26619e064fa879f42346eb7bc95e76d53e7cb4ba158,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,F1-10,1-7,011-pre-drop.png,640585d6844e81a1979ada21bc29116d575ac77b6f53cb25f81bbadd21ed3619,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F1-10,1-7,012-selector.png,ddedf2a43a31dd06985b088b5d6a8fbddab3dddb9940abe9e6374b347503a873,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F1-11,1-7,009-pre-drop.png,41cbdd1c16e6d6ae1a81031d49434553df31adccefd516f5dc50d44e6652c548,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F1-11,1-7,010-selector.png,54270fb22b24d0c12c96cd40f83551629fd4ac3b77fc91ee7430fbf1250d1028,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F1-11,1-7,013-pre-drop.png,8c317e770aae718308f4627d6e04d60a198f0dd85e885527f76bc5cb0ff1509d,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F1-11,1-7,014-selector.png,4344fa5d9c6862e62e0ad748ee75058c0c5c19c2178c492a67e8f8dc90a4364e,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,F1-11,1-7,017-pre-drop.png,3ff492de9ce37652045c3e4f74508e9a4f3d55e85fa77716d49a91871a23cda4,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,F1-11,1-7,018-selector.png,f0a5899b9574528962670680e32e99308f363a064d347a215651380df876b9b7,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.86, 278.69]",False,1.0,10.851,0.711
+formal28,F1-11,1-7,024-pre-drop.png,c701fdd07c9acec03b817685fb51d1e513db841208fad4eaa3dbe773b011e479,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,F1-11,1-7,025-selector.png,75dd7fcaf42bf0f752b90f808fce303d2e2f2dc190292eba5e8cff58c1229066,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.52, 446.59]",False,1.0,13.675,0.631
+formal28,F2-00,1-7,012-pre-drop.png,a6b5ad790cd682367240f79cb6ddade1c090cac07319f4db469d555750b7f0f1,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F2-00,1-7,013-selector.png,df9a958a7f9b218c1935b776771ec36e04e08022e4588957c38d33c4dd509c55,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F2-00,1-7,016-pre-drop.png,b6895efdc9b6ac81531b660abd869757f5d41ebaca63b0803dda6c5ba66c4784,before,煌,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F2-00,1-7,017-selector.png,1f87c262cd608d30ddbd9dccb3afc2ba5022e3a5a20b485d2c13ac029e8ca714,no_placement,煌,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F2-00,1-7,020-pre-drop.png,a6bb9910c7fda0c98286434beb2826ec49363a3bdc368eb7f8dd068acf4e967e,before,棘刺,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F2-00,1-7,021-selector.png,9b07885a6950c3958855475d21df639eb7a7878c81a9e8b0f66bd30a9209f0dd,measured,棘刺,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.39, 358.5]",False,1.0,15.991,0.273
+formal28,F2-00,1-7,024-pre-drop.png,2e070a50783b1382971e190afe647a60f39436cdbd1f906fbc835bcdcbd70aae,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,F2-00,1-7,025-selector.png,8136d08451f347d048bc65287a31a53c919b5d142af328f1e59ef1ad5519ca09,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.86, 278.69]",False,1.0,10.851,0.711
+formal28,F2-00,1-7,028-pre-drop.png,14b7e3716d8116cf19bc9c1af363a7dc0ccc318d539e4d5d44f18acaefb8ae6a,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,F2-00,1-7,029-selector.png,a26f5b7572fc06dc37b2c750e5bbab4505af35879abc9a1ffa42216476e5f592,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,F2-01,1-7,010-pre-drop.png,b3e9fc1bb1cb2771bda6dc28ecc8a1bdd5372ed86bc542ea1698ebd76f224b76,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F2-01,1-7,011-selector.png,4a46eb76f6b501681de9a07696ad2945d25509a028afe2f454f439a59235c2fd,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F2-01,1-7,014-pre-drop.png,649576952990c8bb6a315bf4b412130b02790f0a3c916ef7e635f9c7074be8a7,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F2-01,1-7,015-selector.png,13c2f33be44586956e157f38ac0039e4cd4baa47d6fd2fa436b674254e102aea,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,F2-01,1-7,018-pre-drop.png,b4fa400512b09e29f02e69e80e70f5a30b58ef8081933137477300286f26ae02,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,F2-01,1-7,019-selector.png,32f5577494d7d4b0dafbb8da7c76a6bfca2758fff7868aed8936f91f6ebdeee6,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.86, 278.69]",False,1.0,10.851,0.711
+formal28,F2-01,1-7,023-pre-drop.png,f204e93c401192273e5685d03333f0d3abd7a72561c117a51bf8dc8560ba17b2,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,F2-01,1-7,024-selector.png,9e6934b0d9367b4569b2192d494ac8340e0415abf8a11654aa7f330a386d1054,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,F2-10,1-7,011-pre-drop.png,cecbb69753dc292721e2835acf89ab1c0d82bb3c9b8980e9ac778ea742dc4491,before,山,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F2-10,1-7,012-selector.png,03abf7397c058f7cc1bef2ce7095831bf70a10cee7d4fe36c88f66f716e6750b,measured,山,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.49]",False,1.0,16.004,0.286
+formal28,F2-10,1-7,015-pre-drop.png,089308d0dea14e9183e29378af7c87a84f3154f49a9c299b66ae4cdc9592c432,before,风笛,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F2-10,1-7,016-selector.png,3661ab365354077233f3de383a9ddc9fce65d9bf3171793f495f2d6aa304aedf,measured,风笛,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F2-10,1-7,019-pre-drop.png,cda18457b0e18f5404bb4e1055183ecda35940459b013d12ea3cd3e655680843,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,F2-10,1-7,020-selector.png,6338ba8b40696f6ccdc4c97735a77d60b96edd232d535e233a5ebf57e5430102,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,F2-10,1-7,023-pre-drop.png,a63e670a1b229b7fbb77118901f724ea38c84c8c39f1beba2202900cde2acccf,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,F2-10,1-7,024-selector.png,0c022c95b31ad64c9ebb85f7e019a73e606431d232307c4bf55a1c29b78cf913,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.52, 446.59]",False,1.0,13.675,0.631
+formal28,F2-11,1-7,010-pre-drop.png,58251497cb31f98fde77e036ae23cbb9ab4470379d6daa25f127167ce54e91f2,before,山,"[2, 3]","[449, 357]",,False,,,,,
+formal28,F2-11,1-7,011-selector.png,7868bff36edc82deb61d23d4d75a328638a107a9989ea54921e758a1921366cb,measured,山,"[2, 3]","[449, 357]","[438.25, 350.5]",True,"[438.08, 350.21]",False,1.0,12.859,0.336
+formal28,F2-11,1-7,014-pre-drop.png,0c8265bb628ecce100b28a9eb1ea722d97cc3e5bb4cee39aea8d37850bd179c5,before,风笛,"[1, 3]","[361, 365]",,False,,,,,
+formal28,F2-11,1-7,015-selector.png,a9d5a39345c517c16f530881d7e99583458b77444e3a8303ecca9b02846457d4,measured,风笛,"[1, 3]","[361, 365]","[346.5, 358.75]",True,"[346.38, 358.5]",False,1.0,16.0,0.277
+formal28,F2-11,1-7,018-pre-drop.png,58c48df72344bcc175b86258e7fbe8ffc8cec2b7427fe8a683f2b04422e7534b,before,能天使,"[1, 2]","[358, 268]",,False,,,,,
+formal28,F2-11,1-7,019-selector.png,4df6c03bbcb72532c16e3d0975c0af4f8af54193e6852fc4aaae4fa1710bd641,measured,能天使,"[1, 2]","[358, 268]","[360.5, 279.0]",True,"[359.87, 278.69]",False,1.0,10.852,0.702
+formal28,F2-11,1-7,022-pre-drop.png,7c13347e07150745fd8e91678005a20d68960db79da9561c24b693933944fb40,before,艾雅法拉,"[1, 4]","[330, 433]",,False,,,,,
+formal28,F2-11,1-7,023-selector.png,0bc36f23a4d7cb1daf86a03b4d86d7fd843a1ce79b6529d8efa9a6c35e674c09,measured,艾雅法拉,"[1, 4]","[330, 433]","[332.0, 447.0]",True,"[331.51, 446.59]",False,1.0,13.674,0.639
+formal28,test-E1,2-1,010-pre-drop.png,4517c442a650e3b0fbfc5e4267a6fdaaf8dd3d79ce75fb30f4d188c0389a609c,before,山,"[4, 1]","[634, 190]",,False,,,,,
+formal28,test-E1,2-1,011-selector.png,c8ed128c25a0aac0f64d2f535a70c4a94dfe7426b682e52fc34d1ee5051a8cca,measured,山,"[4, 1]","[634, 190]","[630.75, 176.5]",True,"[630.48, 176.29]",False,1.0,14.155,0.342
+formal28,test-E1,2-1,014-pre-drop.png,e704e962deeffb40d0e7eff97a42c964b32e6220da60d6abb4ff3de5b3734c48,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+formal28,test-E1,2-1,015-selector.png,b52bbaaf33f278fe23898c6fd0077e63e168bebfcfbe23b26e3c03eb4d108a99,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+formal28,test-E1,2-1,018-pre-drop.png,ce46bcbf0a22e67491f50be61d7c34cd1c92c27d25f8f3ab99156bc731ee05e0,before,风笛,"[5, 1]","[721, 180]",,False,,,,,
+formal28,test-E1,2-1,019-selector.png,05f8c1005be61653508a8d65dcb6b85afdc3807e240a2856a17e1affb19650bb,measured,风笛,"[5, 1]","[721, 180]","[720.0, 166.75]",True,"[721.46, 165.79]",True,1.0,14.217,1.747
+formal28,test-E1,2-1,029-pre-drop.png,233a6d28b4ce4935054f5e9d12c210c167aed19f376146c2d52b15cb61f688c0,before,艾雅法拉,"[5, 2]","[721, 230]",,False,,,,,
+formal28,test-E1,2-1,030-selector.png,b13eaec3a43f24ebe4b3cdb3f5b8da12fa14d9d6fe09b7b3d97796ec3e5658b3,measured,艾雅法拉,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+formal28,test-E2,2-1,010-pre-drop.png,48af141ab59d5cf03356826ed8030c5c6dc8f7b7e05702b5a06e5683b68c2244,before,山,"[4, 1]","[634, 190]",,False,,,,,
+formal28,test-E2,2-1,011-selector.png,1fcfec786a73ac59306b143c3acbda766e26439cf39dfbdf21c4ebca2a85fdeb,measured,山,"[4, 1]","[634, 190]","[630.75, 176.5]",True,"[630.48, 176.29]",False,1.0,14.155,0.342
+formal28,test-E2,2-1,016-pre-drop.png,9815d48c86c515802edc6d70bb9b7ce357a14e9170c52ba9a4e610a1673f735b,before,风笛,"[5, 1]","[721, 180]",,False,,,,,
+formal28,test-E2,2-1,017-selector.png,673d03ce72b2727e17a04c223b3bc8b2c645397a113797e62ccdef9d0e56eb15,measured,风笛,"[5, 1]","[721, 180]","[720.0, 166.75]",True,"[721.46, 165.79]",True,1.0,14.217,1.747
+formal28,test-E2,2-1,022-pre-drop.png,9dc495577a55c3d2b2ad6ece80cfc6ec40259067b1c8d7d4ea38c186def951f5,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+formal28,test-E2,2-1,023-selector.png,6ded9bc42bd2c0ab87d966eb89245d859e3cafa64d2de4d745e3e84a55aa6dae,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+formal28,test-E2,2-1,026-pre-drop.png,d1fb5d63237f5fda137b58e7f59e29f4f54b0a0ef44c7fe465721ba8b90cc8eb,before,艾雅法拉,"[5, 2]","[721, 230]",,False,,,,,
+formal28,test-E2,2-1,027-selector.png,43e77a0ab28d90d7ddd8d2c7586a51abea97365220c4b41659408bc1455518f3,measured,艾雅法拉,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+formal28,test-E3,2-1,010-pre-drop.png,408caddfda7d9fb234c8e46a1bec07eed600bd02bade138adfd963fb340525bf,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+formal28,test-E3,2-1,011-selector.png,c6be80d5ce1869edb2f65f98a660c0ce3bbb24843da365de4e0c767bc12c0936,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.21, 250.7]",False,1.0,11.171,0.204
+formal28,test-E3,2-1,016-pre-drop.png,2a1c049540d1c6f10e31c75cc882e61abb5062a6db3dfa972aebc68f70c78af8,before,山,"[4, 1]","[634, 190]",,False,,,,,
+formal28,test-E3,2-1,017-selector.png,64c6549168453a3b7c2f0c6aafeceb62e7a5c7ae2840da4cc6c7ad6708619667,measured,山,"[4, 1]","[634, 190]","[630.75, 176.5]",True,"[630.48, 176.29]",False,1.0,14.155,0.342
+formal28,test-E3,2-1,020-pre-drop.png,8eacb5bfe72884ebfab7288972d2d31d7bb4923c7a2d954159f38a29ad2275f3,before,风笛,"[5, 1]","[721, 180]",,False,,,,,
+formal28,test-E3,2-1,021-selector.png,eb5cedd8238e8073b868240a5c64686f682141d7f4a3cb79e5c0b63050f88edf,measured,风笛,"[5, 1]","[721, 180]","[720.0, 166.75]",True,"[721.53, 165.85]",True,1.0,14.16,1.775
+formal28,test-E3,2-1,031-pre-drop.png,476754cb25ee8f7f198b80d2cb518b6f0fa8a587120565dd9c88725db06feedb,before,艾雅法拉,"[5, 2]","[721, 230]",,False,,,,,
+formal28,test-E3,2-1,032-selector.png,f32dd9885c334c3acc5db8e1d451a5d089119d5649ee100622ac496555e91775,measured,艾雅法拉,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.88]",False,1.0,11.864,0.371
+formal28,test-F1,2-1,010-pre-drop.png,759051bce4e845872fb33f24c0b8b8df4ce94e65706a66fc47cec5457f2846af,before,山,"[4, 1]","[634, 190]",,False,,,,,
+formal28,test-F1,2-1,011-selector.png,ed4d08e5c1b58ff6afa1616a94130c2ee734fc2f5d75c67dce32b3f844b6da66,measured,山,"[4, 1]","[634, 190]","[630.75, 176.5]",True,"[630.48, 176.29]",False,1.0,14.155,0.342
+formal28,test-F1,2-1,016-pre-drop.png,18198cc3e53e1862a07eda55fc2d0f4cdd6acce4227c2a114cf12e95c16fcf40,before,风笛,"[5, 1]","[721, 180]",,False,,,,,
+formal28,test-F1,2-1,017-selector.png,2dd00e04695127f0860d0db7d51eb50a6e217c3368215566d3809beefcf59e77,measured,风笛,"[5, 1]","[721, 180]","[720.0, 166.75]",True,"[721.53, 165.85]",True,1.0,14.16,1.775
+formal28,test-F1,2-1,023-pre-drop.png,a65c4aac28c3bb5905199b3833aacd72d2e3b1da0acee8b3b6b3ba55ccb5fdb7,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+formal28,test-F1,2-1,024-selector.png,8cdb6810dd06f879ecadfba7f10d59ee56560c96aa1bdceb44dc8d2a5804225d,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.21, 250.7]",False,1.0,11.171,0.204
+formal28,test-F1,2-1,029-pre-drop.png,1ca6b19b214663a0b29cb2a1b02a74bea1051b7d28ea7f860dd62a1e3463c2b1,before,艾雅法拉,"[5, 2]","[721, 230]",,False,,,,,
+formal28,test-F1,2-1,030-selector.png,91463ac0dd613abfc7efc3fd97c02f5c49d5d17677a699d6e8927737c6f259b3,measured,艾雅法拉,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+formal28,test-F2,2-1,010-pre-drop.png,cd4e6307181388c770bd2e058ffe2e195a44d5a85b7deca7ab27ce4dfd87306c,before,山,"[4, 1]","[634, 190]",,False,,,,,
+formal28,test-F2,2-1,011-selector.png,b3e14cdd1e86878460bee88c74d77a66ad8879a3d39ba38d51b11e7745bcfc94,measured,山,"[4, 1]","[634, 190]","[630.75, 176.5]",True,"[630.48, 176.29]",False,1.0,14.155,0.342
+formal28,test-F2,2-1,016-pre-drop.png,af8c9043d371640cc779a0882c4e7d95254b903928cdedce274d2dd8829bc7ec,before,风笛,"[5, 1]","[721, 180]",,False,,,,,
+formal28,test-F2,2-1,017-selector.png,ef114475a276a108bedef3b31cb9bfe3ec0aaceeee7c5b368280d4639e06c9d8,measured,风笛,"[5, 1]","[721, 180]","[720.0, 166.75]",True,"[721.53, 165.85]",True,1.0,14.16,1.775
+formal28,test-F2,2-1,022-pre-drop.png,78a817b95308d8e2796426f53d4bac517f915a2fe0f551759b829713bec77bf4,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+formal28,test-F2,2-1,023-selector.png,df075f018396354beb85689fa6bab83e498df7a12eee77936e81876261527d5d,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+formal28,test-F2,2-1,028-pre-drop.png,c0b413040f3ce15027abb5931fbd9e3e0d8a88bd8d43bee3ad7f4e9421a3768e,before,艾雅法拉,"[5, 2]","[721, 230]",,False,,,,,
+formal28,test-F2,2-1,029-selector.png,c10e81a038780747ffeb46228f0d388a030a7e80f2b54bc73e1344356093affd,measured,艾雅法拉,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.88]",False,1.0,11.868,0.37
+formal28,test-F3,2-1,010-pre-drop.png,033625a84024210326c081c40420830a3e8695a1723bd778ff9e214531bcf093,before,山,"[4, 1]","[634, 190]",,False,,,,,
+formal28,test-F3,2-1,011-selector.png,0cea174078baaa5da0781c7d132dd208d9a5c1c0f15e99df48ad1973bdd5598b,measured,山,"[4, 1]","[634, 190]","[630.75, 176.5]",True,"[630.48, 176.29]",False,1.0,14.155,0.342
+formal28,test-F3,2-1,014-pre-drop.png,1920a851a30837dd45a87196b12b442fb5c502a65e82bad7adc779c1fb53f609,before,风笛,"[5, 1]","[721, 180]",,False,,,,,
+formal28,test-F3,2-1,015-selector.png,c0a341061158e654e55908fc0222b102bf58ac406e99ae2e2ffdc3bfb86e80b5,measured,风笛,"[5, 1]","[721, 180]","[720.0, 166.75]",True,"[721.53, 165.85]",True,1.0,14.16,1.775
+formal28,test-F3,2-1,021-pre-drop.png,b4939a5336b9226427f40e45fabc9f24ce8131ec7301b23218cf9a5ee1f50847,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+formal28,test-F3,2-1,022-selector.png,8a81a2581760057f2b4f934d6a8ac9e5e18de5c6c92c2dfc7fff052637b90bfe,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.21, 250.7]",False,1.0,11.171,0.204
+formal28,test-F3,2-1,027-pre-drop.png,c9f5dccf65eb01c0d47b019a4b9a5f2974d14346446a7c892d14e420c17768e3,before,艾雅法拉,"[5, 2]","[721, 230]",,False,,,,,
+formal28,test-F3,2-1,028-selector.png,d3bd16128d1058e771a874bacffba4a108052e29680c984185e79cbe4ab94022,measured,艾雅法拉,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+formal28,transfer-C,1-8,011-pre-drop.png,26383ae88b379f8e05c8a8c4948a9614a0af430b0604295a0b56df3a8bc89799,before,山,"[2, 1]","[465, 209]",,False,,,,,
+formal28,transfer-C,1-8,012-selector.png,16cd99f0cfb37b82931db6cc2fd71c31d3fb863237c97ba847834fbfe76bc71a,measured,山,"[2, 1]","[465, 209]","[456.25, 196.5]",True,"[455.93, 196.37]",False,1.0,15.549,0.345
+formal28,transfer-C,1-8,015-pre-drop.png,ce727012977ea7f7c2b4a74c76b0cd56c15a404424bab2f7f3540a80fcd5f612,before,风笛,"[2, 5]","[429, 536]",,False,,,,,
+formal28,transfer-C,1-8,016-selector.png,058829ef33c51f95a290565f2ccf0d6684fb38965266154276ceda33f12177de,measured,风笛,"[2, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+formal28,transfer-C,1-8,019-pre-drop.png,15aeb8b7626290a27954560c3188624de802bb5f1499cd26677b106a0c7ee8a3,before,能天使,"[2, 2]","[445, 259]",,False,,,,,
+formal28,transfer-C,1-8,020-selector.png,cc0c65e091216eaf4a5a62c717942d027820db45ecfdcb6a33973cd7e1510564,measured,能天使,"[2, 2]","[445, 259]","[447.5, 269.75]",True,"[447.42, 269.63]",False,1.0,10.902,0.144
+formal28,transfer-C,1-8,023-pre-drop.png,145b98e2c1f1d913b6f6170d56cf4983aad75d1c7796308497dddc7f5d0341ac,before,艾雅法拉,"[2, 4]","[425, 425]",,False,,,,,
+formal28,transfer-C,1-8,024-selector.png,e301ef5745e58558e89d02c36491f16b42a32c499ad871c5cb3e08100daf47c0,measured,艾雅法拉,"[2, 4]","[425, 425]","[427.75, 439.5]",True,"[427.81, 439.29]",False,1.0,14.564,0.218
+formal28,transfer-D,1-8,012-pre-drop.png,f72402a9faed1e3e362ee9968a3ba17dc25a972c03a5e4cd34f36f571dbc3b6c,before,山,"[2, 1]","[465, 209]",,False,,,,,
+formal28,transfer-D,1-8,013-selector.png,30bad337fe7edc0262075ecbacb17f1e33e61657eeb7a5aca71a6b754cda8136,measured,山,"[2, 1]","[465, 209]","[456.25, 196.5]",True,"[455.93, 196.37]",False,1.0,15.549,0.345
+formal28,transfer-D,1-8,016-pre-drop.png,33f11e3dadf2fb7059916bd9d655b44453a0697ea7e61291a4d007ecd4636d70,before,风笛,"[2, 5]","[429, 536]",,False,,,,,
+formal28,transfer-D,1-8,017-selector.png,fd92726d55c528250729bac2aeff22a326cf770b98f3086be8a129f326891678,measured,风笛,"[2, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+formal28,transfer-D,1-8,020-pre-drop.png,115a859eb598ccfd6427c7d5a0e499b4c1308950668a3d88ca2cef2d9db3b660,before,能天使,"[2, 2]","[445, 259]",,False,,,,,
+formal28,transfer-D,1-8,021-selector.png,608a93544af84b50259bb32acc15c308e05f596937356df7d5f97df3c6a9a8d9,measured,能天使,"[2, 2]","[445, 259]","[447.5, 269.75]",True,"[447.42, 269.63]",False,1.0,10.902,0.144
+formal28,transfer-D,1-8,024-pre-drop.png,adbf3d54f5de5218c1c4c234d6585bd9c57710e53cb3d76c2ea4cb1a7d49fdcd,before,艾雅法拉,"[2, 4]","[425, 425]",,False,,,,,
+formal28,transfer-D,1-8,025-selector.png,9928539c2f78c2a08bd986c350f0cb7f42e4469b3de670d623a9bbd343edb5df,measured,艾雅法拉,"[2, 4]","[425, 425]","[427.75, 439.5]",True,"[427.81, 439.29]",False,1.0,14.564,0.218
+round2c,base-A,2-2,009-pre-drop.png,c1ee74fa43e9f48f2bf76955cf39ab7ba41350b25e2acb69f720e7580907047e,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,base-A,2-2,010-selector.png,8cef7d2e0f5b273c4ff4588887ad77ced4eb74c81792e155426b6661a8c6691c,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+round2c,base-A,2-2,014-pre-drop.png,0e07df9eb37af6fc9c3f089d325dbb171dc89607223738612f0b1d54da8a1839,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,base-A,2-2,015-selector.png,d0dbb44f36322aa8ce26d569c11512566ac943a4d98faa50c605e2c25c5b7de5,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+round2c,base-A,2-2,021-pre-drop.png,cf32967b3ce1556f7ab9699544c79595de8b057dc6a4ca25da1505e1d27605c9,before,红豆,"[7, 3]","[930, 313]",,False,,,,,
+round2c,base-A,2-2,022-selector.png,392f56e69ce365f1bb1f2f41e69c55bd769a54a6e314929243be58183f470d0b,measured,红豆,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,base-A,2-2,030-pre-drop.png,a77e1f418f8adba051392d5b8c927d70d29fcb683b41e2afe11a4a88529d6b7a,before,能天使,"[5, 2]","[721, 230]",,False,,,,,
+round2c,base-A,2-2,031-selector.png,2a6fdad100f4b336453bd3d4fe52d205394e749819b5447635806ba7ceae868e,measured,能天使,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.855,0.381
+round2c,base-A,2-2,039-pre-drop.png,74b736e2cad4f23fdb4e08ed8acfa3a1e9822c6e3be280b320d948f06ba5babe,before,夜莺,"[6, 4]","[838, 392]",,False,,,,,
+round2c,base-A,2-2,040-selector.png,dd43e3916d1c8c9cfd15578d4449811cb994baa817a3c8ac4c1fe6474f4b874d,measured,夜莺,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+round2c,base-A,2-2,048-pre-drop.png,e192d3860d4b5de536fad9cade7d86380f99ff970f86fc3f19107ca35685125e,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+round2c,base-A,2-2,049-selector.png,6669cda28992c039b7d6dbce56f1411da8d6f34b055b76c78595be8f22d555b4,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,base-A,2-2,057-pre-drop.png,4f1063cdb40e9f2b7997b1ac34fa30b80a7817dd787f5b34fb36e1db59374098,before,艾雅法拉,"[4, 2]","[627, 240]",,False,,,,,
+round2c,base-A,2-2,058-selector.png,a083292f972921d6ed1cf4f869f272ddf74eac49aecf29a1a476100cb807b1de,measured,艾雅法拉,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.21, 250.69]",False,1.0,11.162,0.194
+round2c,base-B,2-2,009-pre-drop.png,ef887f94ff6bc2a0e17f84d7ccfefbb6e61aa813f2014e1784ab6df2758716ca,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,base-B,2-2,010-selector.png,aca80da14f608ad35223a3f8b86b26beacb71370b3e0b4cd0c8f1bfe806424c3,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,base-B,2-2,013-pre-drop.png,46ab3c38993978b0e487b160cd34f253d39c44c99678cfa287150aaeb6dbda30,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,base-B,2-2,014-selector.png,ca8dfb83001e00c54d13ee8df65260d814f43d1346315eaa87e24588df9075b5,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,base-B,2-2,026-pre-drop.png,d80fde250d2c7e700f7974788f1b3d55ff1ef701fd8a2f4738e166b8d862b3b3,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,base-B,2-2,027-selector.png,19b541e2348ddf1b833172266f47b3078c540d29cd739764e68cf7c5fba29189,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,base-B,2-2,035-pre-drop.png,ac0859c93327e0faa185c72e74cefd9e6e6ca262c2f10400781a05406f14451a,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+round2c,base-B,2-2,036-selector.png,a002f733105567a945b7d6f9576b3be9c1af9fc3ab4bc8438ff041bcce5a2836,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,base-B,2-2,040-pre-drop.png,7add176b132c114c4f366a4e9e91e2fd58cf252220c5c16f165625c206c65b2c,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+round2c,base-B,2-2,041-selector.png,2dbb0d310169040edee597b31ed969afc768af723e18b6ac0a9a44670f175c6a,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+round2c,base-B,2-2,048-pre-drop.png,e15c7fff4e2563a5860451483cd59092ae2a46fbd704a151c7cd8ef598dd360c,before,棘刺,"[7, 2]","[916, 232]",,False,,,,,
+round2c,base-B,2-2,049-selector.png,b2d541bd222220e430fdb71374f4e68a489cd607a58c029823641515b98963b4,measured,棘刺,"[7, 2]","[916, 232]","[925.5, 220.25]",False,,,,,
+round2c,base-B,2-2,052-pre-drop.png,452873b694f4f837155884ebe40e5a3bdc31e36e814a9ce4eeb9d4e5b67ec149,before,红豆,"[6, 2]","[819, 242]",,False,,,,,
+round2c,base-B,2-2,053-selector.png,8921d3234f31c35474cbc9b2d58ed628c7ef0fb7d56e01333011069d30b8aefc,measured,红豆,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.05, 230.68]",False,1.0,12.395,0.212
+round2c,base-B,2-2,056-pre-drop.png,3d39cfeaff73ab401338a27161f83ac48a1187fd82a4e50014ccc798b4849858,before,玫兰莎,"[4, 3]","[633, 340]",,False,,,,,
+round2c,base-B,2-2,057-selector.png,e074eb72295ad8940863a7e7deca77ed38bd26594bddc6d7bef7d78dded15709,measured,玫兰莎,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+round2c,base-C,2-2,009-pre-drop.png,bae43e261b0b33c481eca597af66d400fde3faa5eba39841b0e8a1880a59029f,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,base-C,2-2,010-selector.png,b3b7654e80e8ef42333bc9eecdddd6eb5d5a203c277687e0adf3e548dd94c2dc,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.81]",False,1.0,13.827,0.569
+round2c,base-C,2-2,013-pre-drop.png,ddc714edd600738fcb92691a9ed83b8aa871a81c4f8dda950e2f87c111b1cbc0,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,base-C,2-2,014-selector.png,77c2d868f6faac83cbda7051d3bbe703c0191461d59234b99bc8296014536d54,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,base-C,2-2,022-pre-drop.png,a397ab3a16671ce12f57de68afac3cd9d3feaa05bfc02c0f6b58f9af9b7f5aa7,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+round2c,base-C,2-2,023-selector.png,cb5af01cfc15c83b2a1f276079415b94d1444e2ee751ca3bd5fb89be35262146,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,base-C,2-2,030-pre-drop.png,186fe997cb56a3907df66a5c8fa5faf1056d691caaeb81ee49ca833b3e6d22ba,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+round2c,base-C,2-2,031-selector.png,83e365d3af7cf5ec62364547adabcda238b276268ad74e90a8ea21966dc1e24e,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,base-C,2-2,034-pre-drop.png,0eef5960899660a502763a94535466ef4ae395a4820169a72356cedc8b9f8fbe,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+round2c,base-C,2-2,035-selector.png,7017bd2d2432c63374f70bd43fc4fc45e3204b9f023194b924d1e7bc5d41ebff,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+round2c,base-C,2-2,042-pre-drop.png,f69bf315837d41737e14b9a1cca65ffc9728a97d4756444e4efae2e65dc31ea4,before,棘刺,"[7, 2]","[916, 232]",,False,,,,,
+round2c,base-C,2-2,043-selector.png,90d50b287c7d2f5254b47a7c89a1f6ecf01607cd1460632f03e500ba454df5cd,measured,棘刺,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.53, 220.27]",False,1.0,15.113,0.036
+round2c,base-C,2-2,046-pre-drop.png,c2aab86c7a29d8f0e4670723b09db4a71774fb7834900ed9d6dd8503d927ff15,before,煌,"[6, 2]","[819, 242]",,False,,,,,
+round2c,base-C,2-2,047-selector.png,370e468b9161bb184decdfa219e6cab5aae92a6720fda076862266d78d87ba90,measured,煌,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+round2c,base-C,2-2,050-pre-drop.png,4406cb3de584a487838a91c96b2e5f45ae4af392a3ad140bc42957ebc9e918f9,before,艾雅法拉,"[4, 2]","[627, 240]",,False,,,,,
+round2c,base-C,2-2,051-selector.png,63eea522e6b51ac0088a519e15c9f9cfc33b93778aae795dded33470a20a4873,measured,艾雅法拉,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.13, 250.66]",False,1.0,11.11,0.2
+round2c,base-D,2-2,011-pre-drop.png,36ab03e7cea62f3622328b93aa3bff862e231a03348ad2e010f79200f5b695f9,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,base-D,2-2,012-selector.png,77bd30579ca858ca9d65275d9685020eb22b02abfdb3e1f3b7555c6c1070255c,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.27]",False,1.0,15.107,0.028
+round2c,base-D,2-2,015-pre-drop.png,165dcebba7207de81274ab2fc05423d94a1f1863c149cd74dadd2fbd2d0bb618,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,base-D,2-2,016-selector.png,d076d2bd0fd977c1ea8f414dacc8a5721940da31b275d106fb4bd4d0fdd66287,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,base-D,2-2,022-pre-drop.png,f108173b5cdecac670b3e68870e425b862f08ccc0777829269e6e63f77f69b30,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+round2c,base-D,2-2,023-selector.png,5668fcf783c62b939a6598b7d67e659c041c4a4f505131a0479df694d307bbb6,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,base-D,2-2,030-pre-drop.png,a2220259aabf6a1df52dbb8f2e58eb9e384d2225e118ee37e4b971518ce4e040,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+round2c,base-D,2-2,031-selector.png,734def9418f5ef6fb69e4d5473943d0e91a68af3fbab596c1102d2543a30b4a0,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.64, 399.09]",False,1.0,13.231,0.546
+round2c,base-D,2-2,034-pre-drop.png,fc42e013e54b53143d5d701bdd43e6201d24cabb2e519daf1b4370c5973b56f0,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+round2c,base-D,2-2,035-selector.png,88df07c64367786547deed5df3d0b3244016b5625f1c364ad5bf5746c8b38d75,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.21, 250.69]",False,1.0,11.162,0.194
+round2c,base-D,2-2,038-pre-drop.png,a1e61ed0a5bd8f2cc607ed6f4b6a2ca90057a9dd1dc80a8293a041d6e0e5d922,before,棘刺,"[7, 3]","[930, 313]",,False,,,,,
+round2c,base-D,2-2,039-selector.png,f52b6c7f98f8d4d55a11f55635e7d1d2045b8d4a5f87171e9a3bad551234129d,measured,棘刺,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+round2c,base-D,2-2,042-pre-drop.png,129ab1d07e33c2933bca28dc59a0ab6cf3cc0075721b35f5f1fd97a9042e428e,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,base-D,2-2,043-selector.png,f18f7dea91b6db59c909a1214e9cf6120e980d8d95af707f93723dfcb5215c7d,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+round2c,E1-E0,2-2,010-pre-drop.png,a227476fc1506da3c342ab053df029792e7ba786c0d1992dce76f71f7f51b683,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E1-E0,2-2,011-selector.png,a29176e38766e6c700b976fce184c48081d1173ca138bcae8877fe2f0870764a,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.27]",False,1.0,15.107,0.028
+round2c,E1-E0,2-2,015-pre-drop.png,484a34bab13919b451f557ce93568c5471fab9f13869142900c3e239ec2fbf91,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E1-E0,2-2,016-selector.png,db22229780de2e7a320cd4135c8b9e3a59ed923d2bdf10110ed09bafa87bf424,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,E1-E0,2-2,028-pre-drop.png,f18ae0cab529546a1f35a3dbefd31856cf2a393706f3916569792c0dcfeb8c64,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E1-E0,2-2,029-selector.png,31844388f0ea3d584955c2ca4866be2444e71f1469d92906973835d0727d2fab,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+round2c,E1-E0,2-2,038-pre-drop.png,bf0efbe3369f733745d650a9b45eb9c3074e53df32bfa7b987dccd0046de3034,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E1-E0,2-2,039-selector.png,606f621f54d6c622a0eb1f1cd4c009944af0207cb433535a7d29f4c1968d4312,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,E1-E0,2-2,042-pre-drop.png,6e12a13c36e9cd43f19365a276144ea0a2bd11bae256596e9a0da4b820e4f85c,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+round2c,E1-E0,2-2,043-selector.png,dc976baeb3d5b490911d3d6db87dcd64bab4acb8de7b57688fe1ed9b55ea19ea,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+round2c,E1-E0,2-2,050-pre-drop.png,58375219a7a934867e1533e72d437b5dadb15d55bc6d43c7069f5177761e2451,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E1-E0,2-2,051-selector.png,9a55b73659ad711a7ffcb7e8253e6375b779867fbb09d9d5e887e6007f414f66,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.63, 399.09]",False,1.0,13.221,0.552
+round2c,E1-E0,2-2,054-pre-drop.png,a508badd3d40a9622540ad2dfe1166b898001e761d61e7ae0e54421db0b14815,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,E1-E0,2-2,055-selector.png,f25339d78d04be50a2a5985563b34049e69bd3bfd4bd080135e79003686bab07,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.94, 332.92]",False,1.0,7.713,0.453
+round2c,E1-E0,2-2,058-pre-drop.png,3c3a0aa4dd19167b8577fcaaac691bdcec6bf5657044b9049d8292609b614912,before,玫兰莎,"[6, 2]","[819, 242]",,False,,,,,
+round2c,E1-E0,2-2,059-selector.png,1dc9820a7043053d5b69362bcd08ade377b6c725a781745d81b3649c9ca8a3b7,measured,玫兰莎,"[6, 2]","[819, 242]","[824.25, 230.75]",False,,,,,
+round2c,E1-E1,2-2,009-pre-drop.png,9fd0c549bb9ce5b9858785009564cc0c1382897f524173c1a057c175366aa025,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E1-E1,2-2,010-selector.png,d607b43ed237baaba02c6a9d01880eea185b32e15c75a93d01729af6d4dcbe66,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+round2c,E1-E1,2-2,016-pre-drop.png,b12b25c2334ae065c344afe6c8feceeb5ae7f2d1488e54b89f07f540a5087fb1,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E1-E1,2-2,017-selector.png,53cfd3c8c639088731e9ca2db18de7083907921aeb39da4c7358854fade20309,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,E1-E1,2-2,024-pre-drop.png,bc7113fd4bc0b1d6033b81625b4193ae3492624311109ab63c8757b01771d41d,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E1-E1,2-2,025-selector.png,a8091e3eee68df567edf6686bc1e6a900a750d711f35971b8b41f85f05e12fc8,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,E1-E1,2-2,028-pre-drop.png,d65f7e2ef67d0016f0984929635bc8970f6b970ea05b5fcd62757491fed04fa0,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E1-E1,2-2,029-selector.png,23c8fbbd3d430053ca5b14df34a952673dcd381f201443a3880a12a413933720,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+round2c,E1-E1,2-2,034-pre-drop.png,3054eb1a1707d4c0253b7e749abc79228d39294f1f074b13c7bd2245aeab22cc,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+round2c,E1-E1,2-2,035-selector.png,7201e718d093f224425ac4bc17909200cf00a45eab5365ba7da66bd368aa9ff4,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.17, 250.69]",False,1.0,11.15,0.206
+round2c,E1-E1,2-2,038-pre-drop.png,d422d720708c8714343059df25283ae762ea8635df27066ecb384d345760e975,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E1-E1,2-2,039-selector.png,5a4169cc114a2f53f23785a9462ed4c4d94e3a6d5bf0ab4aff0553af50826a45,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.68, 399.13]",False,1.0,13.257,0.489
+round2c,E1-P0,2-2,009-pre-drop.png,8dc8deb0c4db89a22145fab77a6acf66eee12ae7e2955bbe4a06acd1479fbd67,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E1-P0,2-2,010-selector.png,4b63001ec1769bd79ba585d5b55af486245940d41423582ea9e68c16f2b2a1bc,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,E1-P0,2-2,013-pre-drop.png,bc73336c0c7ec1a943d3019c753755e232d29de711ee15d3c81e188855f732d2,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E1-P0,2-2,014-selector.png,4c39d02ce8ce31f86459fab5fa33aabb0733448ab8aaf3bf13409c5a54ee639e,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,E1-P0,2-2,026-pre-drop.png,1a578216e9345057250fa6ba08bae1629eec875a9e2a3a94df54d8fcbcf98780,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E1-P0,2-2,027-selector.png,9b4c1a05071b1cabd7b56d73e4ef84d42ba8d024423ec553518ce7b03e8e83fe,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,E1-P0,2-2,034-pre-drop.png,9801ef92a6dcdfdae5ad21a97ee20884c5283d960319cc199921d02fe94337c7,before,蛇屠箱,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E1-P0,2-2,035-selector.png,4d2599c5b4da63268f21c6ea65cd8a5f9fa233d5cb390ae3e37b1d71fcde8ac4,measured,蛇屠箱,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.26]",False,1.0,15.109,0.014
+round2c,E1-P0,2-2,038-pre-drop.png,f93d8237a0ff89460c235c818625f3af7bd2a96f6628443d25d82d89bb80281e,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+round2c,E1-P0,2-2,039-selector.png,8eebd9aedaef6aa3f3e2e79cbe2f8dc0d6da0de2b5064c1694cfc01d0d19504e,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+round2c,E1-P0,2-2,044-pre-drop.png,ee2da533fa4fb61a649381ea1500285dad41ea2ba046f1497697670274dd0791,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E1-P0,2-2,045-selector.png,6db5127a422a0bdb1887041b8f8ad78d0283c0d65381bbf2e0c785ab6e424e3a,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.08]",False,1.0,13.205,0.573
+round2c,E1-P0,2-2,048-pre-drop.png,2d96c13ffc05f34ec188fa5810c7485d7518bd9bce1e7b81deddb7a4548ac6a7,before,红豆,"[6, 2]","[819, 242]",,False,,,,,
+round2c,E1-P0,2-2,049-selector.png,a463959e6e0a463e061f4e2f6942bde774bd93fa945ac0f4d80f080f63b86c10,measured,红豆,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+round2c,E1-P0,2-2,052-pre-drop.png,d7230b486d7751ca8221f8277f06eb5467dbdcb9e0c342540405fce15d21f5b2,before,玫兰莎,"[4, 3]","[633, 340]",,False,,,,,
+round2c,E1-P0,2-2,053-selector.png,bf29c31a31961f758483c1b98efd01594208f7d1f62b6b3a690babb96e91e176,measured,玫兰莎,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+round2c,E1-P1,2-2,009-pre-drop.png,8803e1b722b00b947b265af7cdfa5d96e311985b6bd1594da2129984f3c6ff5e,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E1-P1,2-2,010-selector.png,0398c8e790b7a8378278ab4500baa5288a2e77acba9bec529e5617037dbb6a10,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,E1-P1,2-2,015-pre-drop.png,ad1100b1441ebefd840474f3d17caf2355640c4ec05cc0a32773fb9cf2caef43,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E1-P1,2-2,016-selector.png,9fb36fada2c05a59b6914a52ed51d3149050a8730fe209072cc3f279c975aec0,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,E1-P1,2-2,030-pre-drop.png,4d5dd103141137f6b684f13ab676d7010443a389fa49075d6e659f543e6fd50b,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E1-P1,2-2,031-selector.png,919eac5bb590d5ba99bb15c549c85c9b656a2def6c57c9819dfb30107f89a89a,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,E1-P1,2-2,039-pre-drop.png,5fc558d3b4cd1b9054e8ae6ed9022532e3619e56639d7ccefde724bf19d6f1e1,before,蛇屠箱,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E1-P1,2-2,040-selector.png,a3b36189c1b41a84940a4486a62820e3dae27da5aef7aa683f0bcc06a997daa1,measured,蛇屠箱,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.26]",False,1.0,15.115,0.022
+round2c,E1-P1,2-2,045-pre-drop.png,031fd2691361146c4e562c0a96f7fa5393383cabf1c3638aff0616da703f9309,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+round2c,E1-P1,2-2,046-selector.png,f6b031c9fdf8c1bafbf3ce4a4bfaae9a43593b15480c790444c297617747635f,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+round2c,E1-P1,2-2,053-pre-drop.png,53a6f9bae92573c0f88adbb76aea2ac2f4cba1ae9af110b2f4116c15f97d4080,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E1-P1,2-2,054-selector.png,99dde09070d719715b5632ff551b09deba9944e108062a1e1b774c42f9182fc4,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,E1-P1,2-2,057-pre-drop.png,97e4eb9fc353fe8b3f96bb727b82c1b04ff40a0727ad1d8dcfc5cd344721c8cf,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,E1-P1,2-2,058-selector.png,abda233bd993cf3f226530e65b2988a45b02dca2d27f44af9394252436d993e2,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+round2c,E2-E0,2-2,009-pre-drop.png,b8f1728694f5ed3d1fcc697729b199a88af3b7dc2b7eff26285b8801498e58b1,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E2-E0,2-2,010-selector.png,76f90c79e3afb1c6c998fe03b0c11b28c63dc6f7cade9e43e13d5ae5a61c281c,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,E2-E0,2-2,014-pre-drop.png,7fd7db70e3c271a5934ab3e2ba2d4bc5f15ffd4f0095bc5c3884f349b6601b73,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E2-E0,2-2,015-selector.png,263ae393df518373a6e4dce16f464f0a86006d00462a759965bc38df9afdb66a,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,E2-E0,2-2,030-pre-drop.png,fa9620a88d91ddc13b81b14e8d9f9ac1de78a98963247ce3b9760014d6c46810,before,夜莺,"[6, 4]","[838, 392]",,False,,,,,
+round2c,E2-E0,2-2,031-selector.png,d8cb1faee4ffed607d4470ca19fc004120c7069ad4f7bb10d236731508e85856,measured,夜莺,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+round2c,E2-E0,2-2,040-pre-drop.png,3580a1cf80f01c79eb59ee6f2115401fb88f4fb3a04e1bd73eef108f37306b5d,before,蛇屠箱,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E2-E0,2-2,041-selector.png,28b3ffa88723628ca9a5820c68a3c7925a1ce9e59ae0e0ccc4e19366c6e78807,measured,蛇屠箱,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.26]",False,1.0,15.115,0.022
+round2c,E2-E0,2-2,044-pre-drop.png,ece78f33c30429e12b19a105fd35d69f84dd9a823b62eb18a2ee2a1c92dae172,before,能天使,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E2-E0,2-2,045-selector.png,d429e4d81d3cc79938257a468aa7fc8dc829022aca3452edc9492c755b542d17,measured,能天使,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.855,0.381
+round2c,E2-E0,2-2,049-pre-drop.png,d9ca167d7efaea70f4800c1609d92f893a13ddfd01f279fabcd98a552083cfa7,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E2-E0,2-2,050-selector.png,3364201998beb383f13f550326d73b50cd3a254d7db07f69d28858f260c9e599,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.6, 399.06]",False,1.0,13.202,0.595
+round2c,E2-E0,2-2,053-pre-drop.png,1c7f4e379de514b0e1746cecc01f1c5f21dead11f549302cb4871f361ab5cdc5,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,E2-E0,2-2,054-selector.png,13eababbcf2a01c2decaf9d8d2e689fe41deda837e3692a133a33b629117930e,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.87]",False,1.0,7.739,0.46
+round2c,E2-E0,2-2,057-pre-drop.png,e0102e24b472aade9e74db3276b19ea7f40769db89f8e82898784f4be90d95da,before,玫兰莎,"[6, 2]","[819, 242]",,False,,,,,
+round2c,E2-E0,2-2,058-selector.png,fad3583cad15f1432fafb8a2e9992419e0d2214ad5e20c0fc500083294bc5916,measured,玫兰莎,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.11, 230.72]",False,1.0,12.383,0.143
+round2c,E2-E1,2-2,009-pre-drop.png,7dd4bd1a5a793746bdfbbe9e2c89480891cff81279fb9db93893da9136ed1760,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E2-E1,2-2,010-selector.png,89c07e2edff6fd0fb7270bfeb2d8c434bd4b6b8c5bb1e63ce5cf815be5743883,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.27]",False,1.0,15.107,0.028
+round2c,E2-E1,2-2,014-pre-drop.png,9f6318f02ee6c99e45e9e1c7e8f196d7b5a331d15a3e1d086b6ee27427940b6b,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E2-E1,2-2,015-selector.png,0a69ddf3c1745912c8be65b5eae403de5755cfb4f164b6569e0f0d687d5063e7,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,E2-E1,2-2,029-pre-drop.png,63554c033e592bcb2d4423d69d8583258499ae927ed3a802710745725dcee68c,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E2-E1,2-2,030-selector.png,2400c4d656657816fe0cd50fc39bd4de64a7efde9c5865b7c49582de9716beb6,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,E2-E1,2-2,038-pre-drop.png,c6fb2e73ea1b7d78ff5138798bbd511aeda992e1220b0c096b63be588e8ce1e6,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E2-E1,2-2,039-selector.png,36d990170ad85439cc68fcf1295801a19721f7399c9cc7ff1682838cd4609fac,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,E2-E1,2-2,042-pre-drop.png,4c530c9ef3b7dd2385b442f4be1b9258244cc4e78fc74033671a4b7652b22926,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+round2c,E2-E1,2-2,043-selector.png,6d5ce76b715c40b910936479448fa6120563ace5a7e9a8104965d7b627ef76be,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+round2c,E2-E1,2-2,046-pre-drop.png,e1288d96ee662b0de5b7e72e23cf61b816c06ac06c2b1977ff5e688a0c62dc47,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E2-E1,2-2,047-selector.png,ca052a235299d6a2e66f3ea38447383be5c5e20777e175b36334451e267b5aff,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.81]",False,1.0,13.827,0.569
+round2c,E2-E1,2-2,050-pre-drop.png,a71902d0ca0bb4de46c4ce6f3e6344d41b078bdc876f34e03194aeeb4cf19035,before,红豆,"[6, 2]","[819, 242]",,False,,,,,
+round2c,E2-E1,2-2,051-selector.png,35c16467bef6511105c792e8062b99c6c6d720587ab20bee2fdcaabab7e7ca55,measured,红豆,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+round2c,E2-E1,2-2,054-pre-drop.png,c9ae114da179625cb569f2eb05968ed5b70980ef69b9ff2364eaaa9d7354cefb,before,玫兰莎,"[4, 3]","[633, 340]",,False,,,,,
+round2c,E2-E1,2-2,055-selector.png,892d804f6754cef3580eb4964bedcadd9fa3559a76e38c92afb2f98878b02fbf,measured,玫兰莎,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.96, 332.9]",False,1.0,7.723,0.455
+round2c,E2-P0,2-2,010-pre-drop.png,98a2f3eb711ed0c851a8a88dbd18ab834198f2157598016112e85f6d147be029,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E2-P0,2-2,011-selector.png,31a0134c3eb9cb8735d9fff94722620065cc9e06ee02f307d37dc113191491df,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+round2c,E2-P0,2-2,015-pre-drop.png,ce25d3f5d80be57ecb598340938a7102e5f4ab4ba9154898029090c27a0f2714,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E2-P0,2-2,016-selector.png,4c35f18aec85ed8a265c71c5c4917eeebb7babd1d4550a73fcd1f58168883f0d,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+round2c,E2-P0,2-2,028-pre-drop.png,452bd2486f7f9831e8adaa8f86ecee18761cc83d8873a5d167f00c1235730569,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E2-P0,2-2,029-selector.png,e7c618a214cc3675a2c18e2d1ecd067f82a18ab17510c87685ca731fc47a93f4,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,E2-P0,2-2,038-pre-drop.png,5e530919864b565ea48b843cc18df212c0983b66983001edb9fe20d20a295e2d,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E2-P0,2-2,039-selector.png,2cbe39e43b7c8539211faf64b45a3bef1f3b42c90a1054968f21841f8dc8c0ae,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+round2c,E2-P0,2-2,042-pre-drop.png,38f4acde45b994612dacf230f52cf59ac9187e1ab99eda5e95b0ab9353a7430a,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+round2c,E2-P0,2-2,043-selector.png,c3a9ca7d13d2224c9fc059af042464c38fde594de9e445b9ddbb28ac59879d43,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+round2c,E2-P0,2-2,049-pre-drop.png,5cd712c5520d70dca409f68c182bfc6d3d73caa6db78509052c897b87b461535,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E2-P0,2-2,050-selector.png,b3c855dd8442d4fd6e7d8c9453560fb9af871cd1cd6f6d1e3866d2a5eea10fd0,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,E2-P0,2-2,053-pre-drop.png,533bddd671fc811149a229e79cd3b5fb94127d3928708b5d45759ef41f286633,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,E2-P0,2-2,054-selector.png,d50065b1f306724d61a95ea471b22c6368f00a04c4536d606aacdaf0b92c02ea,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+round2c,E2-P0,2-2,058-pre-drop.png,52abbef611fa306c3003572671d765711a908199b1c6d1f2822aaea7499b79f2,before,玫兰莎,"[6, 2]","[819, 242]",,False,,,,,
+round2c,E2-P0,2-2,059-selector.png,8d9cd79a49f1daa058363edf20e8390fbbca9f2261f1ad000a689d1e42b4c42b,measured,玫兰莎,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+round2c,E2-P1,2-2,009-pre-drop.png,ce875f2432df7a67fad4345f5b61e45e58273973edac3864cc56bb0929b05d5a,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,E2-P1,2-2,010-selector.png,9a8febf27ba08f4ea966a91120d0b4a01712b3a35b1e9d12689fde9e541900ad,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,E2-P1,2-2,017-pre-drop.png,71d300a9b6ebdf69e6241ae64b83627d03534d69e315d0c064c6a43e37ef8519,before,克洛丝,"[6, 4]","[838, 392]",,False,,,,,
+round2c,E2-P1,2-2,018-selector.png,529b6520bca32562819effeb58976030647893ecbd706455e4f606321afa6cd2,measured,克洛丝,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.63]",False,1.0,17.246,0.372
+round2c,E2-P1,2-2,024-pre-drop.png,57be7f325cce9e12fc58a133fddd64e0f84d45c468cb7cac7c56a1f64817ff04,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,E2-P1,2-2,025-selector.png,cf6f68bf33207fb9a253b26e2a6b816a9cd950d42fd12b6548d3a44d9ea68ff4,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,E2-P1,2-2,033-pre-drop.png,8a3c19e5e8875cb5cd9335f56ed8355624de3ddd1110e00ec577434fc75d6150,before,蛇屠箱,"[7, 2]","[916, 232]",,False,,,,,
+round2c,E2-P1,2-2,034-selector.png,34910140618f6669862c06ca501f5f537110af451bca914c9a456d854d8f8112,measured,蛇屠箱,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+round2c,E2-P1,2-2,037-pre-drop.png,c1107497aa6588e2635fc753042aaea0ede6fb70127d99478ff5e259c118496a,before,能天使,"[5, 2]","[721, 230]",,False,,,,,
+round2c,E2-P1,2-2,038-selector.png,8002f3e8944b1fdedd75438adda4703b6ac04867ba19e09ba647655d577df4a4,measured,能天使,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.855,0.381
+round2c,E2-P1,2-2,044-pre-drop.png,f30d4093062a36d49ffd12528d3a1b61173aa4d830180251823e11b94b46bf16,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,E2-P1,2-2,045-selector.png,4f574416f3e9ba600a7ae642f07dd6bdabde7f3aec6f4942a9c87fe234fb2775,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.63, 399.09]",False,1.0,13.221,0.552
+round2c,E2-P1,2-2,048-pre-drop.png,308acc7d2272187d2b3efa2a5169b2b20e59cdf4c8220ece991dc28c605eb979,before,红豆,"[6, 2]","[819, 242]",,False,,,,,
+round2c,E2-P1,2-2,049-selector.png,a740c21f31b355c1ac36e026842a6e0a82ffd56ea18016586023957c1e8d6e69,measured,红豆,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+round2c,E2-P1,2-2,052-pre-drop.png,2b685f7f5cb05f0cdde9159d4af1f554e4f9e10c1eb90109cd10196ee8110132,before,玫兰莎,"[4, 3]","[633, 340]",,False,,,,,
+round2c,E2-P1,2-2,053-selector.png,3ffe7a3042c47a70536046ce268039d251898bf90e76806902f752b2358ee33c,measured,玫兰莎,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+round2c,F1-00,2-2,009-pre-drop.png,c58abb169e0688a506e89a3a32064d23ce6ecfe32779905ea42827decdb83ed5,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F1-00,2-2,010-selector.png,94e013fc7f47baff7978acb9783d7b2e61cf9f97d0a1e6659e77d60bafa379a5,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+round2c,F1-00,2-2,014-pre-drop.png,da12726350161471edb33b61b0ec90ee4447582e4d1f4e38aee4c1ea39945f40,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F1-00,2-2,015-selector.png,aed1efa13a27221f54c3df08ec85a59f6e1246aa0ceb364c9812011844261bea,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F1-00,2-2,028-pre-drop.png,233ca9256e9a4e3964e38a8ff138b5b34bcba2a3f6e004597d4d8b2f0cd16102,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F1-00,2-2,029-selector.png,d6e0c5ad00ef63a7ec5d844c07290bdaf9afea74513e1087a0b57121c7c869a6,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,F1-00,2-2,037-pre-drop.png,973809086d9e053529010a94c9ad8ed0045ee37ec9c3ea307b3ce202539471a6,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F1-00,2-2,038-selector.png,1edc8ccd8fd9a4d8a35579ab5c77337d94253a6627ae6d5a3379bffefedf990c,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,F1-00,2-2,041-pre-drop.png,5e8acaab3a88eb494350005fa391b4123ba87fdc49d82d0c3b594c1fece90925,before,能天使,"[2, 2]","[445, 259]",,False,,,,,
+round2c,F1-00,2-2,042-selector.png,038ad3395f769cd1c0b71cd483784776950eb7b5ce240c3059b7a324ce88bdbd,measured,能天使,"[2, 2]","[445, 259]","[447.5, 269.75]",True,"[447.43, 269.63]",False,1.0,10.904,0.139
+round2c,F1-00,2-2,049-pre-drop.png,e0a6bcc136c36f7098e74a84c29cba09fefe1646fb82878cd5b5f1492fbb26af,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F1-00,2-2,050-selector.png,a08b324368532d459a3a0e5dd874ce17870cdceaacef79848400ebbf2a3a3e79,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,F1-00,2-2,053-pre-drop.png,e756bf19510babb66b789b1c7e0af83d5b986835390a6b27a0aa0726093fd305,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,F1-00,2-2,054-selector.png,b39c24a97437d158cc9152b43e02b2ee3e733a2d24ad3e00afaf959f1608672e,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.98, 332.88]",False,1.0,7.734,0.458
+round2c,F1-00,2-2,057-pre-drop.png,e670fe9dd1ac41d53832f002b3f3c8f7f44ecb75ec4588f8c6d1160a960194f7,before,玫兰莎,"[6, 2]","[819, 242]",,False,,,,,
+round2c,F1-00,2-2,058-selector.png,d78d5efb1b6fcd872a7f7bebf37d86f174e75bed799fc1ff6137bf409f130c54,measured,玫兰莎,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.1, 230.71]",False,1.0,12.388,0.155
+round2c,F1-01,2-2,010-pre-drop.png,81459042ca3763188767f59266e4d4a5b00a988a37d76ca4cb2bfed6fd0aa20f,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F1-01,2-2,011-selector.png,1d86777ae747e262cba118ce567b74b99f7f72f08c82d3935e797574e1109d5c,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.81]",False,1.0,13.827,0.569
+round2c,F1-01,2-2,015-pre-drop.png,fd5b5b2a698332b1a5f6a67eead0bd925ce4e24fd4e0e2654bc8b0a84e481858,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F1-01,2-2,016-selector.png,f9459a0acb18e7e38ebced0823456c228731860a1a6abe13ff5e59301644dc98,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,F1-01,2-2,022-pre-drop.png,760b411086a8a842f6d4af1adad1d36007c511995a8189ad34092cef946fb46e,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F1-01,2-2,023-selector.png,09bb40387cfca12ab1a88f7b10157d2ee8d6297075ad25727409227c605ff109,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F1-01,2-2,027-pre-drop.png,18183e7fb3cabc2111984938a55a62853c89f8236e703ed1f4be63de196d118a,before,塞雷娅,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F1-01,2-2,028-selector.png,6091c5973911aa04af1847b568f1ccf38cf3e6fecc8f5b56ed640531b597c7b6,measured,塞雷娅,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.56, 220.29]",False,1.0,15.117,0.072
+round2c,F1-01,2-2,031-pre-drop.png,ca4a3a21bc91e814560a754190b1caf18673bf42146ca25c7826b36dd7f61dc2,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+round2c,F1-01,2-2,032-selector.png,e1ac2b7bb8fbb42cda73dbc83c292a15a6ab537046be3bc9c575ab715241e921,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.27, 407.65]",False,1.0,17.256,0.351
+round2c,F1-01,2-2,035-pre-drop.png,3b92f803f0f04143acfa8acb3dac7d1606252bf322f1257692c544ffddf61606,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F1-01,2-2,036-selector.png,8f00e68c5aa1e30f2f5297ac45dbaf48fffd09fe73257e7cdec09403188e5b62,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.6, 399.06]",False,1.0,13.202,0.595
+round2c,F1-10,2-2,011-pre-drop.png,beba077523d355d25692ac1f609bf451a78d33358b4a501e0a0212118851bb22,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F1-10,2-2,012-selector.png,804e6a407a015d1fd3991bd173fa5a5d7e7729b66bcdc7622793bcd424e939aa,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.27]",False,1.0,15.107,0.028
+round2c,F1-10,2-2,015-pre-drop.png,e856ef39d26a9b7e6330332d3e005ecf0cb4888109a56b6643dec4a8f69975d0,before,能天使,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F1-10,2-2,016-selector.png,7e7fbca11603046d84545f902efd7bd648ce0c6669fe1aa8d61bfd62e67be20a,measured,能天使,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,F1-10,2-2,025-pre-drop.png,a949cfd0b0a22c8388e5228bfcbba6d5f33cad6e1286f61f71e4a5108f674983,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F1-10,2-2,026-selector.png,da9131bb8f89e70c1e73bc55777f23dec58bb483ce9d17409643a6e0e054bf27,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F1-10,2-2,030-pre-drop.png,51ec0871c86e0028e86764c2d81d64c586e3d6043ddfaf4d9bf8dedd14253e50,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F1-10,2-2,031-selector.png,54adf159f352799ccc4bac4f6b02bbf073e9ee70622987d0a533844cf04fc69b,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+round2c,F1-10,2-2,034-pre-drop.png,315d3db78cc7d76fa345b095c0bbfab73e3594513e712953820b5aa0fb3592f0,before,艾雅法拉,"[6, 4]","[838, 392]",,False,,,,,
+round2c,F1-10,2-2,035-selector.png,dfbddc718ca524d36bbfceb891bb23ad0477622f92ce4a7ebe05f5e43eac7a81,measured,艾雅法拉,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.28, 407.64]",False,1.0,17.251,0.361
+round2c,F1-10,2-2,038-pre-drop.png,bfa687e17d0bb474c4b4efb6c5ff3183b6fb894fa985da4caaa9a7dc6b719744,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F1-10,2-2,039-selector.png,ad1a54df8ff25c0fa0c5291029ea9b62a11f5eb2c0e90a88b41b75b2804d8681,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.56, 399.11]",False,1.0,13.149,0.588
+round2c,F1-10,2-2,042-pre-drop.png,38036af95ad65c50eac4db1e11d85c6dbe4619e165bdbf423feb6bf8c05655ed,before,克洛丝,"[4, 2]","[627, 240]",,False,,,,,
+round2c,F1-10,2-2,043-selector.png,0e9f2c5810e10e831eac5a367ab90b21b6de60270b6f83fe2c823c8f280c1489,measured,克洛丝,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.19, 250.7]",False,1.0,11.165,0.209
+round2c,F1-11,2-2,012-pre-drop.png,7d3208d7cc6cf0d476984ee581d8a863445a158f22237ad9962526bd8252f431,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F1-11,2-2,013-selector.png,58f456ae18d0bcf6588e510b24891ad6fe36c50cd8ce66bbc000f3b909d9ba2c,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,F1-11,2-2,017-pre-drop.png,ffc25a321fd96d16326b33abc95a5d0e29fd6ea79fcf6d3535191a810f8f0c11,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F1-11,2-2,018-selector.png,aa49d3e962023bf9e16e206cde6f7039008280d4f2254abf3810582af68a01ac,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F1-11,2-2,023-pre-drop.png,ba25926defcb363f455890f8e4702950899080b30a00627bc80910bda0f72618,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F1-11,2-2,024-selector.png,ea87da30270241a66b9d381d29d211bc056089247ef7f93481f9052630d232c7,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,F1-11,2-2,031-pre-drop.png,805525e0836749974b956b0455bf8fd8b49f5067aa0caa9be13182f67632eff4,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F1-11,2-2,032-selector.png,f85d7760b1b0e3ae2c03899ccd054ca5c6d8d87e784f8be0c51fe7c827436502,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,F1-11,2-2,036-pre-drop.png,9993f82f515c4f498255c1f61dbd1af52f5fe6223636a2087c042c80bf2dbbae,before,能天使,"[2, 2]","[445, 259]",,False,,,,,
+round2c,F1-11,2-2,037-selector.png,11e392ef9ee8469478122457279f5b0741fac8a6d7cf70632f46c038a9a1645a,measured,能天使,"[2, 2]","[445, 259]","[447.5, 269.75]",True,"[447.43, 269.63]",False,1.0,10.904,0.139
+round2c,F1-11,2-2,040-pre-drop.png,c0d0d028f870a2d52f795d160e3ad93eea75d95648eeb201f0145db933cd996e,before,棘刺,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F1-11,2-2,041-selector.png,b2af4cb352db15501ffb206cd8382b8b90da20a98ae590a41e10968568aa6d0f,measured,棘刺,"[7, 2]","[916, 232]","[925.5, 220.25]",False,,,,,
+round2c,F2-00,2-2,009-pre-drop.png,44fe9eb80ca367cc173db9d2ceb43255b83c5d2ca3244551a0bdd72f661cbd17,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F2-00,2-2,010-selector.png,c3c31d5d881c0d92c9d7fb253fcefa8e3a4041c075e304abc44f390f84d6bd07,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+round2c,F2-00,2-2,013-pre-drop.png,eee29fd046c025e99bdf7859875f44c4c8190d7110130958a2f677a695ea0785,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F2-00,2-2,014-selector.png,66dabde71b239dadd3143379af5cf062c113b7e38f5abd77461f18cb12d1ec81,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F2-00,2-2,023-pre-drop.png,33a37303198139808b6e4d5abd8f079628abd6d7f5970559c353155a3a90218d,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F2-00,2-2,024-selector.png,bd4260e70720690bd50d1a59c592ff7af2411fddc4f725ee460b1fa26804cc17,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+round2c,F2-00,2-2,033-pre-drop.png,0bd56cbbf50f3323475ca08a78170a002934ddc5e008e5ace76f057d165a6339,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F2-00,2-2,034-selector.png,4cdee1caaa107165e8f94946fbbd5dc7d9cd10db6bc81d0f80df2e5201085c02,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,F2-00,2-2,039-pre-drop.png,50b131f6b18efc346047f7dbc5d83e6bba9ba053029ca1fe30161641f198d58f,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+round2c,F2-00,2-2,040-selector.png,9ef68c228aa097db9adfc936f802f8728ca87f56125115307e7462f108106ebd,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.28, 407.62]",False,1.0,17.233,0.381
+round2c,F2-00,2-2,043-pre-drop.png,3de8fb154904315ed9aefef5f351a71ef83598126419d540fe771c1e32c53d3d,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F2-00,2-2,044-selector.png,edc17c6fe952eb71d91e910a74cbd504da6f8ae857385f757d77abad4c1b1ae1,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.63, 399.08]",False,1.0,13.224,0.56
+round2c,F2-00,2-2,047-pre-drop.png,0e68712098e9b6d5063ed34a9995ed5fdad60923e1679b68e36866776c2c77a7,before,红豆,"[6, 2]","[819, 242]",,False,,,,,
+round2c,F2-00,2-2,048-selector.png,880ff228b6037c55f201e80e2becb6b6cb3a01765865a219788fe6adef136975,measured,红豆,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+round2c,F2-00,2-2,051-pre-drop.png,199773fdd317455b45ccf72476ffbc2e279a39ae8313f1b2dc658f939984dba4,before,玫兰莎,"[4, 3]","[633, 340]",,False,,,,,
+round2c,F2-00,2-2,052-selector.png,1d6abb7a87fb0573fb71388f2b5df7bb7c9080e6ef02472dd2b9a91f86693548,measured,玫兰莎,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.98, 332.88]",False,1.0,7.734,0.458
+round2c,F2-01,2-2,009-pre-drop.png,13eb2efbc6485899aa2fe95ebb2efd827739b86f3de67312e09625878a7a121a,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F2-01,2-2,010-selector.png,1f106be5cd9d73982fe0e08575366bdb53e1e48d8982f55748841eb0223288f8,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+round2c,F2-01,2-2,015-pre-drop.png,ea51708f7a172b1cddbde7d898f72b9c0f8ee91bc60c6570afdf9568a2d73ee3,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F2-01,2-2,016-selector.png,6dd22bc51aae63863a6c9b5edfedcc1a83a726a5e632cdb66a1597be971d3e76,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F2-01,2-2,029-pre-drop.png,9d8c105502d7360924e88f6a951f7a75b3a52a1db3ea4dfdea3078d733753632,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F2-01,2-2,030-selector.png,e6a0719680d06e9c34bb8849d6aba8bf20bd7398e440459947836b6f16e7fef7,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,F2-01,2-2,039-pre-drop.png,1d2f824343aeeb82bc79ef89b56fba5b042e6e44ec9d9e9d6229102f3fd1f99d,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F2-01,2-2,040-selector.png,84808aeff182e95b357bbaf59d59c79c1e8b1b58cef8572d2c1e06a87a5c7cba,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,F2-01,2-2,044-pre-drop.png,fbfb8f757b2495e04dc27ee374fca2a2f1d9e27b4817fe83baddcc1ae7bcd8e2,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+round2c,F2-01,2-2,045-selector.png,e25199e2c8af3851c634ae1fec568e5f5ae9d47a38408926afba4a4343f66d06,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+round2c,F2-01,2-2,050-pre-drop.png,99cb11719f46d9d98b87923334e85f2d85a780f1f541975e89079545a31d8323,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F2-01,2-2,051-selector.png,6b9398047964631cee6036215a56e85fb63d52b03eee22b6713f80d8b1b9db56,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.62, 399.09]",False,1.0,13.212,0.559
+round2c,F2-01,2-2,054-pre-drop.png,8bf6b9434cd9084d466f0d4040e83acfe530ed3d0446b846de873ea6943a9488,before,红豆,"[6, 2]","[819, 242]",,False,,,,,
+round2c,F2-01,2-2,055-selector.png,6bf2781bd55293dde05483159f58e41c9fef3439b0379d0d51cfc51b1c40a70b,measured,红豆,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+round2c,F2-01,2-2,058-pre-drop.png,355c97d7c58d19d987d90459be516fe58fd1039442c1692aad755e52356ab534,before,玫兰莎,"[4, 3]","[633, 340]",,False,,,,,
+round2c,F2-01,2-2,059-selector.png,0a4433eb9a60d2caea0e35b8694eb6a87a7699aff02256803145235a1b5bfa46,measured,玫兰莎,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.98, 332.88]",False,1.0,7.734,0.458
+round2c,F2-10,2-2,009-pre-drop.png,86d7d04c61400f6584e0ea3d6a2747ad5004a8e6148efeea05c316ac537493f7,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F2-10,2-2,010-selector.png,0b2bb462a0a85d960f333a76579749f04a9f99b2984cf2f8e3a8a8444a264448,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.27]",False,1.0,15.107,0.028
+round2c,F2-10,2-2,015-pre-drop.png,ddbe7cff8905b4a9b0a83db7104d34a3c3668d1a9c8694cd5176b798abb58097,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F2-10,2-2,016-selector.png,05ee5ba882240d3b89a89d027696495f50ce7561d71b03a14835ca1834c225fa,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+round2c,F2-10,2-2,020-pre-drop.png,130638dcab8737cd92ffa636e785c9ae416167f218cb93ae13370c3df47422ad,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F2-10,2-2,021-selector.png,ea0cd6029f8fa9ca424ab818a095fdb5c56a211d17598977dda282c2dd5c9dc5,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F2-10,2-2,025-pre-drop.png,decb12de4d3640251127a4dde1fe8a96183a1c124873360007152d0dd33ef14f,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F2-10,2-2,026-selector.png,289a6f38f39ad6f9936a8c8ea2876cb83dad7805bd1da24aa0733758e6bb370e,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+round2c,F2-10,2-2,029-pre-drop.png,62421e41f488940ae81f3f1bbdacc93fa4bf5ba1e5c82eafeb2381ed44183b70,before,能天使,"[2, 2]","[445, 259]",,False,,,,,
+round2c,F2-10,2-2,030-selector.png,84a4d258413765ebf39e6b4c185de2a985650c2c48caf19c4fd0c5e6b6b06e1e,measured,能天使,"[2, 2]","[445, 259]","[447.5, 269.75]",True,"[447.42, 269.63]",False,1.0,10.902,0.144
+round2c,F2-10,2-2,033-pre-drop.png,6e8d3d5150e11e73ecee49a49da6285cfc8cd87adb0af5c1ed199addf14173f6,before,塞雷娅,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F2-10,2-2,034-selector.png,87aec861d3e2247249942d95fadb2b62313c04a8c61c453e1c412b40dad868f9,measured,塞雷娅,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.59, 399.07]",False,1.0,13.189,0.594
+round2c,F2-10,2-2,037-pre-drop.png,c5ab7f582274c7654f6bc32c87086bf688f5012c80abe05dd106c44dbced47f3,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,F2-10,2-2,038-selector.png,431152e97b266dc1dfbe9d33a04dc01b87f21058917203339101e64e5e5aba04,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.98, 332.87]",False,1.0,7.743,0.466
+round2c,F2-10,2-2,041-pre-drop.png,6e27923aba1fe2311f98b96f3ccc8fdb788cfb89cb7042b0443667873d51fb36,before,玫兰莎,"[6, 2]","[819, 242]",,False,,,,,
+round2c,F2-10,2-2,042-selector.png,3aec9153ebaae4b233e4e5783ca130a95c105bec1ded9b25a335ff7c6b7aeeb7,measured,玫兰莎,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.11, 230.72]",False,1.0,12.383,0.143
+round2c,F2-11,2-2,009-pre-drop.png,d71d9c70428c9746863e39f50782fa90e01e23f5052cc53b393547ad78170b15,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+round2c,F2-11,2-2,010-selector.png,2140015a246c5b17d25c782b5c400e5c1c128b5f65f5ed973e4301bcee35b208,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+round2c,F2-11,2-2,013-pre-drop.png,4cfed48c30cba243d8cc83838507d97afa807673aae00e5699690ca808ca3a16,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+round2c,F2-11,2-2,014-selector.png,f6ad890eb0c41efe38aee85ac3a0c545675ebb1c58d20e56b507bddcb208e375,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,F2-11,2-2,028-pre-drop.png,20727e04145e90ad2f9d44e8f968134dc49748112dfb7bbb233382948331835d,before,夜莺,"[6, 4]","[838, 392]",,False,,,,,
+round2c,F2-11,2-2,029-selector.png,0106f2807c84af903c5ef7e6951861b157e5e88715ac1ab8bcff5c911847d9a5,measured,夜莺,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+round2c,F2-11,2-2,037-pre-drop.png,147607c59acd1f6537fdbb982de610fcb3b215226b8d5fe4f35d023c10961aec,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+round2c,F2-11,2-2,038-selector.png,969c4b32e12a06e86da8b85bf85152b3182d0432cfe29e852e8b9ae5596595c7,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.07]",False,1.0,13.208,0.581
+round2c,F2-11,2-2,041-pre-drop.png,adfc49820cd891906b087715a980658c520e57224a1cb19b766bfb6cf0691fee,before,能天使,"[5, 2]","[721, 230]",,False,,,,,
+round2c,F2-11,2-2,042-selector.png,4a83c8d1475841f23110671b4f78ef90863cf813ace82016348ddb74d581adc9,measured,能天使,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+round2c,F2-11,2-2,045-pre-drop.png,6b1d79373478d58ecd3f40dcc33de02db69285b115a6d864dbd6fa30df316088,before,棘刺,"[7, 2]","[916, 232]",,False,,,,,
+round2c,F2-11,2-2,046-selector.png,ed52b3fa78a5d74c52025ebb50eb0428a51fe6d582cac085fb074b87ea88efe5,measured,棘刺,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.5, 220.25]",False,1.0,15.11,0.0
+round2c,F2-11,2-2,049-pre-drop.png,f9ed926fedc5c34e256fc9c644c249c8f9d9062ff3b2ccb59860735279b7677d,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+round2c,F2-11,2-2,050-selector.png,e5274c24106acb0f35b725913fa640011e28d6618e34f38c84917470ef7572de,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+round2c,F2-11,2-2,053-pre-drop.png,8ddf6c7eb9c88ddee0f6a2cad2384ae2957a61711e92999ab8b69541dc8af617,before,塞雷娅,"[6, 2]","[819, 242]",,False,,,,,
+round2c,F2-11,2-2,054-selector.png,420caf0325d97b9641a6048b66cd07b737ab5a7d690b9348c45760258552304d,measured,塞雷娅,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.1, 230.7]",False,1.0,12.398,0.158
+round2c,test-E1,2-4,009-pre-drop.png,7efa7b1801d89c33f603d5f891605f85661fb5b195bef582852d843ff60166db,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+round2c,test-E1,2-4,010-selector.png,caf77236f9cd8d7966e6d492eb0721db180a7cbaa0ab62e482e689af3cbb2ba2,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.2]",False,1.0,12.881,0.355
+round2c,test-E1,2-4,017-pre-drop.png,2306b0d141a5a06c4df5d622cda4f1c471f475ae41fd6866edc784acd87c0e81,before,能天使,"[2, 3]","[529, 329]",,False,,,,,
+round2c,test-E1,2-4,018-selector.png,5401be8f23c9aa842dd57b4b29ab762ba18cafb5bdce84bbf551754ec6f3f206,measured,能天使,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.64]",False,1.0,13.134,0.367
+round2c,test-E1,2-4,029-pre-drop.png,d7187108647ce3b695d1e449a3b6e6bc5eab1247f76f120f7e46038a3162b042,before,蛇屠箱,"[2, 2]","[544, 271]",,False,,,,,
+round2c,test-E1,2-4,030-selector.png,80a1a4f386ef7aa10d62041b9dbd840399ea5fc84350b86c83526bbba5009c73,measured,蛇屠箱,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.31]",False,1.0,12.521,0.33
+round2c,test-E1,2-4,035-pre-drop.png,c89b5b093b3556e275327d369e6b91d665fb2259ed7ae40850c008ab8ad637fd,before,克洛丝,"[5, 3]","[828, 301]",,False,,,,,
+round2c,test-E1,2-4,036-selector.png,750244c2326722cade4799a6a23e4438574946cdeba213e42b0d41fe98c02c64,measured,克洛丝,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+round2c,test-E2,2-4,009-pre-drop.png,6bf1bb793e41a01be6e6370082e5ae30fe4f7a14aab8e75e20a5ef04b5debfcc,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+round2c,test-E2,2-4,010-selector.png,716033317a0255b9dc6aa1a05305af01982e859a8370c788f8d09856afb4fb03,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.2]",False,1.0,12.881,0.355
+round2c,test-E2,2-4,015-pre-drop.png,780ef57777ffc66e97eb802a5de166c8c057b8791bdcb7a8bc88d1f330e8e97b,before,克洛丝,"[2, 3]","[529, 329]",,False,,,,,
+round2c,test-E2,2-4,016-selector.png,fb31b69b943cb129c2dc5a9c078b80bfdd4c74a2dbeae4b1923214258eb4f6d3,measured,克洛丝,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.65]",False,1.0,13.144,0.357
+round2c,test-E2,2-4,031-pre-drop.png,5b7e698f30bf410e8163a6860b57cb4f4fc39af8dd77019e74570eebd63634d4,before,棘刺,"[1, 5]","[429, 536]",,False,,,,,
+round2c,test-E2,2-4,032-selector.png,d1d54b2626bfd0eb7c0609d88f2f4188825046df38be38fe9a955cf58601d2ed,measured,棘刺,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+round2c,test-E3,2-4,009-pre-drop.png,b6d96d5dc306faf287b6bf1c553c0a50dbcc2319e8ac5fd9fc0636ed15ba1f82,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+round2c,test-E3,2-4,010-selector.png,f9b17dc8749e667e3197056e9806f439a9b6db4964a50637a4559478b8c0c708,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.2]",False,1.0,12.881,0.355
+round2c,test-E3,2-4,014-pre-drop.png,bf79ac1c45eb42bcf284772f2a95ebf0c3e4ccfe7c926f542e3dde34e027722a,before,克洛丝,"[2, 3]","[529, 329]",,False,,,,,
+round2c,test-E3,2-4,015-selector.png,38df8e0eeca381802417080887409a9a0ed1260e7f09dc486f66f74dc5d31e2b,measured,克洛丝,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.65]",False,1.0,13.144,0.357
+round2c,test-E3,2-4,033-pre-drop.png,ab15730a978d14bf4a90639cfa9e13d0b27cc2c9f31eda827aaeb8be7178c3f7,before,蛇屠箱,"[1, 5]","[429, 536]",,False,,,,,
+round2c,test-E3,2-4,034-selector.png,23f391f44354121da17b5a06b7b73994e54881bdc06cfc1655810b2a27001117,measured,蛇屠箱,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+round2c,test-E3,2-4,037-pre-drop.png,e32f9ec2274f236879d8a01716b9e88774249f145d91a12e8deb2a14a67d7ac1,before,艾雅法拉,"[2, 5]","[517, 514]",,False,,,,,
+round2c,test-E3,2-4,038-selector.png,805746a495e256ee414b440b708548d2a1cec6dfffedd5d10fb5e708d760404e,measured,艾雅法拉,"[2, 5]","[517, 514]","[521.25, 531.5]",True,"[521.1, 531.97]",True,1.0,18.432,0.493
+round2c,test-E3,2-4,047-pre-drop.png,4c38d64790d8b295fe63cfe803a7e6ea535365174e4c279299e52bfe1c57c6f8,before,夜莺,"[2, 4]","[524, 417]",,False,,,,,
+round2c,test-E3,2-4,048-selector.png,8f29b5c07adb5787f2a60fcc8035522099a2ef321e45da00b15ce58d7d9e49fa,measured,夜莺,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.14, 431.72]",False,1.0,15.051,0.313
+round2c,test-F1,2-4,009-pre-drop.png,344a9483f94b4cb147672810067b09168770933ece2b1af4ca42f75b827886f2,before,讯使,"[1, 5]","[429, 536]",,False,,,,,
+round2c,test-F1,2-4,010-selector.png,17618259dfebd4b572f2edcc739c31ddc9140a1421ea4008b6dac1f06a7f728d,measured,讯使,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+round2c,test-F1,2-4,014-pre-drop.png,3ac4bcb39df02d115bbb1026716bf57f65fb461ac7a1884675f9c4240c228453,before,克洛丝,"[2, 5]","[517, 514]",,False,,,,,
+round2c,test-F1,2-4,015-selector.png,115433ba6f4b168e2d888832514cdcd21dd99187ec142ec61543194930e7cf9d,measured,克洛丝,"[2, 5]","[517, 514]","[521.5, 531.5]",True,"[521.1, 532.08]",True,1.0,18.539,0.705
+round2c,test-F1,2-4,029-pre-drop.png,671ed41837ae9d300ec6db2782562922b7a2b98f757ab1f430b97a254ba2b4ec,before,夜莺,"[2, 4]","[524, 417]",,False,,,,,
+round2c,test-F1,2-4,030-selector.png,170a63a9d8ece26547b3ca628f4419251d2a56ae50b142149310a49a15d12d37,measured,夜莺,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.73]",False,1.0,15.059,0.3
+round2c,test-F1,2-4,039-pre-drop.png,26b780af4810f5eb7ab59a301e400466a2692af222e4e92ac06a67219ba1d635,before,蛇屠箱,"[1, 3]","[449, 357]",,False,,,,,
+round2c,test-F1,2-4,040-selector.png,d97690f1404740a85c674b4e67afbd2bf431de9fbccd3e05ad01c06fdd30f473,measured,蛇屠箱,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.19]",False,1.0,12.886,0.364
+round2c,test-F1,2-4,043-pre-drop.png,5a8fe7558ae1587da003d57df6791ded1aeffc16336ce96e88da316bdb25343c,before,能天使,"[2, 3]","[529, 329]",,False,,,,,
+round2c,test-F1,2-4,044-selector.png,fd16c23dad6624c5c960606d972689c6f31c70cba3814878a713feb7c26cf927,measured,能天使,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.58, 341.66]",False,1.0,13.156,0.349
+round2c,test-F1,2-4,051-pre-drop.png,bfa618abf872fe3c45b737871c61495169e01cf3efb9406f433fbb3090318adb,before,棘刺,"[2, 2]","[544, 271]",,False,,,,,
+round2c,test-F1,2-4,052-selector.png,5bb828eb5ae666683f3dcb76d01a82b53e232d24094930fb827499cb75f001ad,measured,棘刺,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.47, 260.31]",False,1.0,12.527,0.338
+round2c,test-F1,2-4,055-pre-drop.png,ef9c8405b1488372a38141e82da0e0715023449d59842efb0ddb01cfe72c4237,before,红豆,"[4, 5]","[739, 516]",,False,,,,,
+round2c,test-F1,2-4,056-selector.png,569860b8d70c369f5b8abbdd1bcc8f89a641eb204fde35fe75a64483665bb18f,unknown,红豆,"[4, 5]","[739, 516]",,True,"[741.68, 518.83]",True,1.0,3.898,
+round2c,test-F2,2-4,009-pre-drop.png,50ab0757136248aae90aa40b321802bf1478b1416b598aadd1e3225cf916e215,before,讯使,"[1, 5]","[429, 536]",,False,,,,,
+round2c,test-F2,2-4,010-selector.png,1efe085045ed1e4e7db81d5b75be652f786477411263233288cc2268c2125162,measured,讯使,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+round2c,test-F2,2-4,014-pre-drop.png,980a6b7926c0b514ecf45a491556ebac39a6ac23f58f5a78e476b6204fa03d61,before,克洛丝,"[2, 3]","[529, 329]",,False,,,,,
+round2c,test-F2,2-4,015-selector.png,53de7c47cf0e3954d93a8bdb3478e9364850000214c53fd2fc68c17323fe7539,measured,克洛丝,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.58, 341.66]",False,1.0,13.156,0.349
+round2c,test-F2,2-4,029-pre-drop.png,d9818523335dd23afcbdc67a658757885577be6874269e0b2817c7dd77dd576c,before,夜莺,"[2, 4]","[524, 417]",,False,,,,,
+round2c,test-F2,2-4,030-selector.png,6bee4c92b8a2cbeeae29b6c7bd8496494dee3d337f0b9a25326a5f681e8ce9ea,measured,夜莺,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.73]",False,1.0,15.059,0.3
+round2c,test-F3,2-4,009-pre-drop.png,20be79b55578e5296a3ec3cc0f34f85635e3fb9952d6caf49fb7c1921a34ff2b,before,讯使,"[1, 5]","[429, 536]",,False,,,,,
+round2c,test-F3,2-4,010-selector.png,a4051f8181bdb5adf5859e7d3e3c3de5374f7e8d3e3f37039455fae0004409f4,measured,讯使,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+round2c,test-F3,2-4,015-pre-drop.png,725200cc74cc79283cc9b6fa33f05024c91daae137990c19c3d065257f4457fe,before,克洛丝,"[2, 3]","[529, 329]",,False,,,,,
+round2c,test-F3,2-4,016-selector.png,cb10247370d31e16f647326bc6050d6c56f5078a94affb97d802b3113b175995,measured,克洛丝,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.58, 341.66]",False,1.0,13.156,0.349
+round2c,test-F3,2-4,029-pre-drop.png,795c66497e704695b2a3c206e1832e079062b854cdc2cd38576b3f9d59d57ec0,before,夜莺,"[2, 4]","[524, 417]",,False,,,,,
+round2c,test-F3,2-4,030-selector.png,a7636896cb4010f2eb10a528d60ec277a2a1be394c5fe08950a27974558f5e88,measured,夜莺,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.73]",False,1.0,15.059,0.3
+round2c,transfer-D,3-1,012-pre-drop.png,8f910df6b7a3eea8211f1b2c2a76dc571cbb39b85f7c9836be74fa6e7b956cf8,before,讯使,"[8, 2]","[1016, 222]",,False,,,,,
+round2c,transfer-D,3-1,013-selector.png,ba62c92ac7fbf820b38429fffd7994e91d800f57396775abd087adf4e23bcf3f,unknown,讯使,"[8, 2]","[1016, 222]",,True,"[1030.06, 209.47]",True,1.0,18.833,
+fixed6,fixed-22-1,2-2,009-pre-drop.png,681d480e9c53a839fa282ff947b16d12b1a4d1019988e624d86836a48c4391f8,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+fixed6,fixed-22-1,2-2,010-selector.png,1eaca691b3a4160a5edd1591ee63d9a9449ea2c9d1629984b59b7c92290f45e7,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+fixed6,fixed-22-1,2-2,020-pre-drop.png,e9ac69295054fa1008246180ed9eb25a297c76bf81fd5369817fc9ae65aeac13,before,能天使,"[6, 3]","[828, 301]",,False,,,,,
+fixed6,fixed-22-1,2-2,021-selector.png,514e0cc0c5969ad1b2d234ce214eb213afab3f07dcad250f7f2d3657e6eb231a,measured,能天使,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+fixed6,fixed-22-1,2-2,036-pre-drop.png,80c3aa4994c1c9a41e0cd0e22706159b0d810e3adc2ea06e0b7acd3b8ce4914f,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+fixed6,fixed-22-1,2-2,037-selector.png,80b8da70dbd0266f1f2639df505bec812746669bbad95a57353d588da189cda1,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.855,0.381
+fixed6,fixed-22-1,2-2,049-pre-drop.png,6007ce069f1b4e103894ec68be5a955348894e18c5dfb8aff01b3dd79ffb037e,before,塞雷娅,"[7, 4]","[946, 403]",,False,,,,,
+fixed6,fixed-22-1,2-2,050-selector.png,ab4b7c78979db5fee8fdd399856eeb802c516093216d440a2ca1f8166d00c3f7,measured,塞雷娅,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.68, 399.12]",False,1.0,13.26,0.497
+fixed6,fixed-22-1,2-2,059-pre-drop.png,8baac4d9496f77d86bde98dec3a95a5044ece8b74b19d00b0dd8dc9a06f5a2a0,before,艾雅法拉,"[6, 4]","[838, 392]",,False,,,,,
+fixed6,fixed-22-1,2-2,060-selector.png,cbf88761424270c3fe7682915206fd0416efbcce5130bb7b48f0aa3acf5c1971,measured,艾雅法拉,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.64]",False,1.0,17.256,0.362
+fixed6,fixed-22-1,2-2,070-pre-drop.png,321b4c709f5e72a650b9c8ebc4b2a1e62e2c43cf79e54bc8c216b64db33c40e5,before,煌,"[7, 3]","[930, 313]",,False,,,,,
+fixed6,fixed-22-1,2-2,071-selector.png,33bd100bf983a2e6c7e8197e2d2f5b28e356d3aa0e0199ec2d18dfbcf190a416,measured,煌,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+fixed6,fixed-22-1,2-2,080-pre-drop.png,f41a3691322c2d275fe115e098bb544b7bf56ebc2f31a90cd58a88107ce691e1,before,棘刺,"[6, 2]","[819, 242]",,False,,,,,
+fixed6,fixed-22-1,2-2,081-selector.png,68435d244d08052615879f778a75339bb07082b68e480d6480474d1e5e69306d,measured,棘刺,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+fixed6,fixed-22-1,2-2,094-pre-drop.png,019c0820439263a80cb5a0d78e76bdf5577378073205b13967388b6ad231d320,before,炎熔,"[4, 2]","[627, 240]",,False,,,,,
+fixed6,fixed-22-1,2-2,095-selector.png,cfa230c6eced429103ab7abbffa66f6d4150a5c502fffd8f7a536e91bc320f00,measured,炎熔,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.16, 250.67]",False,1.0,11.128,0.192
+fixed6,fixed-22-2,2-2,009-pre-drop.png,b8784d1bc6d0f45a42e7b90c3cc44050bd993334711049b74611d6f96014d037,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+fixed6,fixed-22-2,2-2,010-selector.png,9d87398cd9731a62a1cb7f7afb1c087ad8347ad303d3c63f6528d7e48e59df02,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.52, 220.27]",False,1.0,15.107,0.028
+fixed6,fixed-22-2,2-2,019-pre-drop.png,27ff7ca54a1fc5d074bcaca2b5ad06730ab1ebf2ea9df83b569f9b3477f3efa6,before,能天使,"[6, 3]","[828, 301]",,False,,,,,
+fixed6,fixed-22-2,2-2,020-selector.png,1d26e4528d253f09b9d2bf15abb3bfc1116082358fa39627353d613bc127d605,measured,能天使,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+fixed6,fixed-22-2,2-2,036-pre-drop.png,4db1205c51f8403b952bfaf147fcdec85f6440dba863a4cf9b519717421546d8,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+fixed6,fixed-22-2,2-2,037-selector.png,f34674b5b13fb5eb3905feb0a635b4af5874b292ccab2fdcda39bdad5d093e8a,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.855,0.381
+fixed6,fixed-22-2,2-2,046-pre-drop.png,c2a33227a9772b41bb1314b94288de760d414acccb2e55a19b54a918371f400d,before,塞雷娅,"[7, 4]","[946, 403]",,False,,,,,
+fixed6,fixed-22-2,2-2,047-selector.png,cdb66ba82e321ff17141a9683555ce0e670ec5c08a8964150170413dac3bf39f,measured,塞雷娅,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.62, 399.06]",False,1.0,13.221,0.581
+fixed6,fixed-22-2,2-2,056-pre-drop.png,b988badfd5177edced67cf3e5ad593f9b55d852e684040ab7dba0b9b23ddbf0e,before,艾雅法拉,"[6, 4]","[838, 392]",,False,,,,,
+fixed6,fixed-22-2,2-2,057-selector.png,309cb72b24aa1ed892631a9762dcca10f11849a9d48283497ff40b2dde2f6761,measured,艾雅法拉,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.25, 407.67]",False,1.0,17.266,0.33
+fixed6,fixed-22-2,2-2,068-pre-drop.png,96344fbb367fee3d0acf55ff4bca2767d0eee84d5f5da06c2d52c7b5ac422889,before,煌,"[7, 3]","[930, 313]",,False,,,,,
+fixed6,fixed-22-2,2-2,069-selector.png,f011f24ed81ebf51e3faf65926fc94d8d2676a3024c9a2722cb1dce1526d32db,measured,煌,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.81]",False,1.0,13.835,0.562
+fixed6,fixed-22-2,2-2,077-pre-drop.png,952271aa30bfd91f5f4659a9967ba5ad3e0926fe7478f748509786a16f6a9702,before,棘刺,"[6, 2]","[819, 242]",,False,,,,,
+fixed6,fixed-22-2,2-2,078-selector.png,c322b10f78ed674fb2dad8132013a57710d505d2b2bfef5f3c7b0bdd60050b4f,measured,棘刺,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+fixed6,fixed-22-2,2-2,092-pre-drop.png,2b79e345fad70d3622e383dc02878f897ce76baffac8d7fbdf90f9daebe8db3f,before,炎熔,"[4, 2]","[627, 240]",,False,,,,,
+fixed6,fixed-22-2,2-2,093-selector.png,1be6521dfbe3346a8f802d9891eb43d78346d6e109c6a627b4ca9eada861f425,measured,炎熔,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.2, 250.7]",False,1.0,11.168,0.206
+fixed6,fixed-22-3,2-2,009-pre-drop.png,961ed41a4e6ea878f51a1b3c1f929ebc1b6105243a35f0f5ffcb19e28ced98f3,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+fixed6,fixed-22-3,2-2,010-selector.png,dbb6306f284e8eb84b09cefd25aa31b21915cf9baad2955ac6d201d5b5307f44,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+fixed6,fixed-22-3,2-2,020-pre-drop.png,9843d194e97ce11458faa60c9221fbde6a08513bd5ab6bc46c544b46640bcc04,before,能天使,"[6, 3]","[828, 301]",,False,,,,,
+fixed6,fixed-22-3,2-2,021-selector.png,9823ccb3e288021752e32428a03eb8344e081bf1e50c24fbaed3e41fe7d78573,measured,能天使,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+fixed6,fixed-22-3,2-2,036-pre-drop.png,ba242c1c70537e8688fbe6f87ec32687075785aabc16de751bd6a7e320e5d7a1,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+fixed6,fixed-22-3,2-2,037-selector.png,3a31ee38af119e516ceb448df57eeca06d8af1ba1e48997bf8ffbdb3e1e4d47a,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+fixed6,fixed-22-3,2-2,049-pre-drop.png,0ee07d14b91957a902edb8b35e8c0ce3ea0096c4240cee3c27548c3f4080992a,before,塞雷娅,"[7, 4]","[946, 403]",,False,,,,,
+fixed6,fixed-22-3,2-2,050-selector.png,cdb87952936369c5d6b26ed80e5766ef15215fa0d848e9f1bee6fb83d851f866,measured,塞雷娅,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.6, 399.05]",False,1.0,13.205,0.602
+fixed6,fixed-22-3,2-2,059-pre-drop.png,9fe02c2f28ade647237f0c03d4457f76af13468c35f312876bad52f40f5a1214,before,艾雅法拉,"[6, 4]","[838, 392]",,False,,,,,
+fixed6,fixed-22-3,2-2,060-selector.png,2fc5133a36589d1bc8037f142d22e848ce989ef153d7baf9f83a00d3ac2c68f4,measured,艾雅法拉,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.28, 407.65]",False,1.0,17.26,0.351
+fixed6,fixed-22-3,2-2,070-pre-drop.png,a05a60db532020c67be10787671d40da5a929507a5713d32e5dc87806e0437e0,before,煌,"[7, 3]","[930, 313]",,False,,,,,
+fixed6,fixed-22-3,2-2,071-selector.png,76294e5dfd5da9dbda096542de48f9ce7189192650574a8f15fee13893246816,measured,煌,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+fixed6,fixed-22-3,2-2,080-pre-drop.png,42c49dd2cd79fab97268248b19ab588acaaba483cb550324077d21149efb1eee,before,棘刺,"[6, 2]","[819, 242]",,False,,,,,
+fixed6,fixed-22-3,2-2,081-selector.png,d9e5d88063bfec055822820b59004ccd82c51b1cf7ca545dbc7d3f7e00ce9026,measured,棘刺,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+fixed6,fixed-22-3,2-2,094-pre-drop.png,776f293c85ad1c88b4b98f2f973527b04dbd809e397889d85c9bae1adb0a9524,before,炎熔,"[4, 2]","[627, 240]",,False,,,,,
+fixed6,fixed-22-3,2-2,095-selector.png,c0bb33bd3158553dbf22beea73abb74aad0de7599da198759e1d7922a4ef2d6b,measured,炎熔,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.21, 250.7]",False,1.0,11.171,0.204
+fixed6,fixed-24-1,2-4,009-pre-drop.png,ffad0b5f9e2451c1db9ea8f30675c4f6469f3ca4650681d7db494d758fbc6527,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+fixed6,fixed-24-1,2-4,010-selector.png,a189e54b0efcc33f6eed9ab6da5ba4d6dda5ccf935750b90f0dab3ccfc294aea,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.21]",False,1.0,12.876,0.347
+fixed6,fixed-24-1,2-4,019-pre-drop.png,93ac66443baea1a3d431dc5bc38f90bab77640809d5885e6ec3e803ed6ad9286,before,能天使,"[2, 4]","[524, 417]",,False,,,,,
+fixed6,fixed-24-1,2-4,020-selector.png,8e6ea78686818aaaa56234320e7becfc2404dd13597a30b991102436d91b0dbe,measured,能天使,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.14, 431.75]",False,1.0,15.081,0.287
+fixed6,fixed-24-1,2-4,036-pre-drop.png,b1206adc746337e5a247360045000a9a943a57f9c1bf825c4dcea60bbbe2e78d,before,夜莺,"[2, 3]","[529, 329]",,False,,,,,
+fixed6,fixed-24-1,2-4,037-selector.png,fee6f5b1c90b2851e1e1f614ae5a914eedd9feffdc9d48f314f93e3756010283,measured,夜莺,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.64]",False,1.0,13.134,0.367
+fixed6,fixed-24-1,2-4,049-pre-drop.png,aa5ec40001af5e6d5c5053b413cc22dc61babc1547d2e3a67929f7720b3f6fb4,before,塞雷娅,"[1, 5]","[429, 536]",,False,,,,,
+fixed6,fixed-24-1,2-4,050-selector.png,c7699434fedab6a3a2640000128de0f7c5eb3b898f1c898b5ecc1ca27b6c393c,measured,塞雷娅,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+fixed6,fixed-24-1,2-4,059-pre-drop.png,e4fab70b33e3937d3a56454874cb36d38ccaaaf34cb4e18854ff31c2f658d6b3,before,艾雅法拉,"[2, 5]","[517, 514]",,False,,,,,
+fixed6,fixed-24-1,2-4,060-selector.png,9f7e2350ce9c98e3e7d750d49dbe1ec3ef7625ac20900b34e9d26bb9c75382be,measured,艾雅法拉,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.11, 532.05]",True,1.0,18.512,0.331
+fixed6,fixed-24-1,2-4,069-pre-drop.png,9882a4198452b5f9096bcd13ae8bcc66713e4e355b0815ac283a900d634c8766,before,煌,"[2, 2]","[544, 271]",,False,,,,,
+fixed6,fixed-24-1,2-4,070-selector.png,bc12e9594e3f2085fe38949fae47a3e293b2ae6a1dea032ad1061044e0e35d3f,measured,煌,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.47, 260.3]",False,1.0,12.535,0.344
+fixed6,fixed-24-1,2-4,078-pre-drop.png,70dbf9a8719a21ccddacfa614972e98b7935808663de4f819a073eda8019496c,before,棘刺,"[4, 5]","[739, 516]",,False,,,,,
+fixed6,fixed-24-1,2-4,079-selector.png,e73a137c68dd06015abd3a0d0ec017a217920c4e4af7314cfb08f78d76f17a3d,unknown,棘刺,"[4, 5]","[739, 516]",,True,"[741.66, 518.81]",True,1.0,3.869,
+fixed6,fixed-24-2,2-4,009-pre-drop.png,9acd56b76297665a2e2af8fdebce336babdc73246e0ae6083319ab35d88c7211,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+fixed6,fixed-24-2,2-4,010-selector.png,49190a08ec52a40961112ada3b56359743af18eb984a680f839c93ed36c69e0c,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.21]",False,1.0,12.876,0.347
+fixed6,fixed-24-2,2-4,020-pre-drop.png,d84552549aced1dcfe284594297926e550245f5c523870f3683d1c4a08271b50,before,能天使,"[2, 4]","[524, 417]",,False,,,,,
+fixed6,fixed-24-2,2-4,021-selector.png,5a12fe5a0b02730efc8a998e1a1e406a226bab51e5a833d81954d7290a9d356c,measured,能天使,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.75]",False,1.0,15.078,0.282
+fixed6,fixed-24-2,2-4,038-pre-drop.png,d292a3ad1fcfcbadf462a75bfa3c1e576f444a7bf9de56d2bb2af4a1fdda89e8,before,夜莺,"[2, 3]","[529, 329]",,False,,,,,
+fixed6,fixed-24-2,2-4,039-selector.png,65346256fb60e7ef1664eb7b5b7c76373bd0f7a01348f81dd6e3d16016ab424d,measured,夜莺,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.64]",False,1.0,13.134,0.367
+fixed6,fixed-24-2,2-4,048-pre-drop.png,dbcce767f725a25f837e0bf458a0db0a15a2d5125283f1944c7b043fe3f46609,before,塞雷娅,"[1, 5]","[429, 536]",,False,,,,,
+fixed6,fixed-24-2,2-4,049-selector.png,ac2809de5983e9a7b1fb8aaa9bf7331940c562ae6de9d8a5cd0df81d8e525cfc,measured,塞雷娅,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+fixed6,fixed-24-2,2-4,058-pre-drop.png,4b8fe583eae84264655e32695ec604bb6201161dc982e4924e149e8254133dec,before,艾雅法拉,"[2, 5]","[517, 514]",,False,,,,,
+fixed6,fixed-24-2,2-4,059-selector.png,94cb5640329532c728d75a19dcb73eccd065c6bd482bfd55f4cd4c240b9efd6f,measured,艾雅法拉,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.1, 531.98]",True,1.0,18.442,0.275
+fixed6,fixed-24-2,2-4,070-pre-drop.png,6c80e4186fcb653ddd07b5b9415f3928e7ae9d3c77e09e044ec25108dad458cc,before,煌,"[2, 2]","[544, 271]",,False,,,,,
+fixed6,fixed-24-2,2-4,071-selector.png,f3bfc5a7cb0e569a1ac26344fd5718d46bc3fbaa56d42c9e3afe6801b13e2fd4,measured,煌,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.31]",False,1.0,12.521,0.33
+fixed6,fixed-24-2,2-4,080-pre-drop.png,10d9758255d3cc412aa895605cdec85dd79f85e923b6e3f4e8ed2225b2990fa8,before,棘刺,"[4, 5]","[739, 516]",,False,,,,,
+fixed6,fixed-24-2,2-4,081-selector.png,86476e783371aafaf1cbf7c275b010b94df9dac3da9d23b9e1a0dd3bb9769d48,unknown,棘刺,"[4, 5]","[739, 516]",,True,"[741.65, 518.81]",True,1.0,3.862,
+fixed6,fixed-24-3,2-4,009-pre-drop.png,f748581b7427ce8e050a6a9cd878eb49007ae5c21f2a1afb3349d434aa6bfa1d,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+fixed6,fixed-24-3,2-4,010-selector.png,0dea64ae7836aad00b0fb7166427162ca65c02124732e541fccc66ffd94675e6,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.21]",False,1.0,12.876,0.347
+fixed6,fixed-24-3,2-4,020-pre-drop.png,8fb0f0f7b8232de539d2bb0a47197d12b93372b44ef810f85c27952bf944d1a9,before,能天使,"[2, 4]","[524, 417]",,False,,,,,
+fixed6,fixed-24-3,2-4,021-selector.png,7f90d8e5d909c8df9d5b5398c5dc4d06092a81da09839c182ff99f729379b39f,measured,能天使,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.75]",False,1.0,15.078,0.282
+fixed6,fixed-24-3,2-4,038-pre-drop.png,468922ca7ce4f1d68522a52b94903ae7baa635fd4d122de89e26f70da7035337,before,夜莺,"[2, 3]","[529, 329]",,False,,,,,
+fixed6,fixed-24-3,2-4,039-selector.png,d931bf2d0776286ed1fb4cc154675a8945a8334b5b12fb266f13fa569cac3b7d,measured,夜莺,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.64]",False,1.0,13.134,0.367
+fixed6,fixed-24-3,2-4,048-pre-drop.png,ad02813ec44c1fa0fa21ccfa7414c8d6a4cc2b5f5ba667022391a4633fb3c128,before,塞雷娅,"[1, 5]","[429, 536]",,False,,,,,
+fixed6,fixed-24-3,2-4,049-selector.png,99eae53c0e55611ba2359888fb43a30763d59210db4a2b2a2dcc8d01fda1caf5,measured,塞雷娅,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+fixed6,fixed-24-3,2-4,058-pre-drop.png,fb2258ac1274ab12c8c5a5d30851db6b99b3c96f003a82818a7f73a144906d3c,before,艾雅法拉,"[2, 5]","[517, 514]",,False,,,,,
+fixed6,fixed-24-3,2-4,059-selector.png,beccc72f81dc1316d0bca834622f2bde51946cbe202e0ad96c5d031e37d08cf9,measured,艾雅法拉,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.11, 532.03]",True,1.0,18.493,0.313
+fixed6,fixed-24-3,2-4,070-pre-drop.png,a911bf60157641e05f8fcdb8832426ff53173319196e451bb6b9a83dbe116502,before,煌,"[2, 2]","[544, 271]",,False,,,,,
+fixed6,fixed-24-3,2-4,071-selector.png,9775cb9ebde0417cf2751aa552e03c174f2fe3a2d3de22d3adae73f19da8191d,measured,煌,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.49, 260.32]",False,1.0,12.508,0.316
+fixed6,fixed-24-3,2-4,079-pre-drop.png,725c0a1aeca55a0db33b0c29455d0c8bdfd26649ec27f6c98f2e4914c1fd1c15,before,棘刺,"[4, 5]","[739, 516]",,False,,,,,
+fixed6,fixed-24-3,2-4,080-selector.png,aa1d40d28cb5bc7ce479025db7aeb9cff7595cd5c6caa636a001b09f1e798497,unknown,棘刺,"[4, 5]","[739, 516]",,True,"[741.66, 518.81]",True,1.0,3.869,
+guide9,guide-22-1,2-2,009-pre-drop.png,5d2e37a3f349b6f1fc9c66cc9f3e145f3b306d3df7b792f023fc82537bb808be,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+guide9,guide-22-1,2-2,010-selector.png,956440f73ffd4ce018abcdc7dc18070a124d8240f9b395f6578253e4734fafb1,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+guide9,guide-22-1,2-2,014-pre-drop.png,0eea92d79f123d78c57811be21f2a7236bfed3c059641e44a767454702cb63e0,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+guide9,guide-22-1,2-2,015-selector.png,29bdf129b2cee39f49f97a7b57fd364d817dd1003996ff9def6f5b9c5b226336,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+guide9,guide-22-1,2-2,029-pre-drop.png,5c919ee91309a55a03bd22b8ef82d92bc1d9dfe870d237dfe7b958cb98a0c441,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+guide9,guide-22-1,2-2,030-selector.png,9f73f67172954f638576665dd9f2dc3d0a2c197f76e05355b95c8563198fa1ca,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+guide9,guide-22-1,2-2,039-pre-drop.png,884d01a0ad4e7bbddc37585401c6a21ca793d2ae87fd8606ee40daf4151609d7,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+guide9,guide-22-1,2-2,040-selector.png,e11e5ddf29ae7d1e6059103463d5e4a479283b41633cddb726608850734abc0e,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.6, 399.06]",False,1.0,13.202,0.595
+guide9,guide-22-1,2-2,044-pre-drop.png,6c3e02ad969e16ecc88a6a26775dc62601b2fdc8fcd6f36bc95825e1f688e397,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+guide9,guide-22-1,2-2,045-selector.png,40c75763a7d6f9462bde84a6f6cf454208e7611832a727216d4e8770ea807193,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+guide9,guide-22-1,2-2,052-pre-drop.png,f13daf93398c851ad8cbf97c5e608faea28b809128bbed12ae6c8180319c275d,before,棘刺,"[7, 3]","[930, 313]",,False,,,,,
+guide9,guide-22-1,2-2,053-selector.png,a993701de80742e09ab6d813ce0a6cc30fa46ce037117d7a807112b2755a22da,measured,棘刺,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.81]",False,1.0,13.835,0.562
+guide9,guide-22-1,2-2,056-pre-drop.png,1b4e71bf2a95b0828e098c897e7ee0636142aa88bee41ab0579c621df4668cc7,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+guide9,guide-22-1,2-2,057-selector.png,5fe331601a3f0fc3fe6de16052fc055b4c0e3ef991c951a6bb7715d299991fe5,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.99, 332.88]",False,1.0,7.73,0.452
+guide9,guide-22-1,2-2,060-pre-drop.png,77096ec3c73436f6708425db17abb68d4be07bbc43eb2c35e5c96d0cbcde8766,before,玫兰莎,"[6, 2]","[819, 242]",,False,,,,,
+guide9,guide-22-1,2-2,061-selector.png,a3f5df2a282eb676463c8f87da1b78cdd5baedd2748847327504cf863065d4ae,measured,玫兰莎,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+guide9,guide-22-2,2-2,008-pre-drop.png,b3ae975756953334f566f3992046c465ce8746e19ffc9b7b5051cf0f91f13e4a,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+guide9,guide-22-2,2-2,009-selector.png,4cece1882398440d272429299dcba39f23e096593b48c0d10ff423ec7f552ce1,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+guide9,guide-22-2,2-2,014-pre-drop.png,64b3c7b6b166966b2aca6994a884239d58ce26b65110a815d0cc1a4e6f127dde,before,克洛丝,"[6, 3]","[828, 301]",,False,,,,,
+guide9,guide-22-2,2-2,015-selector.png,06191fe8dff2bd0b1fd79b9dea0a216b3658dd99f8dd8ab36a92767a76045458,measured,克洛丝,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.46]",False,1.0,14.786,0.555
+guide9,guide-22-2,2-2,029-pre-drop.png,df317bd28865d31592cb747e9c9c5467f94b77db23f5e384cda025ad96b55ebc,before,夜莺,"[5, 2]","[721, 230]",,False,,,,,
+guide9,guide-22-2,2-2,030-selector.png,c2e4cbea46f59333649d4c5695d415a8d12ab4579f86c44d3292151b65ec0731,measured,夜莺,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+guide9,guide-22-2,2-2,039-pre-drop.png,ea08071df9782426c9bfe04c024fd12f91aff1a47bfbb878c69095b250fb8287,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+guide9,guide-22-2,2-2,040-selector.png,35cdca5299f189b763bf0f4db4019ee28d247a71ec8aca590e155a570b4086a9,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.15, 304.82]",False,1.0,13.829,0.554
+guide9,guide-22-2,2-2,044-pre-drop.png,d2a97847b51b61fc7f62ec6e425da315cab00ce6d4acfdccdbba2eb8699e3a7c,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+guide9,guide-22-2,2-2,045-selector.png,2d23ffcad1996590f3cc5fa910fda80913ab491f3c6edc3163ccbab4aebb78e8,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+guide9,guide-22-2,2-2,051-pre-drop.png,c4a23eb0423b37cf882b0396c39ee17e8c0471f46aaa80b321f1eb4a52e4e1a1,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+guide9,guide-22-2,2-2,052-selector.png,11d612041ca33898ec4f7f4485a56ac2b91e3f4d131f24d03e006057fa170427,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.61, 399.08]",False,1.0,13.205,0.573
+guide9,guide-22-2,2-2,055-pre-drop.png,67b2052d4ce82af1c0f9c43f6ffec5620b00c7c7cfeeabd4b2f83cbf1f8ad923,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+guide9,guide-22-2,2-2,056-selector.png,a1f8b04ac4bc6a87aaf3cec5e89d243c0ebb82f777edccdf793398179e507869,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.89, 332.96]",False,1.0,7.696,0.462
+guide9,guide-22-2,2-2,059-pre-drop.png,bd0423ca41fa1a7048fccff6f3cd822cb3476d67e6152c884bf95369be80d37e,before,玫兰莎,"[1, 1]","[384, 219]",,False,,,,,
+guide9,guide-22-2,2-2,060-selector.png,d6a469248e29c599d2613bca9f3c32e83f4c453db5733ec437718b5961c1469a,measured,玫兰莎,"[1, 1]","[384, 219]","[372.5, 206.25]",True,"[372.16, 206.01]",False,1.0,17.576,0.416
+guide9,guide-22-3,2-2,009-pre-drop.png,4871136721dccee147f57a24c0ec756aeef86c388bf5e0e2c5bb23612b66293d,before,讯使,"[7, 2]","[916, 232]",,False,,,,,
+guide9,guide-22-3,2-2,010-selector.png,23679cae19d5a46b9b757acef297e603094fb5745037b99f4dc8ce50d0698c9d,measured,讯使,"[7, 2]","[916, 232]","[925.5, 220.25]",True,"[925.51, 220.27]",False,1.0,15.101,0.022
+guide9,guide-22-3,2-2,015-pre-drop.png,c4e8964ee977d4ab59835eff493dd0c04ef8821a11d6eccce19da507186990a4,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+guide9,guide-22-3,2-2,016-selector.png,6a942e895d46150664bfc7e96b22b1573609ba6850bc188e14999fed481a740b,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+guide9,guide-22-3,2-2,030-pre-drop.png,951300f03f3cf56daf57b8606996d59a360e5ab8ec7d2c57c61e45f1f38e3496,before,夜莺,"[6, 3]","[828, 301]",,False,,,,,
+guide9,guide-22-3,2-2,031-selector.png,db7cd8fce7ce220e612837d4861642dcf60b9d66b7da4e9547c327548042d2f0,measured,夜莺,"[6, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+guide9,guide-22-3,2-2,040-pre-drop.png,efef3ce1ce7e6ae0336cf37a74c342340ccc54c62fb0452ed1134378faecb48e,before,蛇屠箱,"[7, 3]","[930, 313]",,False,,,,,
+guide9,guide-22-3,2-2,041-selector.png,baba22111fd4a9d5d230a4652f2dc8bba1a25ec1836e71c144e79e63f132f176,measured,蛇屠箱,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.14, 304.82]",False,1.0,13.821,0.561
+guide9,guide-22-3,2-2,046-pre-drop.png,9e3b00bb16eb3013204ca939b14fc6ee6bf155da139530cb094fbb3f225e4457,before,艾雅法拉,"[6, 4]","[838, 392]",,False,,,,,
+guide9,guide-22-3,2-2,047-selector.png,9ce0301a13da8dda97a060c463ce3a49540a046c066d3aa117e0512c11289b81,measured,艾雅法拉,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.29, 407.62]",False,1.0,17.237,0.382
+guide9,guide-22-3,2-2,054-pre-drop.png,2a8036477717c2938adef24ea89096266d8acaa4708c06ab043c3e5d49ce41eb,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+guide9,guide-22-3,2-2,055-selector.png,ff20a62c0b33c126c6e4ab7d9cec6ba341dce2366619496cb818cc8760111099,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.63, 399.08]",False,1.0,13.224,0.56
+guide9,guide-22-3,2-2,058-pre-drop.png,d0891d702c90f7f02f0fc45ae1442e1d09cc8149202087d0976b7a4db02704e6,before,红豆,"[4, 3]","[633, 340]",,False,,,,,
+guide9,guide-22-3,2-2,059-selector.png,81c2ccbc0ea4cf2c01db1183b4a5cfe247cabe818e6b07e7782d56b09fa8fc0d,measured,红豆,"[4, 3]","[633, 340]","[630.25, 333.25]",True,"[629.98, 332.88]",False,1.0,7.734,0.458
+guide9,guide-22-3,2-2,062-pre-drop.png,9be79a7788ebd17c7db7d702adc018076abf230372e3b8c1829f1a14c7133b68,before,能天使,"[4, 2]","[627, 240]",,False,,,,,
+guide9,guide-22-3,2-2,063-selector.png,eb7c7ab207acd6c66fb2db53f21a4798ce67d41e9167cd90363a53395e57d27d,measured,能天使,"[4, 2]","[627, 240]","[630.25, 250.5]",True,"[630.13, 250.7]",False,1.0,11.148,0.233
+guide9,guide-24-1,2-4,009-pre-drop.png,6f2fc8aca24258a04a957be1cbc9f2fa0e0fd7dd3f72dbe2c53287843789d2a8,before,讯使,"[2, 2]","[544, 271]",,False,,,,,
+guide9,guide-24-1,2-4,010-selector.png,ac911ae507d5a5484c20f87875ec889b06867a98b233700efc8ed0c5c4d1ee35,measured,讯使,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.31]",False,1.0,12.521,0.33
+guide9,guide-24-1,2-4,014-pre-drop.png,d105697ed9c1830342485cb6ae33afdd4b63ea1a2a941b1ad025fb68a102d341,before,克洛丝,"[2, 4]","[524, 417]",,False,,,,,
+guide9,guide-24-1,2-4,015-selector.png,c3d86d6e2674276b7b303860e08032968b2446efd1f43e90c768f42405d8798f,measured,克洛丝,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.14, 431.74]",False,1.0,15.071,0.295
+guide9,guide-24-1,2-4,032-pre-drop.png,91fee13c078ec95a1643a29e6023b378697e808b4683c052baa058eb997eeda6,before,塞雷娅,"[1, 3]","[449, 357]",,False,,,,,
+guide9,guide-24-1,2-4,033-selector.png,ec52207189b0d046e6e5ab76f8a3a34c9a566e59e173cb2ed71be311a0d34ca1,no_placement,塞雷娅,"[1, 3]","[449, 357]",,False,,,,,
+guide9,guide-24-1,2-4,037-pre-drop.png,f020c9f56b9cc0e4db81be24099e4a064b7e300774efa49c3470fa69e11900f7,before,蛇屠箱,"[1, 5]","[429, 536]",,False,,,,,
+guide9,guide-24-1,2-4,038-selector.png,8d945c739534edddbeee4d79f8f627b06446689da9815e7e63eec6616cdc5ce5,measured,蛇屠箱,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+guide9,guide-24-1,2-4,041-pre-drop.png,571b414bfdc5992f840492c4a8c53cb23b62753330c76b1399acb52017bc7157,before,夜莺,"[2, 5]","[517, 514]",,False,,,,,
+guide9,guide-24-1,2-4,042-selector.png,6fe31d7f3272f0145aee58ad22c2cf67fe485f74ab8917148f4410c51a5ee5a0,measured,夜莺,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.11, 531.97]",True,1.0,18.434,0.261
+guide9,guide-24-1,2-4,045-pre-drop.png,97cd42f09d6db0b747a3c65426c1bffb12c4a94f0400b3749cbacfe63de43c6b,before,棘刺,"[1, 3]","[449, 357]",,False,,,,,
+guide9,guide-24-1,2-4,046-selector.png,db20bd0ab262b5702e965dc93e98709c799482b155395a42389b5c98b59237a7,measured,棘刺,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.2]",False,1.0,12.881,0.355
+guide9,guide-24-1,2-4,049-pre-drop.png,206b9d9a2f2f1ab3c5cccfd8c33dbefb0fc9f0c8a26c48b3a4b206254a6514bd,before,能天使,"[2, 3]","[529, 329]",,False,,,,,
+guide9,guide-24-1,2-4,050-selector.png,15ba1491b179a67e9362f7f6396fefb266bbba61fc790e4e0b9976e30c6ee95f,measured,能天使,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.65]",False,1.0,13.144,0.357
+guide9,guide-24-1,2-4,058-pre-drop.png,1a18a52040cde730b6c67744acdfcc50276a96f3c6d29a45fa9281fdf82c1588,before,艾雅法拉,"[5, 3]","[828, 301]",,False,,,,,
+guide9,guide-24-1,2-4,059-selector.png,9002407c6d100dbd2159f6a4bdfe35c89b6e9869e0c6ca3290eccb930a057849,measured,艾雅法拉,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+guide9,guide-24-1,2-4,067-pre-drop.png,e8aa6bb035f697cb559b43ca5e7f3dc8de98e62d3135a63cf906c56e395777af,before,塞雷娅,"[4, 5]","[739, 516]",,False,,,,,
+guide9,guide-24-1,2-4,068-selector.png,912ba6e31a629d2e04a612cdba771395489e0d067495ce4745d286c92088f833,unknown,塞雷娅,"[4, 5]","[739, 516]",,True,"[741.64, 518.9]",True,1.0,3.922,
+guide9,guide-24-2,2-4,009-pre-drop.png,b45745be215e5c8411ce6e37614a784eb1e6832f3ee9c049a1fe5ebbc393abe8,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+guide9,guide-24-2,2-4,010-selector.png,a7a95109c96c279096b55a8d5ccd0b19029c97cf4d9721a672556832142aac0c,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.21]",False,1.0,12.876,0.347
+guide9,guide-24-2,2-4,013-pre-drop.png,a421cb0a156f77ec720f34e5c2759e95574dcc77073fb206ce145bf3d1531bef,before,克洛丝,"[2, 3]","[529, 329]",,False,,,,,
+guide9,guide-24-2,2-4,014-selector.png,dfcdeafce3904df8435d0fac95d14657c88f54c569b58155acdbc40b9b52dd8b,measured,克洛丝,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.65]",False,1.0,13.144,0.357
+guide9,guide-24-2,2-4,029-pre-drop.png,97aebf40e28de9e56c896043ade10c63fcb56e9149b422862cca4b03401be951,before,蛇屠箱,"[1, 5]","[429, 536]",,False,,,,,
+guide9,guide-24-2,2-4,030-selector.png,b4051fc37751788f6d53048ba3724aaf73c8d916d79cde4a816ae1dbdbe9c5ff,measured,蛇屠箱,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+guide9,guide-24-2,2-4,033-pre-drop.png,6570b167fe4ddde28c24c2b3cd0e73aaa39ccabad084ce24f232fff4bfc63ddb,before,能天使,"[2, 4]","[524, 417]",,False,,,,,
+guide9,guide-24-2,2-4,034-selector.png,ffd85bf3714217c4165e3aef087861cfe1050811887f77b2ca7ac66217f1ef74,measured,能天使,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.75]",False,1.0,15.078,0.282
+guide9,guide-24-2,2-4,038-pre-drop.png,3251daf66ed3d7694c5cd30baeae759f62dad64eacba6ccc11589f972b930f38,before,夜莺,"[2, 5]","[517, 514]",,False,,,,,
+guide9,guide-24-2,2-4,039-selector.png,4f442630861f1eebb42be7e26691333aabac8b6dcd8eb6dca532e8e9902e95ba,measured,夜莺,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.08, 532.01]",True,1.0,18.466,0.311
+guide9,guide-24-2,2-4,042-pre-drop.png,23d07dbf0b96a60645175ada75c1a81ea76189bb83fa999b2417ecf3698e83c6,before,塞雷娅,"[2, 2]","[544, 271]",,False,,,,,
+guide9,guide-24-2,2-4,043-selector.png,a81e39549418133cbda7e91b9d1b088bd974ce57ac8ccc4fa3b094fed7226fa5,measured,塞雷娅,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.3]",False,1.0,12.53,0.336
+guide9,guide-24-2,2-4,046-pre-drop.png,d2c5ae856a6c5a85064e1d1cbc73e28afecbfbd1850d131ea61666daf34761a3,before,艾雅法拉,"[5, 3]","[828, 301]",,False,,,,,
+guide9,guide-24-2,2-4,047-selector.png,fc2d939ee7dc1c5ed1f8c0b62f8d1c27e3cad27164e4e1a2cf36ae39d12e4963,measured,艾雅法拉,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+guide9,guide-24-3,2-4,008-pre-drop.png,4a9e557bd8fb3c36b59adb4707ee3e198c2c13c5674404169c324592c37f9494,before,讯使,"[2, 2]","[544, 271]",,False,,,,,
+guide9,guide-24-3,2-4,009-selector.png,92a228a203674c2b926dd464705c38b11172a9ea724a202cb86754878164a426,measured,讯使,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.31]",False,1.0,12.521,0.33
+guide9,guide-24-3,2-4,012-pre-drop.png,09015c34865612c19b4beccf5446b3fb9dd742e1c379acdbed50169c49aba108,before,克洛丝,"[2, 4]","[524, 417]",,False,,,,,
+guide9,guide-24-3,2-4,013-selector.png,acc9acb00cfced7e7730a341c5f8d150befd7abfc9918fbbba76842b99a17321,measured,克洛丝,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.14, 431.74]",False,1.0,15.071,0.295
+guide9,guide-24-3,2-4,030-pre-drop.png,9dffcd1e07e80e8149bb4f64886cb2d5695803efaa5838c5dd10925b949e4742,before,塞雷娅,"[1, 5]","[429, 536]",,False,,,,,
+guide9,guide-24-3,2-4,031-selector.png,9b12a932e3fe969027c335b429ecb603b12c4bef9d697e4882debb9180a86fdd,measured,塞雷娅,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+guide9,guide-31-1,3-1,009-pre-drop.png,7a7a022e76f056d30359e18e03f861e2ae303f43a184362bfe8495ad6ac91b2b,before,讯使,"[7, 4]","[946, 403]",,False,,,,,
+guide9,guide-31-1,3-1,010-selector.png,3c56cb5748d491321953d0dc2796189b058f996e39923b7971732a08e265f77b,measured,讯使,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.6, 399.08]",False,1.0,13.196,0.58
+guide9,guide-31-1,3-1,015-pre-drop.png,d8da180c60ad865f9d22b20818aa143db1fcfa2c59ee42a21a989f3b94036765,before,克洛丝,"[4, 4]","[625, 409]",,False,,,,,
+guide9,guide-31-1,3-1,016-selector.png,1a997fbb6c70532278c1f4da99d2472abd6fbbf8e77d048ff0202e5990e6b4dc,measured,克洛丝,"[4, 4]","[625, 409]","[629.75, 424.5]",True,"[629.74, 423.95]",False,1.0,15.683,0.55
+guide9,guide-31-1,3-1,029-pre-drop.png,c3685d56d2de87fb0aac85721fd411657f9b89ce334d6dbb6f4e7858a1eccb9f,before,夜莺,"[6, 4]","[838, 392]",,False,,,,,
+guide9,guide-31-1,3-1,030-selector.png,92cf2b22ab87705de2fa734339c6412bbb0f177ff4de88916cc6ec9ba593bb0d,measured,夜莺,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.27, 407.62]",False,1.0,17.229,0.381
+guide9,guide-31-2,3-1,009-pre-drop.png,33c9df15ab1c4a96e037d246c1102a41bd4f31c4976afca225e736ec483f084e,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+guide9,guide-31-2,3-1,010-selector.png,99acd263b6d4fd8f8a7b97cda8cbfd8c3be59f33d2756897341e60ed989bb3f9,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.12, 304.81]",False,1.0,13.811,0.581
+guide9,guide-31-2,3-1,015-pre-drop.png,8367a888dc59ac0f3ceb6648d125f69d3e587701e2079c452615241d6ed46880,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+guide9,guide-31-2,3-1,016-selector.png,d806f66efc9a4059e292be1584e642a5994633000e7a39813125815903ca98a6,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.88]",False,1.0,11.864,0.371
+guide9,guide-31-2,3-1,031-pre-drop.png,d60f489f6028d4217f4bc89c9dbbd033bfeb131f224da1943cc8287cd314c176,before,夜莺,"[7, 2]","[919, 208]",,False,,,,,
+guide9,guide-31-2,3-1,032-selector.png,d7249b7f72ea8049708c823ce6d8e321a22c3ce7e44b46cc4c79424edaccbefb,measured,夜莺,"[7, 2]","[919, 208]","[925.5, 220.25]",True,"[925.5, 220.26]",False,1.0,13.877,0.01
+guide9,guide-31-2,3-1,039-pre-drop.png,ea336d8ce0fe0e5036fddfbb0d5d49ba08b665bee4fd20e5e32a3f477ab5029d,before,蛇屠箱,"[6, 2]","[819, 242]",,False,,,,,
+guide9,guide-31-2,3-1,040-selector.png,fb50b904104842a2e8696a09374391523a8eb9771eccd8429f763e8381b19235,measured,蛇屠箱,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.1, 230.72]",False,1.0,12.379,0.153
+guide9,guide-31-2,3-1,044-pre-drop.png,5b08516604b08bb11eec1b75a50c516e12d7220631e927e028197e0cd5b2d299,before,能天使,"[4, 4]","[625, 409]",,False,,,,,
+guide9,guide-31-2,3-1,045-selector.png,4ff941761c6e6b7d00e97570467afb8b63af7899ba68ae35943fe9b7e4770125,measured,能天使,"[4, 4]","[625, 409]","[629.75, 424.5]",True,"[629.73, 423.95]",False,1.0,15.68,0.55
+guide9,guide-31-2,3-1,051-pre-drop.png,f37ade35f5a9dc2bb853f230c521954ce9a9f593ee4ca4b86296b6383a74f91d,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+guide9,guide-31-2,3-1,052-selector.png,66340728acf32cf7e7cd669552d36f488608269bba44f65e8fb46d865d1e746a,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.6, 399.07]",False,1.0,13.199,0.587
+guide9,guide-31-2,3-1,055-pre-drop.png,bada493cf986b24951fd51aede4b1b0ee3ca0eae7771bafbc700e174f0c8c94e,before,红豆,"[2, 2]","[457, 280]",,False,,,,,
+guide9,guide-31-2,3-1,056-selector.png,7b423f1c635800bb983eef90ecb9037373100b68fcde9ae022503e1e0de4e607,measured,红豆,"[2, 2]","[457, 280]","[447.5, 269.75]",True,"[447.41, 269.63]",False,1.0,14.125,0.15
+guide9,guide-31-2,3-1,060-pre-drop.png,c24624a4a3661e89faeb477653b470ea6688144f83f570b91515041113d0e39d,before,玫兰莎,"[2, 4]","[439, 442]",,False,,,,,
+guide9,guide-31-2,3-1,061-selector.png,b0e5d0dea76ba39a08f2d1e37bb5a3ac8a1ae87cfe76dbdc088788907cdd0edf,measured,玫兰莎,"[2, 4]","[439, 442]","[427.75, 439.5]",True,"[427.78, 439.3]",False,1.0,11.54,0.202
+guide9,guide-31-3,3-1,009-pre-drop.png,18440039a1539a04b26463cb37b0aa73f41121f5a256a0decb5ed83b67b53bb6,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+guide9,guide-31-3,3-1,010-selector.png,a9eaa442ff3bd5d56eb86be98892bff29552e0af0ec01d9f800da85f16144399,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.12, 304.81]",False,1.0,13.811,0.581
+guide9,guide-31-3,3-1,015-pre-drop.png,a0752bee586e74b7875e57d15108c464400d5fb4eb6f74e218778d6787c979f9,before,克洛丝,"[5, 2]","[721, 230]",,False,,,,,
+guide9,guide-31-3,3-1,016-selector.png,b269b3a5f31420ba29ec5c8ba6081148c09bcaf2e3073fb856880879c63478c3,measured,克洛丝,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.74, 240.87]",False,1.0,11.859,0.38
+guide9,guide-31-3,3-1,030-pre-drop.png,f401a41d0588a109750fa31f79c748305e202bc28a17986630cd117f670b5735,before,夜莺,"[7, 2]","[919, 208]",,False,,,,,
+guide9,guide-31-3,3-1,031-selector.png,94401a8a1758bfa8d1e8977d441790a7315a0d05a945abc42a5ffb051938149f,measured,夜莺,"[7, 2]","[919, 208]","[925.5, 220.25]",True,"[925.5, 220.26]",False,1.0,13.877,0.01
+guide9,guide-31-3,3-1,038-pre-drop.png,4e8da92801d0e342eeb0c6d186a60653cc11b52d97abd378fb06dbfd4ccfd76c,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+guide9,guide-31-3,3-1,039-selector.png,d3275330cd4a23740f800bc8fac9642c31fa7e12e273cceb9dddf652fc4942f6,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.59, 399.07]",False,1.0,13.189,0.594
+guide9,guide-31-3,3-1,043-pre-drop.png,591dba83967c31dcd67ef3c303955c2d624ddf6c9e3add182b4590347322ca5f,before,能天使,"[6, 4]","[838, 392]",,False,,,,,
+guide9,guide-31-3,3-1,044-selector.png,10315995e2deca400cd1c401cf3b6e1509736d4292dc66f4e60a851c9e3ecd96,measured,能天使,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.28, 407.62]",False,1.0,17.233,0.381
+guide9,guide-31-3,3-1,051-pre-drop.png,29049486cc0d46659ccc2fd1a6b0e23b3a3d281d69d1172774a098b492f37b42,before,棘刺,"[6, 2]","[819, 242]",,False,,,,,
+guide9,guide-31-3,3-1,052-selector.png,46777cfa2a8432443641727a1852f752afb9386b0416cdac73f2aaf435d90fe1,measured,棘刺,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.12, 230.72]",False,1.0,12.388,0.133
+guide9,guide-31-3,3-1,055-pre-drop.png,fed31e7fa2e9c979d43e629fc7e4872e0c46f8c0e9b131ca68ba87b81cd9cd6e,before,红豆,"[2, 2]","[457, 280]",,False,,,,,
+guide9,guide-31-3,3-1,056-selector.png,4d50e2384d89b86d69fc5a14cb112441a1d4305ea650c9bec5a5f77481b02c08,measured,红豆,"[2, 2]","[457, 280]","[447.5, 269.75]",True,"[447.41, 269.63]",False,1.0,14.125,0.15
+repair3,repair-24-1,2-4,009-pre-drop.png,6c16c2defbc468e91d36add70ea37a3cbeeb190322daa2010b4adb5457be7683,before,讯使,"[1, 5]","[429, 536]",,False,,,,,
+repair3,repair-24-1,2-4,010-selector.png,baafa2d297be7b7b575b2453c5d0ef914d3110abcc363869e1678b38ffa12c39,measured,讯使,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+repair3,repair-24-1,2-4,013-pre-drop.png,ffead7d6b23ffe16ca617c6bd75760557fe4b2066b075e941ea4a64ef3ab6e9a,before,克洛丝,"[2, 4]","[524, 417]",,False,,,,,
+repair3,repair-24-1,2-4,014-selector.png,cde4650661fdc59ec460bcf37dcb1e536abf5f8863d0272418a69313c49d2762,measured,克洛丝,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.14, 431.74]",False,1.0,15.071,0.295
+repair3,repair-24-1,2-4,025-pre-drop.png,97c021486d5c24418ec1ce272ef909f58306dbdef2c485d42a5ba0e3abad9f1b,before,夜莺,"[2, 5]","[517, 514]",,False,,,,,
+repair3,repair-24-1,2-4,026-selector.png,ddb6f70e07a3ee96323db328b9844b272baa9cff74201d5c2ed42c66187d856d,measured,夜莺,"[2, 5]","[517, 514]","[521.5, 531.5]",True,"[521.06, 532.02]",True,1.0,18.472,0.681
+repair3,repair-24-1,2-4,033-pre-drop.png,5c44fe1ae90bbf6eda996a644dbeb10d110eb02ac2be9e75d20df406e763a50a,before,蛇屠箱,"[1, 3]","[449, 357]",,False,,,,,
+repair3,repair-24-1,2-4,034-selector.png,e704d45e75b9b4b239a36aed4b0fc4478ce2898a9fa0d17374ec729e2dd415a2,measured,蛇屠箱,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.2]",False,1.0,12.881,0.355
+repair3,repair-24-1,2-4,037-pre-drop.png,8034d8cc3c42143c9e489074c07a42f2614f27a84940181ad0bda514f0b7543b,before,艾雅法拉,"[5, 3]","[828, 301]",,False,,,,,
+repair3,repair-24-1,2-4,038-selector.png,71afbc6c73a288d882ee9c0c7c9338d691db3db3c7009206c1b268d50d2ff178,measured,艾雅法拉,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+repair3,repair-24-1,2-4,041-pre-drop.png,cbd10bb4c9f842a6e0a683b8cb9ab93d88592fb51118cb6ef53610644ea2e2f1,before,棘刺,"[2, 2]","[544, 271]",,False,,,,,
+repair3,repair-24-1,2-4,042-selector.png,9b2403f9b67a643d0bf5610ec41da51c0c0450f1697ba76bc3bc0b00bc77bbf7,measured,棘刺,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.31]",False,1.0,12.521,0.33
+repair3,repair-24-1,2-4,045-pre-drop.png,44f0a27bb1575550891263af544bdd5f55650446b14192f55de846e87ceb16f7,before,能天使,"[2, 3]","[529, 329]",,False,,,,,
+repair3,repair-24-1,2-4,046-selector.png,9d21fb58d5ea4dad9dd684fec52e9919560e4bce9a1695ab281842f55c7428f6,measured,能天使,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.58, 341.66]",False,1.0,13.156,0.349
+repair3,repair-24-1,2-4,049-pre-drop.png,0a00191464925f76fd5e178861278232bb4ed500ff162da011e10f0faabd79cf,before,红豆,"[1, 4]","[439, 442]",,False,,,,,
+repair3,repair-24-1,2-4,050-selector.png,91cc4d2c794982107328a13d7870bbb56a1d5fdc627571b30626da06ac3f5b01,measured,红豆,"[1, 4]","[439, 442]","[427.75, 439.5]",True,"[427.75, 439.34]",False,1.0,11.56,0.16
+repair3,repair-24-1,2-4,061-pre-drop.png,126e168efd089971f809d73143d7eebe2907e266c3652f406c367340c0f9a64e,before,塞雷娅,"[4, 2]","[725, 252]",,False,,,,,
+repair3,repair-24-1,2-4,062-selector.png,7a3a258808d958961d27da6cf6b1a9f74909e3b5a45eba64174ea143492df023,measured,塞雷娅,"[4, 2]","[725, 252]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.154,0.381
+repair3,repair-24-2,2-4,009-pre-drop.png,6b89cb99f8f3baa99b2ac5b600a59e31e3ab1efaea5a582ad6926812608e6255,before,讯使,"[1, 5]","[429, 536]",,False,,,,,
+repair3,repair-24-2,2-4,010-selector.png,f024377211f144a3139fa0fb2237b80d692c2c417859eda2b8f26b8a446c0417,measured,讯使,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+repair3,repair-24-2,2-4,014-pre-drop.png,5084b2e12ab87fc16eabfc8eb1eed481e499978ab1dcb035cdbcb56e05575e04,before,克洛丝,"[2, 4]","[524, 417]",,False,,,,,
+repair3,repair-24-2,2-4,015-selector.png,2f9f36674b2c4d141a40118b1d8274157dd19174d978dfbba32083c8dad4d004,measured,克洛丝,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.14, 431.74]",False,1.0,15.071,0.295
+repair3,repair-24-2,2-4,027-pre-drop.png,a7bda36a434df7e33c667c400a283d902afa1e57d9ff1464877e4dc230aac39e,before,夜莺,"[2, 5]","[517, 514]",,False,,,,,
+repair3,repair-24-2,2-4,028-selector.png,e1f4873327f1783ef968bbeaa1ebefd92dd80786467184d373e024195536e174,measured,夜莺,"[2, 5]","[517, 514]","[521.5, 531.5]",True,"[521.06, 532.02]",True,1.0,18.472,0.681
+repair3,repair-24-2,2-4,036-pre-drop.png,ff89a49707631bd11d23beec19433977e4105c1d2d1de94f5b6a11d3c847f71c,before,蛇屠箱,"[1, 3]","[449, 357]",,False,,,,,
+repair3,repair-24-2,2-4,037-selector.png,e241913875296fb11759659e1398c49b363fc5efbb37d535146292782532757b,measured,蛇屠箱,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.2]",False,1.0,12.881,0.355
+repair3,repair-24-2,2-4,040-pre-drop.png,5ed9468b8f566c45a07ba99748b634187be276755e69cbd462002fd26419cbce,before,能天使,"[2, 3]","[529, 329]",,False,,,,,
+repair3,repair-24-2,2-4,041-selector.png,36637a59626d3a58af77f368a86511a9e4ca78fee3f0bc16e5461a5c059c679f,measured,能天使,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.65]",False,1.0,13.144,0.357
+repair3,repair-24-2,2-4,046-pre-drop.png,6c5800f2ed9e1f8be1f82050dd8d717961d9180013c61cc083b7f5f0c254ffc6,before,棘刺,"[2, 2]","[544, 271]",,False,,,,,
+repair3,repair-24-2,2-4,047-selector.png,de1ed6843dfa6826546c7130732347a434978125241e092bb03081471efe97fd,measured,棘刺,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.3]",False,1.0,12.53,0.336
+repair3,repair-24-2,2-4,050-pre-drop.png,b09bb9f7c5e2ba1bf799f1fc92532c7fd6f4b0c9d7f89d776e7670e60efe2428,before,红豆,"[1, 4]","[439, 442]",,False,,,,,
+repair3,repair-24-2,2-4,051-selector.png,7cf2090be5087fabed84f4e682854511ace3ab1dd415b64e6f6941b75c1dec74,measured,红豆,"[1, 4]","[439, 442]","[427.75, 439.5]",True,"[427.74, 439.33]",False,1.0,11.572,0.17
+repair3,repair-24-2,2-4,054-pre-drop.png,a7cd38b2b2684eefbc9641b1838f6901b1a60825a8af59b696f51eeb0196e431,before,玫兰莎,"[4, 3]","[729, 332]",,False,,,,,
+repair3,repair-24-2,2-4,055-selector.png,f3fc6db7cc717012497a0253257035a35b2ce9cb512e9d7ee6971b6797635fde,measured,玫兰莎,"[4, 3]","[729, 332]","[730.75, 324.0]",True,"[730.47, 323.81]",False,1.0,8.321,0.338
+repair3,repair-24-2,2-4,083-pre-drop.png,d3fca2616c365a73f4c332cf14adaa0d58e2d874457f114f109c80d32242139b,before,艾雅法拉,"[5, 3]","[828, 301]",,False,,,,,
+repair3,repair-24-2,2-4,084-selector.png,acc320bf32a3bbb488f25b9c5fe803fb1906ea702737e1c16544471e6a5aafa3,measured,艾雅法拉,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+repair3,repair-24-3,2-4,009-pre-drop.png,24b399f515273cf3352a23eb64f9458fe2c512821ef71e5e1e8438cadcf04407,before,讯使,"[1, 5]","[429, 536]",,False,,,,,
+repair3,repair-24-3,2-4,010-selector.png,b6890683aa1ad997def22957f207c97cff40305cb2e9b5a1b61ee9cdcac5366b,measured,讯使,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+repair3,repair-24-3,2-4,014-pre-drop.png,41a101b52e16e9fb8aa16de8fc94430e16f7d1d2419617b8f9df97d2c8e02228,before,克洛丝,"[2, 5]","[517, 514]",,False,,,,,
+repair3,repair-24-3,2-4,015-selector.png,5dc313e4bd4fdf216514285bee3282c72f97a3f0291ad387c76a508710476c3d,measured,克洛丝,"[2, 5]","[517, 514]","[521.5, 531.5]",True,"[521.09, 532.08]",True,1.0,18.537,0.71
+repair3,repair-24-3,2-4,028-pre-drop.png,529ba8f428d0422d4ef37d7fc842598c2741f8379d614d5b69b022c07cc4768c,before,夜莺,"[2, 4]","[524, 417]",,False,,,,,
+repair3,repair-24-3,2-4,029-selector.png,d2a4c4931f5b04b70ed2aa25f496006dddb9357edcaaf906685b90a648835d98,measured,夜莺,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.73]",False,1.0,15.059,0.3
+repair3,repair-24-3,2-4,037-pre-drop.png,e2869b37a057ea617050492338b21fffc6ec0bb430645b8dbbe3fd3cadd10eae,before,蛇屠箱,"[1, 3]","[449, 357]",,False,,,,,
+repair3,repair-24-3,2-4,038-selector.png,07355de04157d2cc987d501b77f762f478b809a76fba3205bcf25def8664893a,measured,蛇屠箱,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.19]",False,1.0,12.886,0.364
+repair3,repair-24-3,2-4,041-pre-drop.png,f29db7597ca6b4240e575801dc2bfdae27f9d218430291f51c1ab8b77390e5fe,before,能天使,"[2, 3]","[529, 329]",,False,,,,,
+repair3,repair-24-3,2-4,042-selector.png,10bd3f971bde8469f20063e2c15cf2ae0ef40f8d8779ebf989d879b7ea9dfc9f,measured,能天使,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.65]",False,1.0,13.144,0.357
+repair3,repair-24-3,2-4,049-pre-drop.png,f1e6f4ede1c4da6c97d1432f374946bf1d6871f3bfc5332775a1804cb7fc78d8,before,棘刺,"[2, 2]","[544, 271]",,False,,,,,
+repair3,repair-24-3,2-4,050-selector.png,225240df84636164ee213dbcd6e1d40cfa8bdec825dd31666ec560cc56d98a1e,measured,棘刺,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.48, 260.3]",False,1.0,12.53,0.336
+repair3,repair-24-3,2-4,054-pre-drop.png,44593553caff270e3764e3a949a4a0e8eaec1f8dd3dc2cf394bdbce1ccfdc2e9,before,艾雅法拉,"[3, 5]","[624, 507]",,False,,,,,
+repair3,repair-24-3,2-4,055-selector.png,620840073f54b96c09efc1900886ca744e1e4855a5c00bfbfed9e540e89f2b1d,unknown,艾雅法拉,"[3, 5]","[624, 507]",,True,"[629.45, 525.52]",True,1.0,19.305,
+edge3,edge-24-1,2-4,009-pre-drop.png,a44d8e6ec39ca41b39c17982fa1b1667242bab6242c136ab3f181ad5a88e4027,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+edge3,edge-24-1,2-4,010-selector.png,2cb5be9d1db996aa2de71de4cf9401224dd03cba84c9ea9df88de2cc265153d4,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.21]",False,1.0,12.876,0.347
+edge3,edge-24-1,2-4,019-pre-drop.png,ea39f1a69d818243d64f361474d39794dc427b314bf60393e73ef19e2002708b,before,能天使,"[2, 4]","[524, 417]",,False,,,,,
+edge3,edge-24-1,2-4,020-selector.png,900e1dfd294f9dc392fe9c292b576ceecd47a196b49d35115bde3aea75dd3a7e,measured,能天使,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.14, 431.75]",False,1.0,15.081,0.287
+edge3,edge-24-1,2-4,036-pre-drop.png,6a282d4382e7884d6229543362a367897072dcaaf70edf3515b53fe436a32e46,before,夜莺,"[2, 3]","[529, 329]",,False,,,,,
+edge3,edge-24-1,2-4,037-selector.png,2c07b38c3bb860cbc503fb8a39262f245543933d47291062bda6b427b0e43479,measured,夜莺,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.64]",False,1.0,13.134,0.367
+edge3,edge-24-1,2-4,049-pre-drop.png,88b8a089787a7ad82128146edecb7e7b96298167d201468957b905ca728db2b5,before,塞雷娅,"[1, 5]","[429, 536]",,False,,,,,
+edge3,edge-24-1,2-4,050-selector.png,26c57bfc7eef768279b0522968ce0efdd49ec16bb130d0c35afa8cacfd972da2,measured,塞雷娅,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+edge3,edge-24-1,2-4,059-pre-drop.png,67e0b6e7b5eb435a775f92c2ea87ca65b7c8b036662c9569d1400aa2e416f960,before,艾雅法拉,"[2, 5]","[517, 514]",,False,,,,,
+edge3,edge-24-1,2-4,060-selector.png,1d526e51c91f680ae82854d37a1780bc9bad91fe6be121c489b2ee11f371900d,measured,艾雅法拉,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.11, 531.97]",True,1.0,18.434,0.261
+edge3,edge-24-1,2-4,071-pre-drop.png,c0715c3ae9aad4176c879db6a3eb5ca18f6cba3eafca06fbc7cfb270ca9bdeeb,before,煌,"[2, 2]","[544, 271]",,False,,,,,
+edge3,edge-24-1,2-4,072-selector.png,fa6bd3c96a22804de908587495530ddb8caf8086548130bc8d86511c09bbb855,measured,煌,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.47, 260.29]",False,1.0,12.544,0.35
+edge3,edge-24-1,2-4,080-pre-drop.png,722807ec2357329003db84080f82e969ed7e0b34884e708d6a28e40154147c6d,before,棘刺,"[4, 5]","[739, 516]",,False,,,,,
+edge3,edge-24-1,2-4,081-selector.png,180c96ffab24548452c4c1aae08618bc5779721accef45d26bcf0a355665f6d9,measured,棘刺,"[4, 5]","[739, 516]","[741.6625, 518.81]",True,"[741.66, 518.81]",True,1.0,3.869,0.003
+edge3,edge-24-1,2-4,094-pre-drop.png,927b602f8614ca952c6b4318622a14964bc891000ddb0bd8f6586dac6fe5aaaf,before,炎熔,"[5, 3]","[828, 301]",,False,,,,,
+edge3,edge-24-1,2-4,095-selector.png,f4eb1b210a4b43bcde03d0693d4c9efcc61584e1dac1c266d358a92a0ec3ec0e,measured,炎熔,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.12, 314.47]",False,1.0,14.795,0.546
+edge3,edge-24-2,2-4,009-pre-drop.png,8665726846f2a483a81809bb43d3b6970400ea30770e07ad70ef1b57ef78ee8f,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+edge3,edge-24-2,2-4,010-selector.png,e8485e41fbc879d9359fc0200d064f1ae79b48f38956aa513399762a06154f78,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.06, 350.21]",False,1.0,12.876,0.347
+edge3,edge-24-2,2-4,019-pre-drop.png,91e71b219746c40c996e38eaf0c18edb0d1756837c7ebf092f89deeda70480df,before,能天使,"[2, 4]","[524, 417]",,False,,,,,
+edge3,edge-24-2,2-4,020-selector.png,afe69e7e0547717e5950cd83391ae422877656e8642a7e114b0bb77e0e608a3c,measured,能天使,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.75]",False,1.0,15.078,0.282
+edge3,edge-24-2,2-4,035-pre-drop.png,0416f83633c10238cd6ce205be03d59126811fb89d5f1971d383fc1d19d31837,before,夜莺,"[2, 3]","[529, 329]",,False,,,,,
+edge3,edge-24-2,2-4,036-selector.png,3b020a0264d9ea4ca2a71fcf1496f1d343957efd1b7a3645aac42d28024fad88,measured,夜莺,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.64]",False,1.0,13.134,0.367
+edge3,edge-24-2,2-4,048-pre-drop.png,1d7e7ce46246d09e4acbd27dac07e0523c0fdb058fd227e2d156d8b78a94716a,before,塞雷娅,"[1, 5]","[429, 536]",,False,,,,,
+edge3,edge-24-2,2-4,049-selector.png,e4021bdb945b4d75730130f669285c0362be7dd0ce080f9e4e310865f60e2666,measured,塞雷娅,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+edge3,edge-24-2,2-4,057-pre-drop.png,de9be6a8f48e5026af732fbc3355d44d6cc8f951184d04fe3cbce49305379b8f,before,艾雅法拉,"[2, 5]","[517, 514]",,False,,,,,
+edge3,edge-24-2,2-4,058-selector.png,1d4bfcaa48b7d4ff6ae3d6fbabc361658e77f7a306ce246ed1529003cd6d847c,measured,艾雅法拉,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.12, 531.98]",True,1.0,18.446,0.264
+edge3,edge-24-2,2-4,069-pre-drop.png,0f1896894ff17328ce0a4d613a64b2c477db42398b753703ed2ec4977ef9b28e,before,煌,"[2, 2]","[544, 271]",,False,,,,,
+edge3,edge-24-2,2-4,070-selector.png,b2602886ebcfebe463c006957095d3f4a4ad3c5326073cab19358a10fd39f683,measured,煌,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.47, 260.29]",False,1.0,12.544,0.35
+edge3,edge-24-2,2-4,079-pre-drop.png,94c93a1a7c94edfcf37d5f307eb7646a5049f17c3485cc5d75bacbac4a3b9b1e,before,棘刺,"[4, 5]","[739, 516]",,False,,,,,
+edge3,edge-24-2,2-4,080-selector.png,d78e5cbefbe059a096cd348f786484bc5008b35f481638fe724207f92506ec5c,measured,棘刺,"[4, 5]","[739, 516]","[741.6625, 518.81]",True,"[741.66, 518.81]",True,1.0,3.869,0.003
+edge3,edge-24-2,2-4,093-pre-drop.png,3f4a5f37fa93735e3f5429a3d78ea97e91a2b5f7df575ce25d21cdef2736167f,before,炎熔,"[5, 3]","[828, 301]",,False,,,,,
+edge3,edge-24-2,2-4,094-selector.png,6279291e6036bf74a91a2c9580759b9f6fd4488375f955ddb07d0e24efcab11a,measured,炎熔,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.47]",False,1.0,14.799,0.543
+edge3,edge-24-3,2-4,009-pre-drop.png,c6cc9da4630178f7bc831d6db975e3e4bdf0dcdb6dcd20f93f6b3b61982e68eb,before,讯使,"[1, 3]","[449, 357]",,False,,,,,
+edge3,edge-24-3,2-4,010-selector.png,af1214329fdfa62e5b43af03811426d43960c4385c45b6c1ae472d4bf9ff7733,measured,讯使,"[1, 3]","[449, 357]","[438.25, 350.5]",True,"[438.05, 350.21]",False,1.0,12.884,0.352
+edge3,edge-24-3,2-4,020-pre-drop.png,3a0a67f1c895630f63ee5a2274016feec7e4ef94d4054e8c3a39c105896910a6,before,能天使,"[2, 4]","[524, 417]",,False,,,,,
+edge3,edge-24-3,2-4,021-selector.png,3efa6532e4343988c1ba38905a2d443465b8c4b0fcbcbf4cb067f5701c9a6073,measured,能天使,"[2, 4]","[524, 417]","[527.0, 432.0]",True,"[527.13, 431.75]",False,1.0,15.078,0.282
+edge3,edge-24-3,2-4,038-pre-drop.png,d78e8850c54407cd49689ab7c812a3337a1dfb831ac210326e36c552fcf4f341,before,夜莺,"[2, 3]","[529, 329]",,False,,,,,
+edge3,edge-24-3,2-4,039-selector.png,5743ff2a0f3a91bf332ca0243f05e35fbc236b9c58bbe72c9de78d8cdd7aac98,measured,夜莺,"[2, 3]","[529, 329]","[532.5, 342.0]",True,"[532.57, 341.64]",False,1.0,13.134,0.367
+edge3,edge-24-3,2-4,048-pre-drop.png,05a53db262a25106f0fc0883f856924e3ec8ead365b61a5e1b5a04c018d7b994,before,塞雷娅,"[1, 5]","[429, 536]",,False,,,,,
+edge3,edge-24-3,2-4,049-selector.png,81651ae22b2dc1287b64796d1f2bd00f3fa12b7c04c1ff5e9d8daea1c066db95,measured,塞雷娅,"[1, 5]","[429, 536]","[416.5, 538.25]",False,,,,,
+edge3,edge-24-3,2-4,059-pre-drop.png,969f6e221b62920d9ed9ab7d5224e50d92834381e5545e0561b458004017e845,before,艾雅法拉,"[2, 5]","[517, 514]",,False,,,,,
+edge3,edge-24-3,2-4,060-selector.png,6f9901f788c68a58c034792bd8cf910fdbb940a7532d559c4b8b421d8d3d6dbd,measured,艾雅法拉,"[2, 5]","[517, 514]","[521.25, 531.75]",True,"[521.12, 531.96]",True,1.0,18.427,0.247
+edge3,edge-24-3,2-4,070-pre-drop.png,677e443e2191efc9e5e3bfabbb50195b1e8df0dda1a7e084895569d22ffc25ab,before,煌,"[2, 2]","[544, 271]",,False,,,,,
+edge3,edge-24-3,2-4,071-selector.png,e8490b1bc7371cee02112da91f09ba92bdf7d500fac86b2a55cc5483d4028595,measured,煌,"[2, 2]","[544, 271]","[537.75, 260.5]",True,"[537.49, 260.31]",False,1.0,12.516,0.322
+edge3,edge-24-3,2-4,080-pre-drop.png,d44ddd64a5cc7e17ac901a3f51df54dc74feabc8ff0a83f5f2795adc4db1703d,before,棘刺,"[4, 5]","[739, 516]",,False,,,,,
+edge3,edge-24-3,2-4,081-selector.png,fcded2afd6fa89cfad3b5dfa0875e3817961348d415ad0c2016fa8fcc8747457,measured,棘刺,"[4, 5]","[739, 516]","[741.6625, 518.81]",True,"[741.66, 518.81]",True,1.0,3.869,0.003
+edge3,edge-24-3,2-4,095-pre-drop.png,37fdbecd4dd0c582d687bba1b1514dde42dfe16bd9ea39061f77a28f4ee8dded,before,炎熔,"[5, 3]","[828, 301]",,False,,,,,
+edge3,edge-24-3,2-4,096-selector.png,c024d1d05f5e32f0d29ad31058aa0f28743c60376a56b3fe48c1d7569e7c8484,measured,炎熔,"[5, 3]","[828, 301]","[834.25, 315.0]",True,"[834.13, 314.46]",False,1.0,14.79,0.553
+lanes3,lane-31-1,3-1,009-pre-drop.png,6959739f043fd74177a5608bcddc5d280e00419f7af86f9f9ad40095791393f3,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+lanes3,lane-31-1,3-1,010-selector.png,2cab1d75a494d6f361a4b123f33d77f2bb763828a8bf0167decbcc76557f8aa2,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.12, 304.81]",False,1.0,13.811,0.581
+lanes3,lane-31-1,3-1,014-pre-drop.png,4ba9f67a92ac831bb3a3ee3699b42242fc6e7da1eb1e7c950de567f5790f0af1,before,克洛丝,"[6, 4]","[838, 392]",,False,,,,,
+lanes3,lane-31-1,3-1,015-selector.png,b46c96e3dfc39697b919902579afe4df5edee09d5eac5b8282367e2a79a69225,measured,克洛丝,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.28, 407.64]",False,1.0,17.251,0.361
+lanes3,lane-31-1,3-1,024-pre-drop.png,8d2398221e73a6760faa501746e8534e3b69e7a098644c909588a0e32254af8f,before,能天使,"[5, 2]","[721, 230]",,False,,,,,
+lanes3,lane-31-1,3-1,025-selector.png,99a6e36ea7955afdfdf797df42767f61d05564e30eff3f99b69c8525e185e54d,measured,能天使,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.855,0.381
+lanes3,lane-31-1,3-1,034-pre-drop.png,9000ba511f6109dbfd14bf86a6a0d3e5b8b04e8eba630cf12e7281a17c26b15a,before,夜莺,"[7, 2]","[919, 208]",,False,,,,,
+lanes3,lane-31-1,3-1,035-selector.png,4b1b1856283fa6c21987ab87a80ec8aa653cf6c4e6caa35c1a427234c6281be3,measured,夜莺,"[7, 2]","[919, 208]","[925.5, 220.25]",True,"[925.5, 220.26]",False,1.0,13.877,0.01
+lanes3,lane-31-1,3-1,041-pre-drop.png,7bd52bf4c3b2b1b90a21a3f30954617052336ec90f70f8f637f1d45af07d1f60,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+lanes3,lane-31-1,3-1,042-selector.png,15afe39d4e72737f48701022e5df28906cecff5a7a1a8918367f1bd27b6792e2,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.67, 399.13]",False,1.0,13.248,0.496
+lanes3,lane-31-1,3-1,048-pre-drop.png,d722f415da9a79227fa77f2d99dfa3e83bb89ec7e163ba1b8be133854409d00f,before,棘刺,"[6, 2]","[819, 242]",,False,,,,,
+lanes3,lane-31-1,3-1,049-selector.png,9a9848ee58ca0ea9e38f88745d973f092c13b79494c6891f5707fe799c41fb86,measured,棘刺,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.11, 230.72]",False,1.0,12.383,0.143
+lanes3,lane-31-1,3-1,056-pre-drop.png,5323b558e61daf92e79cd6e8a3e0e5e73669f3d7e388441cb98e07de1d69763a,before,艾雅法拉,"[3, 2]","[535, 250]",,False,,,,,
+lanes3,lane-31-1,3-1,057-selector.png,9ea7c9692cf045fd5cb5997620b024d0fd991803ad687beb7c005605a887423b,measured,艾雅法拉,"[3, 2]","[535, 250]","[537.75, 260.5]",True,"[537.51, 260.32]",False,1.0,10.621,0.3
+lanes3,lane-31-1,3-1,067-pre-drop.png,704cc4931c47d354a88fcba3e481b6ba6ccd81ea8809fe2c7821b1168b64b6cc,before,塞雷娅,"[5, 4]","[734, 419]",,False,,,,,
+lanes3,lane-31-1,3-1,068-selector.png,9042ea6a3b23263b6281bb267c7ee6167552d7a49ddee5c7f2563cdab1a9ce56,measured,塞雷娅,"[5, 4]","[734, 419]","[735.75, 416.25]",True,"[735.73, 415.93]",False,1.0,3.524,0.321
+lanes3,lane-31-2,3-1,009-pre-drop.png,c78003774eb1b54400e99eb1ad4249d3dc5882de18e895fbf6b05fcb0d9696f8,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+lanes3,lane-31-2,3-1,010-selector.png,bc9ca48e92190003bb894a3eb4d2f6b7030a87f68d7b3ed3be0cb825703e1117,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.12, 304.81]",False,1.0,13.811,0.581
+lanes3,lane-31-2,3-1,014-pre-drop.png,5dbd141f37bd5eaf30aa5bf07a2bf61756f32a42e195a61a096a672d714bc648,before,克洛丝,"[6, 4]","[838, 392]",,False,,,,,
+lanes3,lane-31-2,3-1,015-selector.png,dbed76bd5733ef2a7aa133c78bc3ed538bb84e6cf7464ad321f822ef3f9a8fe1,measured,克洛丝,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.28, 407.64]",False,1.0,17.251,0.361
+lanes3,lane-31-2,3-1,025-pre-drop.png,87d77f8622f50f0c76cb66bb98a725692410a677936cb33d9f2a2435ff8a4115,before,能天使,"[5, 2]","[721, 230]",,False,,,,,
+lanes3,lane-31-2,3-1,026-selector.png,213af4d091afcb7234c946e969d7d14a1ab253d16f0c50a38463de2803b339c6,measured,能天使,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.87]",False,1.0,11.855,0.381
+lanes3,lane-31-2,3-1,034-pre-drop.png,2f0666321fbd03da5f59ba9890f413b7278488426148eef937b29021d4995357,before,夜莺,"[7, 2]","[919, 208]",,False,,,,,
+lanes3,lane-31-2,3-1,035-selector.png,781bd61fede1faece1547ed581f9da04e104923c0865747fc8fd449c609843c5,measured,夜莺,"[7, 2]","[919, 208]","[925.5, 220.25]",True,"[925.5, 220.26]",False,1.0,13.877,0.01
+lanes3,lane-31-2,3-1,040-pre-drop.png,ef2621e1528ea6e336c674491aa7edc549bfa1169116b6b55a992251163ad80c,before,蛇屠箱,"[6, 2]","[819, 242]",,False,,,,,
+lanes3,lane-31-2,3-1,041-selector.png,250b4c082590eb177cda1fe3e3b0923a04f672167ab3c14ac483a9ae1138da27,measured,蛇屠箱,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.09, 230.71]",False,1.0,12.384,0.165
+lanes3,lane-31-2,3-1,047-pre-drop.png,bac1c7f1813e76ccb92fa53666494738d599832e93b5bc2d872cb42fbdc50269,before,棘刺,"[7, 4]","[946, 403]",,False,,,,,
+lanes3,lane-31-2,3-1,048-selector.png,4ca77bb47e867baad76eb5c380ae101f0c40ee23b98e78aaf15e36d893f35c99,measured,棘刺,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.6, 399.07]",False,1.0,13.199,0.587
+lanes3,lane-31-2,3-1,056-pre-drop.png,6e0ce764126876bf621056d9afa05e3bfb035ae01de619487225a4fa161b220a,before,艾雅法拉,"[4, 4]","[625, 409]",,False,,,,,
+lanes3,lane-31-2,3-1,057-selector.png,55af3e0092b7f2224a5e2c41d9c47c3085632d06044f1b51c6d48206a939c729,measured,艾雅法拉,"[4, 4]","[625, 409]","[629.75, 424.5]",True,"[629.74, 423.94]",False,1.0,15.674,0.56
+lanes3,lane-31-2,3-1,065-pre-drop.png,ab73db845ac11432ef763ba32e936a847b5f5285040c357b9a393a92c0781426,before,塞雷娅,"[6, 3]","[828, 322]",,False,,,,,
+lanes3,lane-31-2,3-1,066-selector.png,364012215c94cc437e5c89b2a23dad70e63b48ba2f28f063d9e44462b4804426,measured,塞雷娅,"[6, 3]","[828, 322]","[834.25, 315.0]",True,"[834.1, 314.48]",False,1.0,9.683,0.541
+lanes3,lane-31-3,3-1,009-pre-drop.png,2b5fb4bbde7f73ff997d8b72bde69881931af0c1ec7e2451825816b056be61cd,before,讯使,"[7, 3]","[930, 313]",,False,,,,,
+lanes3,lane-31-3,3-1,010-selector.png,fb9729be173a26ed5f2ed3f4176c4c968cac5d355a6e0b627a3b2d7ac32c7180,measured,讯使,"[7, 3]","[930, 313]","[941.5, 305.25]",True,"[941.12, 304.81]",False,1.0,13.811,0.581
+lanes3,lane-31-3,3-1,015-pre-drop.png,832f085894e03af236955eeddfc01fa1147456a6ede8a9c10abe010b74f5f577,before,克洛丝,"[6, 4]","[838, 392]",,False,,,,,
+lanes3,lane-31-3,3-1,016-selector.png,f00b2a9b4d9364a3c445df2a9a66e971a117baf120feba77ce87505245a842fb,measured,克洛丝,"[6, 4]","[838, 392]","[845.25, 408.0]",True,"[845.28, 407.64]",False,1.0,17.251,0.361
+lanes3,lane-31-3,3-1,025-pre-drop.png,d3cd34bb76ff31fb846af1d90191af0ef876f94eb3eeb6f84f0c44e85d3c95a5,before,能天使,"[5, 2]","[721, 230]",,False,,,,,
+lanes3,lane-31-3,3-1,026-selector.png,1d93911136ed0cc5d9bed63edec3dc38b2417f8df7860d01611bb9f95077e74a,measured,能天使,"[5, 2]","[721, 230]","[725.75, 241.25]",True,"[725.73, 240.88]",False,1.0,11.864,0.371
+lanes3,lane-31-3,3-1,035-pre-drop.png,958ae7442e0f241b738d346315779f5be9caaab48bf5b43e373069f0191eeeef,before,夜莺,"[7, 2]","[919, 208]",,False,,,,,
+lanes3,lane-31-3,3-1,036-selector.png,ce5cba987aabe4ac07a73dec619f059979a5e189721f55f3240ba5f87c78e96e,measured,夜莺,"[7, 2]","[919, 208]","[925.5, 220.25]",True,"[925.5, 220.27]",False,1.0,13.885,0.02
+lanes3,lane-31-3,3-1,042-pre-drop.png,1fb39d6659919a8aa2d54fe68753e16771181251e92703dec8eb95ddaad5dc65,before,蛇屠箱,"[7, 4]","[946, 403]",,False,,,,,
+lanes3,lane-31-3,3-1,043-selector.png,5a7f8a47394ec2ba02d57dfe95d623a966296d3c6f9e0a828d8d38ab0969988a,measured,蛇屠箱,"[7, 4]","[946, 403]","[959.0, 399.5]",True,"[958.67, 399.13]",False,1.0,13.248,0.496
+lanes3,lane-31-3,3-1,049-pre-drop.png,11b3e9b4e4c0ebeaf4ef6ad0f73ec31670159431a2215f63c419d005b59c48c7,before,棘刺,"[6, 2]","[819, 242]",,False,,,,,
+lanes3,lane-31-3,3-1,050-selector.png,b3edd1167b72e6980a93e8fe7324efaafb9a603220c0f5a455fcd11cc0b02aa5,measured,棘刺,"[6, 2]","[819, 242]","[824.25, 230.75]",True,"[824.09, 230.71]",False,1.0,12.384,0.165
+lanes3,lane-31-3,3-1,057-pre-drop.png,98e612803db2d853452531e496ccf790bc8f7e1a290c6979004d8e52aeb95667,before,艾雅法拉,"[4, 4]","[625, 409]",,False,,,,,
+lanes3,lane-31-3,3-1,058-selector.png,f6e6ecd2c40cf792161fc9b876e9fac38f96df6eb112da0be64ae3d45d491821,measured,艾雅法拉,"[4, 4]","[625, 409]","[629.75, 424.5]",True,"[629.74, 423.94]",False,1.0,15.674,0.56
+lanes3,lane-31-3,3-1,066-pre-drop.png,d470d056333f05af5db8e069751bc67e32ecb857525bb46d99649794813dc7a0,before,塞雷娅,"[6, 3]","[828, 322]",,False,,,,,
+lanes3,lane-31-3,3-1,067-selector.png,5cf5ba236ecb846bb89e14a4f17bd4f3bfd6743714606dc2f24b9ab51836da03,measured,塞雷娅,"[6, 3]","[828, 322]","[834.25, 315.0]",True,"[834.1, 314.47]",False,1.0,9.691,0.551

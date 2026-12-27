@@ -1,4 +1,60 @@
-# 明日方舟 · 多模态 GUI Agent 课程项目
+# 明日方舟 · 多模态 GUI Agent
+
+[技术报告](course/report.pdf) · [实机运行附录](course/trace.pdf) · [80 局逐局数据](runs/comparison/episodes.csv) · [视觉评测](runs/vision56/report.md) · [代码和资料来源](docs/两轮实验-代码与资料来源.md) · [演示与下载](https://github.com/aliensco/gui-agent-for-gaming/releases/tag/arknights-cv-80-v1)
+
+在官服演习中，先用截图识别费用、卡栏、耐久与地形。空间角色筛选可部署位置，费用角色确定出人顺序与预留，执行器复拍当前局面并校验输入。下一步取决于费用变化、卡片消失、血条与部署余位等回执。地图、干员库和可选方向来自已标定的范围。
+
+## 先看一次实战
+
+![3-1 第八次部署后的回执](runs/lanes3/runs/lane-31-3/068-feedback.png)
+
+3-1 复测中，讯使开局守中路，克洛丝向上覆盖三排，第二名狙击提前上场。夜莺的默认范围可覆盖克洛丝与三处主要阻挡位，能天使在范围外。[六局的射程和时间对照](runs/coverage/three-lanes/README.md)列出失守与成功样本。复测同时调整了位置候选、朝向、先后次序与提示，不能从三次三星推断某一项独立有效。
+
+- 只看视频可下载 [3-1 三星演示包](https://github.com/aliensco/gui-agent-for-gaming/releases/download/arknights-cv-80-v1/demo-3-1.zip)，解压后打开 `打开3-1复盘.html`。包含八步回执和一局脱敏实录。
+- 克隆仓库或解压源码后，双击 [从这里开始.html](从这里开始.html)。子页面含 [B 岗视觉验收](course/B-视觉验收表.html)、[逐步决策](runs/action-walk/index.html)、[同帧复问](runs/skill-pairs/index.html)、[80 局对照](runs/comparison/index.html)。请用本地浏览器打开 HTML，GitHub 文件页只显示源码。
+- [提交用 ZIP](https://github.com/aliensco/gui-agent-for-gaming/releases/download/arknights-cv-80-v1/course-submission.zip)是冻结的课程快照，内含报告、SKILL.md、程序、事件日志和预览。单独解压后在其根目录运行 `python -B verify_submission.py`。如需替换首页，请看 [提交说明](course/提交前先读.txt)。
+
+## 实验边界
+
+| 试验 | 启动 | 自主通关 | 其中三星 | 失败 | 中断 |
+|---|---:|---:|---:|---:|---:|
+| [首轮](runs/formal28-stats/report.md) | 28 | 25 | 21 | 0 | 3 |
+| [第二轮](runs/round2c-stats/report.md) | 28 | 15 | 5 | 10 | 3 |
+| [固定脚本，无模型调用](runs/fixed6/summary.json) | 6 | 3 | 3 | 0 | 3 |
+| [攻略规则](runs/guide9/summary.json) | 9 | 6 | 2 | 2 | 1 |
+| [换防复测](runs/repair3/summary.json) | 3 | 2 | 2 | 0 | 1 |
+| [边界识别复测](runs/edge3/summary.json) | 3 | 3 | 3 | 0 | 0 |
+| [三路防守复测](runs/lanes3/summary.json) | 3 | 3 | 3 | 0 | 0 |
+
+两轮的编队、关卡与操作条件有差异。第二轮训练由 2/8 胜变为 8/8 胜，[四条变体](runs/lineage/README.md)入选。冻结后在 2-4 上分轴组 2/3、交叉组 0/3，双侧 Fisher 检验 p = 0.40。现有样本没有证实协同进化提高了留出关胜率。工程复测使用已见地图并单列统计。首轮第九局保留操作者反馈的三星说明，按登记协议计中断。
+
+## 复核与开发
+
+Python 3.12，仓库根目录运行。第一条仅使用标准库。它读取已登记的 80 局记录、41 组同帧对照和视觉测量值，重新计算报告表格。完整测试依赖见 `requirements-gui.txt`。
+
+```sh
+python -B -m ark.paper_check
+python -m pip install -r requirements-gui.txt
+python -m unittest discover -v
+```
+
+| 模块 | 实现和证据 |
+|---|---|
+| A · 决策 | [模型接入](ark/brain.py) · [双角色仲裁](agents/coordinator.py) · [实战策略](ark/round2.py) |
+| B · 视觉 | [费用 OCR](ark/real_digits.py) · [坐标](ark/round2_maps.py) · [边界拟合](ark/clip_geometry.py) · [选向复核](runs/arrow-audit/README.md) · [图像质量](runs/vision56/quality/README.md) |
+| C · 交互 | [雷电与 ADB](docs/ark.md) · [部署与复拍](ark/transfer.py) · [蓝叠平台](docs/c-bluestacks.md) |
+| D · Skill | [规则目录](skills/ark) · [选拔与冻结](ark/round2_select.py) · [攻略转化](docs/攻略与同帧对照.md) |
+| E · 实验 | [登记与复核](ark/adb_study.py) · [报告复算](runs/paper-check/README.md) · [实验说明](docs/课程实验说明.md) |
+
+仓库包含可运行源码、校准图、全部正式和补充事件日志、预览及选取的原始回执。完整分辨率的 4,852 张脱敏截图在 [Release](https://github.com/aliensco/gui-agent-for-gaming/releases/tag/arknights-cv-80-v1) 按局分包。查 [分包索引](course/frames-index.csv)，可按局号选取，见 [下载及校验](course/README.md)。保留分段录像的元数据，仅分发 3-1 一局视频。依赖全量视频的逐帧核验需要本地原归档。盲读标签由视觉助手提供，尚缺独立人工复标。
+
+本分支从团队最新的蓝叠版合入实战部分，课程快照在原始版本 [1224feb](https://github.com/aliensco/gui-agent-for-gaming/tree/1224feb2361fcb9f310f6dcdbd723055d99dca0c) 上完成。上游接口和课设新增部分见[贡献边界](docs/两轮实验-代码与资料来源.md)。组员暂用 A–E，AI 辅助范围见报告。游戏画面和外部材料的权利归各自权利人。
+
+## 实机入口与限制
+
+[雷电联调](docs/ark.md) · [DeepSeek 配置](docs/ark-model.md) · [标定](docs/ark-calibrate.md) · [操作范围](docs/ark-device.md) · [B 岗合成自测](docs/vision.md)
+
+实机试验采用雷电 9.1、1280 × 720 和官服演习。默认离线，`python -m ark doctor --frames` 仅做设备和采集检查。模型请求可能计费，密钥只存放在本机。操作游戏前需确认环境允许自动演习，核实关卡和编队。请勿提交登录画面、未脱敏实录、身份信息、凭据或私有课件。
 
 ## 在蓝叠上运行 DeepSeek
 
@@ -7,7 +63,7 @@
 - `python -m agents.play` 使用蓝叠窗口，默认只采集本地预览。`--deepseek` 开启付费看图建议，另加 `--execute` 才发送鼠标操作。先装 `requirements-gui.txt` 并按指南标定裁剪。该入口独立于 G0–G3。
 - `python main.py` 仍是合成战场的双角色联调入口，默认使用离线模型。下面的步骤不会操作桌面。
 
-## 第一次运行
+## 原型联调
 
 推荐 Python 3.12。Windows PowerShell 在仓库根目录运行以下命令，无需激活环境。
 
@@ -23,7 +79,7 @@ macOS / Linux 用 `python3 -m venv .venv`，然后以 `.venv/bin/python` 代替�
 
 打开终端末尾的 `runs/demo/<局号>/`。应有 3 张合成 PNG、12 条事件的 events.jsonl、决策记录 decisions.jsonl 和 result.json。第一次在 [2,2] 放置标记，第二次在 [4,3] 放置标记。绿色块触发演示结算。可用 `--run-id mytest01` 固定局号，重复编号会拒绝写入。
 
-**演示的 win 只说明流程跑通**。头像由色块代替，数值是样例，两个候选位置固定，未模拟战斗或朝向。真实 OCR、实机鼠标、种群变异与实测分析由各岗位接入。禁止用 demo 数据计算作业成绩或战斗胜率。
+**演示的 win 只说明流程跑通**。头像由色块代替，数值是样例，两个候选位置固定，未模拟战斗或朝向。实际演习结果见本文开头的独立实验表。禁止用 demo 数据计算作业成绩或战斗胜率。
 
 ## 认领和联调
 
@@ -37,7 +93,7 @@ macOS / Linux 用 `python3 -m venv .venv`，然后以 `.venv/bin/python` 代替�
 
 看 [接口与字段](docs/interfaces.md)、[各岗第一项任务与验收](docs/tasks.md) 和 [一局样例](examples/events.jsonl)。先在自己的目录新增实现，保留 Demo 类作为同伴测试替身。A 在组装入口切换对象。接口变更同步更新字段、样例、测试，并通知调用方。
 
-建议各自从 main 建分支，例如 `git switch -c feat/b-vision`。提交前跑一次全部测试。推送后通过 PR 合并。不要提交真实帧、录像、API 密钥、课件或个人信息。正式接入前确认测试环境允许自动操作，限制窗口并设置紧急停止。
+建议各自从 main 建分支，例如 `git switch -c feat/b-vision`。提交前跑一次全部测试。推送后通过 PR 合并。新增材料须经过团队核对并脱敏，严禁提交原始私有截图、密钥、私人课件与个人信息。正式接入前确认测试环境允许自动操作，限制窗口并设置紧急停止。
 
 ## 四组配置
 
@@ -48,4 +104,4 @@ macOS / Linux 用 `python3 -m venv .venv`，然后以 `.venv/bin/python` 代替�
 | G2 | G1 + 人工 Skill | 加载 P1、E1 |
 | G3 | G1 + 冻结的进化 Skill | 暂用 P2、E2 演示文件切换 |
 
-G2 和 G3 已把两份文件传到决策接口。默认 mock 不解析自然语言，结果相同是预期行为。正式实验前 D 要填写真实冻结版本。G0 与 G1 比较整体流程，G1 与 G2 只改变是否加载小组规则。先在训练关交叉配对，再冻结并用原关、新关各测四组。训练记录与正式评测分开。
+G2 和 G3 已把两份文件传到决策接口。默认 mock 不解析自然语言，结果相同是预期行为。原型之外的实机规则与冻结记录见 [规则谱系](runs/lineage/README.md)。G0 与 G1 比较整体流程，G1 与 G2 只改变是否加载小组规则。先在训练关交叉配对，再冻结并用原关、新关各测四组。训练记录与正式评测分开。

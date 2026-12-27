@@ -1,0 +1,81 @@
+{
+  "id": "guide-24-1-5",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "棘刺",
+    "tile": [
+      1,
+      3
+    ],
+    "direction": "up",
+    "frame_id": 44
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 44,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1624,
+          "completion_tokens": 65,
+          "cost_micro_cny": 3768,
+          "elapsed_ms": 1268
+        },
+        "answer": {
+          "frame_id": 44,
+          "reason": "棘刺可用且费用足够，唯一合法空格[1,3]位于左侧要道，朝上可同时覆盖左上入口与蓝门前的纵向通路。",
+          "candidates": [
+            {
+              "operator": "棘刺",
+              "tile": [
+                1,
+                3
+              ],
+              "direction": "up"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1628,
+          "completion_tokens": 53,
+          "cost_micro_cny": 3680,
+          "elapsed_ms": 1175
+        },
+        "answer": {
+          "frame_id": 44,
+          "reason": "费用19，仅棘刺可部署且费用正好19；塞雷娅、煌未就绪，部署后无余费。",
+          "priority": [
+            "棘刺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7448,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "a445f76f229c85310ffe03e90d2f2a07ff237a74387a069228b28489df3e8aa3",
+    "context_sha256": "307122144a0892ed5b1fbe38dbfbec664e35b6ecfb43f488c08157bf4800ff82",
+    "elapsed_ms": 1290,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "棘刺",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "up",
+      "frame_id": 44
+    },
+    "reason": "joint"
+  }
+}

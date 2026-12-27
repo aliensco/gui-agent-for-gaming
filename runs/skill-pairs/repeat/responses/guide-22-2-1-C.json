@@ -1,0 +1,89 @@
+{
+  "id": "guide-22-2-1",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 7
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 7,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1683,
+          "completion_tokens": 79,
+          "cost_micro_cny": 3998,
+          "elapsed_ms": 1769
+        },
+        "answer": {
+          "frame_id": 7,
+          "reason": "仅讯使可部署且费用够，三个要道格中[7,2]最接近右侧蓝门并利于先锋拦截回费。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1687,
+          "completion_tokens": 61,
+          "cost_micro_cny": 3862,
+          "elapsed_ms": 1585
+        },
+        "answer": {
+          "frame_id": 7,
+          "reason": "当前费用11，仅讯使可用且费用10，足以在[7,2]部署先锋回费；部署后需留1费等待，暂不等待。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7860,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "f8a2068fb56f973a7b1bf3e60d150f5998f0a1267d925081f155d92f29ad579d",
+    "context_sha256": "9ba30527ddf2c6ad68c5e71be37593c960b6ceabb0f4abf4c7b638d5af2631c5",
+    "elapsed_ms": 1791,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 7
+    },
+    "reason": "joint"
+  }
+}

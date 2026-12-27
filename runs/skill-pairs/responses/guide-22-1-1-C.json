@@ -1,0 +1,89 @@
+{
+  "id": "guide-22-1-1",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1683,
+          "completion_tokens": 91,
+          "cost_micro_cny": 4094,
+          "elapsed_ms": 1502
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "仅讯使可用；其合法空格为[7,2][7,3][7,4]，其中[7,2]附近红线段最强，优先在此拦截并朝左覆盖来路。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1687,
+          "completion_tokens": 50,
+          "cost_micro_cny": 3774,
+          "elapsed_ms": 1208
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "当前费用11，仅讯使可用且费用10，部署后可留1费；其余干员均不可用。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7868,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "a4449dfbc3990c3a87fba294bb32e28b507db98edbb35b11a8fd30134622d47e",
+    "context_sha256": "7d4fe52aa5a85053fa17ce9fcce6d4ee12338bad94db333e8940e3dd147821e6",
+    "elapsed_ms": 1538,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

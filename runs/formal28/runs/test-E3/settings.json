@@ -1,0 +1,56 @@
+{
+  "model": "deepseek-flash",
+  "max_calls": 20,
+  "max_seconds": 172,
+  "max_age_ms": 12000,
+  "model_timeout": 15,
+  "max_recovery": 0,
+  "drag_px": 165,
+  "calibration": "formal-720p-v1-2-1",
+  "reference_sha256": "1c2d3144f1ad3a8b4b64704c455855c3bbd365f7821aa3bf64a938352a9e2b7f",
+  "profile_sha256": "2437623f9ab6c2784d7491d13bb5573147303e2ad16d8c2c8bdeed4f91fd2ced",
+  "profile": {
+    "stage": "2-1",
+    "projection": [
+      [
+        [
+          4,
+          1,
+          "left"
+        ],
+        [
+          5,
+          1,
+          "left"
+        ]
+      ],
+      [
+        [
+          4,
+          2,
+          "left"
+        ],
+        [
+          5,
+          2,
+          "left"
+        ]
+      ],
+      "蓝门(10,3)，红门(0,1)和(3,3)。上方单行道路连接左右两侧，南邻是高台。"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "mode": "practice"
+  },
+  "speed": 2,
+  "max_placements": 4,
+  "minimum_drag_ms": 1250,
+  "face_tolerance_px": 32,
+  "allow_natural_recovery": true,
+  "recheck": "card+available+cost_non_decrease+slots+life+tile",
+  "skill_execution": "deployment only",
+  "camera": "normal/side",
+  "transport": "Android input"
+}

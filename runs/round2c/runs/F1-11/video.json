@@ -1,0 +1,165 @@
+{
+  "stage": "2-2",
+  "slot": "F1-11",
+  "group": "F",
+  "group_trial": true,
+  "mode": "ark-adb",
+  "events_sha256": "88e1c57086635a5f0062afd348c94e664ba3a9811ccdcae8cad403b04e5bc3e7",
+  "log_outcomes": [
+    "timeout"
+  ],
+  "terminal": "battle",
+  "covers_formation_to_result": false,
+  "stable_badges": null,
+  "source_backup_present": true,
+  "synchronization": {
+    "request_offset_s": 151.277604,
+    "measured_offset_s": 151.188589,
+    "pairs": [
+      {
+        "trial_pts_s": 151.115844,
+        "continuation_pts_s": 0.0,
+        "mae_96x54": 0.409
+      },
+      {
+        "trial_pts_s": 153.206456,
+        "continuation_pts_s": 2.014133,
+        "mae_96x54": 0.381
+      },
+      {
+        "trial_pts_s": 155.212322,
+        "continuation_pts_s": 4.023733,
+        "mae_96x54": 0.338
+      },
+      {
+        "trial_pts_s": 157.254089,
+        "continuation_pts_s": 6.065967,
+        "mae_96x54": 0.328
+      },
+      {
+        "trial_pts_s": 159.2603,
+        "continuation_pts_s": 8.068378,
+        "mae_96x54": 0.286
+      },
+      {
+        "trial_pts_s": 161.2991,
+        "continuation_pts_s": 10.110256,
+        "mae_96x54": 0.288
+      },
+      {
+        "trial_pts_s": 163.357544,
+        "continuation_pts_s": 12.170344,
+        "mae_96x54": 0.294
+      },
+      {
+        "trial_pts_s": 165.413778,
+        "continuation_pts_s": 14.226233,
+        "mae_96x54": 0.337
+      },
+      {
+        "trial_pts_s": 167.455678,
+        "continuation_pts_s": 16.263578,
+        "mae_96x54": 0.361
+      },
+      {
+        "trial_pts_s": 169.460278,
+        "continuation_pts_s": 18.268778,
+        "mae_96x54": 0.598
+      },
+      {
+        "trial_pts_s": 171.500956,
+        "continuation_pts_s": 20.312711,
+        "mae_96x54": 0.581
+      },
+      {
+        "trial_pts_s": 173.506411,
+        "continuation_pts_s": 22.318944,
+        "mae_96x54": 0.531
+      },
+      {
+        "trial_pts_s": 175.529889,
+        "continuation_pts_s": 24.3379,
+        "mae_96x54": 0.524
+      },
+      {
+        "trial_pts_s": 177.537033,
+        "continuation_pts_s": 26.350444,
+        "mae_96x54": 0.524
+      },
+      {
+        "trial_pts_s": 179.559644,
+        "continuation_pts_s": 28.367744,
+        "mae_96x54": 0.522
+      }
+    ],
+    "estimated_overlap_s": 28.772667
+  },
+  "video": {
+    "frame_origin": 0,
+    "time_base": "seconds, start/end relative to primary",
+    "size": [
+      1280,
+      720
+    ],
+    "retained_xywh": [
+      0,
+      46,
+      400,
+      346
+    ],
+    "audio_streams": 0,
+    "source_metadata_removed": true
+  },
+  "clips": [
+    {
+      "filename": "trial.mp4",
+      "capture_request_utc": "2026-12-26T14:48:50.598195+00:00",
+      "source_sha256": "0dc12f27e01c771058d82b5eb17a6ad05f9583a162c79c36d743e9eb020b08df",
+      "source_bytes": 43053524,
+      "frames": 3825,
+      "first_pts_s": 0.0,
+      "last_pts_s": 179.961256,
+      "max_pts_gap_s": 2.996367,
+      "start_s": 0.0,
+      "end_s": 179.961256,
+      "first_hud_s": 31.589111,
+      "last_hud_s": 179.961256,
+      "black_transition_pts_s": null,
+      "terminal": "battle",
+      "first_terminal_pts_s": null,
+      "first_settlement_pts_s": null,
+      "stable_badges": null,
+      "stable_badges_from_s": null,
+      "cutoff_s": null,
+      "masked_frames": 0,
+      "sha256": "3913d6867e18f9e1b22f0bfa6065a3a1d6c5f1534042eab07bd6121f2ae172ee",
+      "bytes": 43051022,
+      "frames_and_pts_checked_against_source": true
+    },
+    {
+      "filename": "continuation.mp4",
+      "capture_request_utc": "2026-12-26T14:51:21.875799+00:00",
+      "source_sha256": "bc827ff7f83b9913e01426391253399d0b08866d26d5e7113c3311a0833dbe6f",
+      "source_bytes": 27028610,
+      "frames": 2820,
+      "first_pts_s": 0.0,
+      "last_pts_s": 117.041878,
+      "max_pts_gap_s": 0.1389,
+      "start_s": 151.188589,
+      "end_s": 268.230467,
+      "first_hud_s": 0.0,
+      "last_hud_s": 117.041878,
+      "black_transition_pts_s": null,
+      "terminal": "battle",
+      "first_terminal_pts_s": null,
+      "first_settlement_pts_s": null,
+      "stable_badges": null,
+      "stable_badges_from_s": null,
+      "cutoff_s": null,
+      "masked_frames": 0,
+      "sha256": "adc7949c7d18354ab0639a181f438a50d0f0ed5b1363305b6a7e1a80792c1c14",
+      "bytes": 27025812,
+      "frames_and_pts_checked_against_source": true
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "target_s": 55,
+    "field": "cost",
+    "images": 26,
+    "readable": 26,
+    "correct": 26,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 55,
+    "field": "slots",
+    "images": 26,
+    "readable": 26,
+    "correct": 26,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 55,
+    "field": "life",
+    "images": 26,
+    "readable": 26,
+    "correct": 26,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 55,
+    "field": "kills",
+    "images": 26,
+    "readable": 26,
+    "correct": 26,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 55,
+    "field": "total",
+    "images": 26,
+    "readable": 26,
+    "correct": 26,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 115,
+    "field": "cost",
+    "images": 21,
+    "readable": 21,
+    "correct": 21,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 115,
+    "field": "slots",
+    "images": 21,
+    "readable": 21,
+    "correct": 21,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 115,
+    "field": "life",
+    "images": 21,
+    "readable": 21,
+    "correct": 21,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 115,
+    "field": "kills",
+    "images": 21,
+    "readable": 21,
+    "correct": 21,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": 115,
+    "field": "total",
+    "images": 21,
+    "readable": 21,
+    "correct": 21,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": "all",
+    "field": "cost",
+    "images": 47,
+    "readable": 47,
+    "correct": 47,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": "all",
+    "field": "slots",
+    "images": 47,
+    "readable": 47,
+    "correct": 47,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": "all",
+    "field": "life",
+    "images": 47,
+    "readable": 47,
+    "correct": 47,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": "all",
+    "field": "kills",
+    "images": 47,
+    "readable": 47,
+    "correct": 47,
+    "missing": 0,
+    "wrong": 0
+  },
+  {
+    "target_s": "all",
+    "field": "total",
+    "images": 47,
+    "readable": 47,
+    "correct": 47,
+    "missing": 0,
+    "wrong": 0
+  }
+]

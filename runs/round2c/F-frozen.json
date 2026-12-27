@@ -1,0 +1,110 @@
+{
+  "data": {
+    "winners": [
+      "P3-F",
+      "E3-F"
+    ],
+    "scores": {
+      "rows_sha256": "2901f1f7d91b791be8bcf4629b4f916e49ef0482a831473a6fbc49872afbdc40",
+      "candidates": {
+        "P2": {
+          "runs": [
+            "F2-01",
+            "F2-00"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 0.7,
+          "kill_ratio": null,
+          "invalid": 1,
+          "key": [
+            1.0,
+            0.7,
+            -1
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "P3-F": {
+          "runs": [
+            "F2-10",
+            "F2-11"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 0.8,
+          "kill_ratio": null,
+          "invalid": 2,
+          "key": [
+            1.0,
+            0.8,
+            -2
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "E1": {
+          "runs": [
+            "F2-00",
+            "F2-10"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 0.6000000000000001,
+          "kill_ratio": null,
+          "invalid": 2,
+          "key": [
+            1.0,
+            0.6000000000000001,
+            -2
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        },
+        "E3-F": {
+          "runs": [
+            "F2-01",
+            "F2-11"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 0.9,
+          "kill_ratio": null,
+          "invalid": 1,
+          "key": [
+            1.0,
+            0.9,
+            -1
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "life_ratio",
+            "-invalid"
+          ]
+        }
+      }
+    },
+    "skills": {
+      "P3-F": "---\nname: arknights-p3-f\ndescription: 明日方舟空间决策，防线补缺。\n---\n\n# 空间候选\n\n- 触发　可以看到防线位置、来敌或阻挡缺口时，仅在同一帧的合法候选中排序。\n- 排序　有可见威胁时，优先覆盖威胁与防线之间未受保护的道路。\n- 备选　当前没有阻挡缺口时考虑高台远程覆盖。医疗只计算友方覆盖。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n",
+      "E3-F": "---\nname: arknights-e3-f\ndescription: 明日方舟费用决策，低费先上。\n---\n\n# 费用候选\n\n- 触发　可用头像、费用和当前部署点数都可读时，仅在同一帧的合法候选中排序。\n- 排序　已有阻挡时优先补齐可支付的远程输出，再为下一位阻挡者留费。\n- 备选　费用相同时优先能处理眼前威胁的干员，均不可支付则等待。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n"
+    },
+    "hashes": {
+      "P3-F": "8488871359a39ed036da450029de8afd1a3a2751fbd0dd6f2ba900ec16c509f1",
+      "E3-F": "ef3888f069cd8d17212e42f1aeedafddc2af165fb7d991bb013dc6b5958420c5"
+    }
+  },
+  "sha256": "c9925e6ed7ba61e864370607ad77e65cd42813993a62547c617c6225dd5b791f"
+}

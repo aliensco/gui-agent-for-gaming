@@ -1,0 +1,91 @@
+{
+  "id": "guide-31-1-1",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      7,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1675,
+          "completion_tokens": 89,
+          "cost_micro_cny": 4062,
+          "elapsed_ms": 1773
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "当前仅讯使可用且费用11足够，合法格均在右侧要道附近，优先选[7,4]向左拦截较强线段，次选[7,3]向左封路。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1679,
+          "completion_tokens": 49,
+          "cost_micro_cny": 3750,
+          "elapsed_ms": 1540
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "当前费用11，仅讯使可用且费用10，部署后可留1费；其余干员不可用。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7812,
+    "skills": {},
+    "rejected": [
+      "unverified_direction"
+    ],
+    "image_sha256": "b43f4c08fa13ca907cb05f10a53bad3ea03cb98619dd8b7221c46c3f04320099",
+    "context_sha256": "4ec4d00fef26758057c14965b423e7066ea335a1e77fe5319208188a147a5af6",
+    "elapsed_ms": 1796,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

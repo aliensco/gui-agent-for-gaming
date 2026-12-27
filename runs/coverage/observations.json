@@ -1,0 +1,472 @@
+{
+  "slot": "E2-E1",
+  "stages": [
+    {
+      "image": "008-view.png",
+      "cost": 11,
+      "cards": [
+        {
+          "name": "克洛丝",
+          "cost": 9,
+          "center": [
+            53,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "红豆",
+          "cost": 9,
+          "center": [
+            160,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "讯使",
+          "cost": 10,
+          "center": [
+            267,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "玫兰莎",
+          "cost": 13,
+          "center": [
+            373,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "能天使",
+          "cost": 13,
+          "center": [
+            480,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "蛇屠箱",
+          "cost": 17,
+          "center": [
+            587,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "夜莺",
+          "cost": 18,
+          "center": [
+            693,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "棘刺",
+          "cost": 19,
+          "center": [
+            800,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "艾雅法拉",
+          "cost": 20,
+          "center": [
+            907,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "塞雷娅",
+          "cost": 22,
+          "center": [
+            1013,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "煌",
+          "cost": 23,
+          "center": [
+            1120,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "炎熔",
+          "cost": 28,
+          "center": [
+            1227,
+            668
+          ],
+          "available": false
+        }
+      ]
+    },
+    {
+      "image": "013-view.png",
+      "cost": 9,
+      "cards": [
+        {
+          "name": "克洛丝",
+          "cost": 9,
+          "center": [
+            58,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "红豆",
+          "cost": 9,
+          "center": [
+            175,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "玫兰莎",
+          "cost": 13,
+          "center": [
+            291,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "能天使",
+          "cost": 13,
+          "center": [
+            407,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "蛇屠箱",
+          "cost": 17,
+          "center": [
+            524,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "夜莺",
+          "cost": 18,
+          "center": [
+            640,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "棘刺",
+          "cost": 19,
+          "center": [
+            756,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "艾雅法拉",
+          "cost": 20,
+          "center": [
+            873,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "塞雷娅",
+          "cost": 22,
+          "center": [
+            989,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "煌",
+          "cost": 23,
+          "center": [
+            1105,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "炎熔",
+          "cost": 28,
+          "center": [
+            1222,
+            668
+          ],
+          "available": false
+        }
+      ]
+    },
+    {
+      "image": "028-view.png",
+      "cost": 18,
+      "cards": [
+        {
+          "name": "红豆",
+          "cost": 9,
+          "center": [
+            153,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "玫兰莎",
+          "cost": 13,
+          "center": [
+            271,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "能天使",
+          "cost": 13,
+          "center": [
+            390,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "蛇屠箱",
+          "cost": 17,
+          "center": [
+            509,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "夜莺",
+          "cost": 18,
+          "center": [
+            627,
+            668
+          ],
+          "available": true
+        },
+        {
+          "name": "棘刺",
+          "cost": 19,
+          "center": [
+            746,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "艾雅法拉",
+          "cost": 20,
+          "center": [
+            865,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "塞雷娅",
+          "cost": 22,
+          "center": [
+            983,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "煌",
+          "cost": 23,
+          "center": [
+            1102,
+            668
+          ],
+          "available": false
+        },
+        {
+          "name": "炎熔",
+          "cost": 28,
+          "center": [
+            1221,
+            668
+          ],
+          "available": false
+        }
+      ]
+    }
+  ],
+  "accepted": [
+    {
+      "t_ms": 32984,
+      "utc": "2026-12-26T15:47:43.924530+00:00",
+      "event": "receipt",
+      "image": "011-feedback.png",
+      "action": {
+        "type": "deploy",
+        "operator": "讯使",
+        "tile": [
+          7,
+          2
+        ],
+        "direction": "left",
+        "frame_id": 8
+      },
+      "absent": true,
+      "located": true,
+      "before": {
+        "cost": 14,
+        "slots": 8,
+        "kills": 0,
+        "total": 51,
+        "life": 5
+      },
+      "after": {
+        "cost": 7,
+        "slots": 7,
+        "kills": 0,
+        "total": 51,
+        "life": 5
+      },
+      "ok": true
+    },
+    {
+      "t_ms": 43813,
+      "utc": "2026-12-26T15:47:54.753502+00:00",
+      "event": "receipt",
+      "image": "016-feedback.png",
+      "action": {
+        "type": "deploy",
+        "operator": "克洛丝",
+        "tile": [
+          5,
+          2
+        ],
+        "direction": "right",
+        "frame_id": 13
+      },
+      "absent": true,
+      "located": true,
+      "before": {
+        "cost": 12,
+        "slots": 7,
+        "kills": 0,
+        "total": 51,
+        "life": 5
+      },
+      "after": {
+        "cost": 5,
+        "slots": 6,
+        "kills": 1,
+        "total": 51,
+        "life": 5
+      },
+      "ok": true
+    },
+    {
+      "t_ms": 66772,
+      "utc": "2026-12-26T15:48:17.712206+00:00",
+      "event": "receipt",
+      "image": "031-feedback.png",
+      "action": {
+        "type": "deploy",
+        "operator": "夜莺",
+        "tile": [
+          6,
+          3
+        ],
+        "direction": "right",
+        "frame_id": 28
+      },
+      "absent": true,
+      "located": true,
+      "before": {
+        "cost": 23,
+        "slots": 6,
+        "kills": 5,
+        "total": 51,
+        "life": 5
+      },
+      "after": {
+        "cost": 8,
+        "slots": 5,
+        "kills": 6,
+        "total": 51,
+        "life": 5
+      },
+      "ok": true
+    }
+  ],
+  "range": [
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "all_covered": true
+}

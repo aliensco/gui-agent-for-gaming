@@ -1,0 +1,92 @@
+{
+  "id": "guide-22-3-5",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      6,
+      4
+    ],
+    "direction": "right",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2129,
+          "completion_tokens": 97,
+          "cost_micro_cny": 5034,
+          "elapsed_ms": 3425
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使在[6,4]朝右可覆盖已部署干员旁的右侧要道[7,4]及蓝门前通路；[4,2]朝下可兼顾中路，其他可支付干员不可用。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                4,
+                2
+              ],
+              "direction": "down"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2098,
+          "completion_tokens": 47,
+          "cost_micro_cny": 4572,
+          "elapsed_ms": 1742
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "已有先锋、射手和医疗，能支付能天使补物理输出，且当前无术师可用。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9606,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "2bace2e3c8554b3e392ab0a8f716d555a14d24137579a1f64d4be0ee82ed59ea",
+    "context_sha256": "3ed32badcea133f3f10c29fc3d2ef17fe3f076e08d8bb9fd81b92293ae661223",
+    "elapsed_ms": 3446,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

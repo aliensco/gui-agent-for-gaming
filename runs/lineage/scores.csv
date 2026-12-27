@@ -1,0 +1,33 @@
+﻿cohort,group,generation,candidate,matches,place,win_rate,life_ratio,kill_ratio,invalid,tie,metrics,score,frozen
+formal28,E,1,P1,E1-P0,1,1.0,1.0,,0,True,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",False
+formal28,E,1,P2,E1-P1,2,1.0,1.0,,0,True,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",False
+formal28,E,1,E1,E1-E0,1,1.0,1.0,,0,False,win_rate/-invalid,"[1.0, 0]",False
+formal28,E,1,E2,E1-E1,2,0.0,,,0,False,win_rate/-invalid,"[0.0, 0]",False
+formal28,E,2,P1,E2-P0,1,1.0,1.0,,0,True,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",True
+formal28,E,2,P2,E2-P1,2,1.0,1.0,,0,True,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",False
+formal28,E,2,E1,E2-E0,1,1.0,1.0,,0,True,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",True
+formal28,E,2,E2,E2-E1,2,1.0,1.0,,0,True,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",False
+formal28,F,1,P1,F1-01/F1-00,1,1.0,1.0,,0,False,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",False
+formal28,F,1,P2,F1-10/F1-11,2,0.5,1.0,,1,False,win_rate/life_ratio/-invalid,"[0.5, 1.0, -1]",False
+formal28,F,1,E1,F1-10/F1-00,2,0.5,1.0,,1,False,win_rate/life_ratio/-invalid,"[0.5, 1.0, -1]",False
+formal28,F,1,E2,F1-11/F1-01,1,1.0,1.0,,0,False,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",False
+formal28,F,2,P1,F2-01/F2-00,2,1.0,1.0,,1,False,win_rate/life_ratio/-invalid,"[1.0, 1.0, -1]",False
+formal28,F,2,P2,F2-10/F2-11,1,1.0,1.0,,0,False,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",True
+formal28,F,2,E1,F2-01/F2-11,1,1.0,1.0,,0,False,win_rate/life_ratio/-invalid,"[1.0, 1.0, 0]",True
+formal28,F,2,E2,F2-00/F2-10,2,1.0,1.0,,1,False,win_rate/life_ratio/-invalid,"[1.0, 1.0, -1]",False
+round2c,E,1,P1,E1-P0,1,1.0,0.6,,0,False,win_rate/-invalid,"[1.0, 0]",False
+round2c,E,1,P2,E1-P1,2,0.0,,0.39215686274509803,3,False,win_rate/-invalid,"[0.0, -3]",False
+round2c,E,1,E1,E1-E0,1,0.0,,0.803921568627451,0,False,win_rate/kill_ratio/-invalid,"[0.0, 0.803921568627451, 0]",False
+round2c,E,1,E2,E1-E1,2,0.0,,0.49019607843137253,1,False,win_rate/kill_ratio/-invalid,"[0.0, 0.49019607843137253, -1]",False
+round2c,E,2,P1,E2-P0,2,1.0,0.4,,0,False,win_rate/life_ratio/-invalid,"[1.0, 0.4, 0]",False
+round2c,E,2,P3-E,E2-P1,1,1.0,0.6,,1,False,win_rate/life_ratio/-invalid,"[1.0, 0.6, -1]",True
+round2c,E,2,E1,E2-E0,2,1.0,0.6,,0,False,win_rate/life_ratio/-invalid,"[1.0, 0.6, 0]",False
+round2c,E,2,E3-E,E2-E1,1,1.0,0.8,,0,False,win_rate/life_ratio/-invalid,"[1.0, 0.8, 0]",True
+round2c,F,1,P1,F1-01/F1-00,2,0.0,,0.8235294117647058,0,False,win_rate/-invalid,"[0.0, 0]",False
+round2c,F,1,P2,F1-10/F1-11,1,0.5,1.0,,1,False,win_rate/-invalid,"[0.5, -1]",False
+round2c,F,1,E1,F1-10/F1-00,1,0.5,1.0,,0,False,win_rate/-invalid,"[0.5, 0]",False
+round2c,F,1,E2,F1-11/F1-01,2,0.0,,0.8235294117647058,1,False,win_rate/-invalid,"[0.0, -1]",False
+round2c,F,2,P2,F2-01/F2-00,2,1.0,0.7,,1,False,win_rate/life_ratio/-invalid,"[1.0, 0.7, -1]",False
+round2c,F,2,P3-F,F2-10/F2-11,1,1.0,0.8,,2,False,win_rate/life_ratio/-invalid,"[1.0, 0.8, -2]",True
+round2c,F,2,E1,F2-00/F2-10,2,1.0,0.6000000000000001,,2,False,win_rate/life_ratio/-invalid,"[1.0, 0.6000000000000001, -2]",False
+round2c,F,2,E3-F,F2-01/F2-11,1,1.0,0.9,,1,False,win_rate/life_ratio/-invalid,"[1.0, 0.9, -1]",True

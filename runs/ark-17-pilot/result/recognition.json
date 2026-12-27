@@ -1,0 +1,30 @@
+{
+  "purpose": "screen-classification",
+  "utc": "2026-12-26T11:00:24.510959+00:00",
+  "model": "deepseek-flash",
+  "image_sha256": "7bf6e6f6fe3c9974c38e888c75a0ef48112a314850d0710fb7744008dbb5ecaa",
+  "context_sha256": "8a3636f375e63ffd9e2947be69240d15b9a38c3d2f66ae00f113011c6ddc46bc",
+  "roles": {
+    "screen": {
+      "usage": {
+        "model": "deepseek-flash",
+        "prompt_tokens": 352,
+        "completion_tokens": 18,
+        "cost_micro_cny": 848,
+        "elapsed_ms": 1031
+      }
+    }
+  },
+  "calls": 1,
+  "cost_micro_cny": 848,
+  "elapsed_ms": 1038,
+  "result": {
+    "phase": "settlement",
+    "evidence": [
+      "result"
+    ],
+    "can_deploy": false
+  },
+  "actions": 0,
+  "total_ms": 1401
+}

@@ -1,0 +1,84 @@
+{
+  "id": "guide-31-2-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1954,
+          "completion_tokens": 70,
+          "cost_micro_cny": 4468,
+          "elapsed_ms": 1909
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺可合法部署于高台[7,2]；该格能同时覆盖已部署的讯使与克洛丝，并向右朝向蓝门一侧支援要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1923,
+          "completion_tokens": 49,
+          "cost_micro_cny": 4238,
+          "elapsed_ms": 2078
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "已有先锋与射手且费用18足够，可立即部署夜莺为讯使和克洛丝提供治疗。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8706,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "44868f0bda7d8dd043930dd3333dce0a56689de59992cd0a335ed0b83956a8f6",
+    "context_sha256": "7c6a65e5db3d9f2f1a045140057024753a56741cd47b8dbdb8bb26eeff95895d",
+    "elapsed_ms": 2145,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

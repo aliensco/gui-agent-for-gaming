@@ -1,0 +1,128 @@
+{
+  "model": "deepseek-flash",
+  "max_calls": 20,
+  "max_seconds": 265,
+  "max_age_ms": 12000,
+  "model_timeout": 15,
+  "max_recovery": 0,
+  "drag_px": 165,
+  "calibration": "round2-720p-v1-3-1",
+  "reference_sha256": "1bcc78a0a62be0f017319162907f7f1ed77b7dcb4ed697439b4a78c9b2504d92",
+  "profile_sha256": "df23475bea08c8c512350906245ccf29dd5516551444aa9d163f4ee98728920a",
+  "profile": {
+    "stage": "3-1",
+    "projection": [
+      [
+        [
+          6,
+          2,
+          "left"
+        ],
+        [
+          6,
+          3,
+          "left"
+        ],
+        [
+          7,
+          3,
+          "left"
+        ],
+        [
+          7,
+          4,
+          "left"
+        ],
+        [
+          5,
+          4,
+          "left"
+        ]
+      ],
+      [
+        [
+          3,
+          2,
+          "down"
+        ],
+        [
+          4,
+          4,
+          "up"
+        ],
+        [
+          5,
+          2,
+          "down"
+        ],
+        [
+          6,
+          4,
+          "up"
+        ],
+        [
+          7,
+          2,
+          "down"
+        ]
+      ],
+      "蓝门(10,2)、(10,3)、(10,4)，常规红门(0,2)、(0,3)、(0,4)。多路三蓝门。左侧三红门与右侧三蓝门相对，中排连续，上下两排间隔高台，可从中排分流。"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "mode": "practice"
+  },
+  "speed": 2,
+  "max_placements": 8,
+  "minimum_drag_ms": 1550,
+  "face_tolerance_px": 32,
+  "allow_natural_recovery": true,
+  "recheck": "card+available+cost_non_decrease+slots+life+tile",
+  "skill_execution": "deployment only",
+  "camera": "normal/side",
+  "transport": "Android input",
+  "eligible": [
+    "克洛丝",
+    "塞雷娅",
+    "夜莺",
+    "棘刺",
+    "炎熔",
+    "煌",
+    "玫兰莎",
+    "红豆",
+    "能天使",
+    "艾雅法拉",
+    "蛇屠箱",
+    "讯使"
+  ],
+  "speed_after_battle_ms": 37000,
+  "direction_retries": 1,
+  "face_swipe_ms": 780,
+  "opening": "post-hoc-three-lanes-v1",
+  "opening_filter": false,
+  "simultaneous_casualty": true,
+  "reserve_when_stable": null,
+  "overlap_at_s": 148,
+  "drag_ms_per_pixel": 2.75,
+  "cards_sha256": "cd06406f3637b94faaaa889d0bce3a9eef72581787bf137845b2702dfc11f676",
+  "prices_sha256": "0ea59db4908ea3416038d1366522e2990347a3558b6d6728690753cf6101a5e8",
+  "range_sha256": "00e7931b8e31bab0112e39699fb7bf68894caca8851e1525df5fad71f907939c",
+  "guide_lanes": [
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      4
+    ]
+  ],
+  "lane_guard": true,
+  "purpose": "3-1 原补充组后的跨路线与阻挡复测"
+}

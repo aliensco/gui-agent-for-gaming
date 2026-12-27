@@ -1,0 +1,84 @@
+{
+  "id": "guide-24-1-2",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      2,
+      4
+    ],
+    "direction": "left",
+    "frame_id": 13
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 13,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2001,
+          "completion_tokens": 64,
+          "cost_micro_cny": 4514,
+          "elapsed_ms": 1344
+        },
+        "answer": {
+          "frame_id": 13,
+          "reason": "费用足够部署克洛丝，其唯一合法落点[2,4]面向左可覆盖左侧纵向要道并接近讯使所在防线。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1970,
+          "completion_tokens": 50,
+          "cost_micro_cny": 4340,
+          "elapsed_ms": 1229
+        },
+        "answer": {
+          "frame_id": 13,
+          "reason": "场上有讯使阻挡，费用9且克洛丝可支付，应立即补速射射手覆盖要道。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8854,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "735446acf0c22cbf2258535e98760b9f85ee5b8167ef4152e35bf1a2caa29ef6",
+    "context_sha256": "8561354ba0bab08577e4fc25e9c0c09dd8d166b3e3fa0439994aa494290013e1",
+    "elapsed_ms": 1362,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        2,
+        4
+      ],
+      "direction": "left",
+      "frame_id": 13
+    },
+    "reason": "joint"
+  }
+}

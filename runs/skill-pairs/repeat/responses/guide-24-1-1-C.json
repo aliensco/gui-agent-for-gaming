@@ -1,0 +1,89 @@
+{
+  "id": "guide-24-1-1",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      1,
+      5
+    ],
+    "direction": "up",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1658,
+          "completion_tokens": 66,
+          "cost_micro_cny": 3844,
+          "elapsed_ms": 1519
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "仅讯使可用且费用足够，建议在蓝门前要道拦截回费。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                1,
+                5
+              ],
+              "direction": "up"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                2,
+                2
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1662,
+          "completion_tokens": 51,
+          "cost_micro_cny": 3732,
+          "elapsed_ms": 1329
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "当前费用为11，仅讯使已确认可用且费用10足够，先部署拦截回费并保留1费。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7576,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "2d4e400c5da12964bcfe7f2629f15e60fac94dcdf71d9f290ba28278e373222f",
+    "context_sha256": "9a73fa5bc83eb2edc0076c3474afc562f6b5202c6e87e3459eda390577854556",
+    "elapsed_ms": 1556,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        1,
+        5
+      ],
+      "direction": "up",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

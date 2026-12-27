@@ -23,3 +23,12 @@ data/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Filled copies and personal exports are local only.
+course/已填写/
+course/*.zip
+计算机视觉26秋期末作业-*.pdf
+计算机视觉26秋期末作业-*.zip
+course/frames/
+*.sqlite3
+*.sqlite

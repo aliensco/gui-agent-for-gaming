@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3-1 三星实战 · 八次部署回放</title>
+<style>
+:root{color-scheme:dark;--paper:#0c1721;--line:#29404d;--mint:#79e0c7;--off:#acc2ce}
+*{box-sizing:border-box}body{margin:0 auto;background:var(--paper);color:#f0f6fa;max-width:1500px;padding:0 clamp(13px,4vw,66px) 32px;font:15px/1.65 Arial,'Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+nav,header,.controls,.row,.phase,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+nav{padding:16px 0;border-bottom:1px solid var(--line)}a{color:var(--mint);text-decoration:none;border-bottom:1px solid #436964}
+nav div,.row{display:flex;gap:15px;align-items:center;flex-wrap:wrap}header{padding:22px 0 17px}h1,h2,p,figure{margin:0}
+h1{font-size:clamp(27px,3vw,42px);line-height:1.32}header p{font-size:14px;color:var(--off);padding-top:4px}
+h1 span{color:#93e8d3;font-size:74%;margin-left:8px;letter-spacing:3px}small,footer{color:var(--off);font-size:13px}
+b{color:var(--mint)}main{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(305px,1fr);gap:16px}
+video{background:#000;display:block;width:100%;aspect-ratio:16/9}article{background:#112432;padding:18px 20px;border:1px solid var(--line);min-width:0}
+button{border:1px solid #416170;padding:7px 12px;font:inherit;color:#deedf4;background:#142633;cursor:pointer;border-radius:4px}
+button:hover,button:focus-visible{border-color:var(--mint);color:var(--mint)}a:hover{color:white}
+.controls{padding-top:14px;justify-content:flex-start;gap:8px}.controls button{font-size:14px}.controls button:first-child{color:var(--mint)}
+#freeze{margin-left:auto}.phase{border-bottom:1px solid var(--line);padding-bottom:9px}
+h2{font-size:26px;margin:12px 0 5px}article p{color:#cee0eb;font-size:14px;margin-top:9px}#op{font-size:20px}
+#why{font-size:16px;color:#f3f9fa;line-height:1.8;min-height:5.5em}
+dl{margin:14px 0}dl div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}dt{color:var(--off)}dd{margin:0;font-weight:bold}
+#list{margin:16px 0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px}
+#list button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:16px;padding:10px 13px}
+#list button[aria-pressed=true]{background:#16473f;border-color:var(--mint);color:white}#list small{font:13px/1.5 Arial;color:#9fbac4}
+details{padding:13px 16px;background:#112432;border:1px solid var(--line)}summary{cursor:pointer;color:var(--mint)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:25px}.cols p{margin:10px 0;color:#d9e7eb}
+footer{padding:17px 0;justify-content:start}footer p{max-width:940px}
+@media(max-width:1000px){main{grid-template-columns:1fr}#list{grid-template-columns:repeat(4,1fr)}#why{min-height:0}.cols{grid-template-columns:1fr}}
+@media(max-width:550px){#list button{font-size:14px;padding:7px 3px;align-items:center}.controls{gap:5px}.controls button{font-size:13px;padding:6px}#freeze{margin-left:0}article{padding:12px}nav{font-size:14px}header{padding:17px 0}#list{gap:4px}#op{font-size:17px}}
+[hidden]{display:none!important}#missing img{width:100%;display:block}#missing p{padding:10px 0;color:var(--off)}#lanes p{color:#d9e7eb}table{border-collapse:collapse;min-width:100%;white-space:nowrap;margin:14px 0}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);font-size:14px}th{color:var(--mint)}tr:last-child{background:#16473f}#lanes{scroll-margin:20px}</style></head><body>
+<nav><a href="../../runs/lanes3/runs/lane-31-3/events.jsonl">原始操作日志</a><div>
+<a id="direct" hidden>单独播放 MP4</a><a href="3-1-三星实战.srt" download>下载字幕</a><a href="#lanes">六局覆盖对照</a>
+<a href="对齐记录.json">时间戳记录</a></div></nav>
+<header><div><h1>3-1　三路防线 <span>★★★</span></h1>
+<p>官服演习　/　lane-31-3　/　雷电 9.1 · 1280 × 720</p></div>
+<div>八次部署确认　·　十六次模型调用　·　<b>deepseek-flash</b></div></header>
+<main><figure><video id="video" controls playsinline preload="metadata" poster="../../runs/lanes3/runs/lane-31-3/068-feedback.png"></video><div id="missing" hidden><img alt="第八次部署回执" src="../../runs/lanes3/runs/lane-31-3/068-feedback.png"><p>当前未载入录像。可先选取下方任一步骤，查看模型判断与操作记录。要播放视频，请从 <a href="https://github.com/aliensco/gui-agent-for-gaming/releases">项目 Releases</a> 下载 demo-3-1.zip，完整解压后打开其中的复盘页。若已解压，请使用支持 H.264 的浏览器。</p></div>
+<div class="controls" id="controls"><button id="start">从开战看起</button><button id="first">从编队播放</button><button id="grade">查看三星结算</button>
+<button id="freeze">停在选向箭头</button></div></figure>
+<article><div class="phase"><b id="phase"></b><small id="when"></small></div>
+<h2 id="name"></h2><b id="op"></b><p id="why" aria-live="polite"></p><dl>
+<div><dt>观察费用 → 回执费用</dt><dd id="cost"></dd></div>
+<div><dt>回执余位 · 耐久</dt><dd id="count"></dd></div>
+<div><dt>可用部署候选 · 模型耗时</dt><dd id="choices"></dd></div></dl>
+<a id="trace" target="_blank" rel="noopener">查看这步的观察、指令和回执 ↗</a>
+</article></main>
+<div id="list" aria-label="跳转到部署动作"></div>
+<details open><summary>选中步骤的两份模型原回复</summary><div class="cols"><p><b>空间角色　</b><span id="spatial"></span></p>
+<p><b>费用角色　</b><span id="economy"></span></p></div>
+<small>卡片和合法格由本地视觉与战术规则先行筛选。模型的理由可能含误判。上方说明按事件和默认射程复核，未测实际治疗量。</small></details>
+<footer><p>时间刻度取自可见白箭头所在的视频帧。点击干员从选向前约 4 秒播放，右侧显示该步骤的整条记录。这里是独立工程复测。回放按对应画面拼接两段同局录屏，去除 13.194 秒重叠，未加速视频，保留游戏内倍速。结算画面仅保留关卡和星级。原分段与操作日志均已保留。</p>
+<a href="../../runs/lanes3/runs/lane-31-3/video.json">分段说明 ↗</a></footer><section id="lanes"><h2>六局覆盖对照</h2><p>前三局使用攻略规则。之后保留两份规则文本，调整可选落点、朝向、增援顺序和提示，后三局属于工程复测。秒数从首次识别战场算起。</p><div style="overflow:auto"><table><tr><th>局号</th><th>首狙目标</th><th>覆盖行</th><th>第二狙 / 秒</th><th>医疗 / 秒</th><th>覆盖参照点数</th><th>覆盖先前落点</th><th>总确认</th><th>结果</th></tr><tr><td>guide-31-1</td><td>克洛丝(4, 4) 向左</td><td>[3, 4]</td><td>—</td><td>41.886</td><td>2 / 3</td><td>2 / 2</td><td>3</td><td>失败</td></tr><tr><td>guide-31-2</td><td>克洛丝(5, 2) 向左</td><td>[2, 3]</td><td>68.733</td><td>44.96</td><td>2 / 3</td><td>2 / 2</td><td>8</td><td>失败</td></tr><tr><td>guide-31-3</td><td>克洛丝(5, 2) 向左</td><td>[2, 3]</td><td>68.114</td><td>44.406</td><td>2 / 3</td><td>2 / 2</td><td>7</td><td>3 星</td></tr><tr><td>lane-31-1</td><td>克洛丝(6, 4) 向上</td><td>[2, 3, 4]</td><td>37.183</td><td>52.666</td><td>3 / 3</td><td>2 / 3</td><td>8</td><td>3 星</td></tr><tr><td>lane-31-2</td><td>克洛丝(6, 4) 向上</td><td>[2, 3, 4]</td><td>41.022</td><td>55.366</td><td>3 / 3</td><td>2 / 3</td><td>8</td><td>3 星</td></tr><tr><td>lane-31-3</td><td>克洛丝(6, 4) 向上</td><td>[2, 3, 4]</td><td>36.521</td><td>52.131</td><td>3 / 3</td><td>2 / 3</td><td>8</td><td>3 星</td></tr></table></div><small>医疗按默认射程检查 (6,2)、(7,3)、(7,4) 三个阻挡参照点及先前落点，未直接测量实际治疗量。六局同时调整了多项条件，无法将胜率变化单独归因于某一条规则。</small></section>
+<script id="records" type="application/json">[{"name":"讯使","pos":"(7, 3) 向左","time":28.817,"before":{"cost":11,"slots":8,"kills":0,"total":83,"life":3},"after":{"cost":6,"slots":7,"kills":0,"total":83,"life":3},"calls":2,"ms":1769,"why":"讯使先守中路。这一步只有一个可用格，模型还可以选择等待。","p":"讯使可支付且唯一合法落点为中路[7,3]，朝左拦截左侧红色路线并阻挡中排来敌。","e":"开局空场且费用11足够部署唯一可用先锋讯使，先在中路阻挡敌人。","choices":1,"image":"008-view.png","confirmed":"011-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/0"},{"name":"克洛丝","pos":"(6, 4) 向上","time":40.47,"before":{"cost":9,"slots":7,"kills":0,"total":83,"life":3},"after":{"cost":5,"slots":6,"kills":0,"total":83,"life":3},"calls":2,"ms":1617,"why":"克洛丝在下方高台朝上。按默认射程旋转后可覆盖第 2、3、4 行的道路，实际目标还受距离和敌情影响。","p":"当前可支付且合法落位的是克洛丝；[6,4]向上可覆盖中、下两路要道，[5,2]向下可覆盖侧路且靠近已部署讯使。","e":"当前9费，能支付克洛丝；已有讯使阻挡但尚无射手，立即补射手。","choices":2,"image":"014-view.png","confirmed":"017-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/1"},{"name":"能天使","pos":"(5, 2) 向下","time":55.997,"before":{"cost":13,"slots":6,"kills":3,"total":83,"life":3},"after":{"cost":5,"slots":5,"kills":5,"total":83,"life":3},"calls":2,"ms":1767,"why":"能天使从上方高台朝下。把第二名射手提前是这次复测的改动之一。","p":"能天使费用足够，唯一合法空格为[5,2]，朝下可覆盖中排来敌并兼顾已部署的讯使一侧。","e":"已有讯使与克洛丝，费用13可立即部署能天使补足上路射手覆盖；其余干员不可支付，暂不需留费。","choices":1,"image":"024-view.png","confirmed":"027-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/2"},{"name":"夜莺","pos":"(7, 2) 向下","time":71.507,"before":{"cost":18,"slots":5,"kills":13,"total":83,"life":3},"after":{"cost":9,"slots":4,"kills":18,"total":83,"life":3},"calls":2,"ms":1853,"why":"夜莺向下能覆盖克洛丝以及三处主要地面防守格。能天使在她的默认范围外。","p":"夜莺仅能部署在[7,2]且方向固定为down，可覆盖中路及外侧已部署干员。","e":"现有讯使与两名射手，费用18可支付夜莺并补医疗，且其位置能覆盖中路和外侧阻挡位。","choices":1,"image":"034-view.png","confirmed":"037-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/3"},{"name":"蛇屠箱","pos":"(7, 4) 向左","time":83.775,"before":{"cost":17,"slots":4,"kills":20,"total":83,"life":3},"after":{"cost":10,"slots":3,"kills":24,"total":83,"life":3},"calls":2,"ms":2176,"why":"蛇屠箱先去下路。本次有两个落点可选，第二局复测选择了另一侧。","p":"仅蛇屠箱可用且费用足够；[7,4]位于下路缺口，能朝左阻挡中路分流并靠近蓝门，[6,2]可补上路且受夜莺与能天使支援。","e":"费用17仅蛇屠箱可支付，其合法落点为[6,2]或[7,4]，可补地面阻挡；其余候选均不可支付。","choices":2,"image":"041-view.png","confirmed":"044-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/4"},{"name":"棘刺","pos":"(6, 2) 向左","time":96.01,"before":{"cost":19,"slots":3,"kills":26,"total":83,"life":3},"after":{"cost":9,"slots":2,"kills":30,"total":83,"life":3},"calls":2,"ms":2035,"why":"棘刺守上路，地面三处缺口已有部署。右侧余位和最近一次回执仍要继续核验。","p":"仅棘刺可支付且合法空格为[6,2]，向左可覆盖中央横向来路并补上第2行地面缺口。","e":"中排[2]行缺地面阻挡，棘刺可支付且合法格[6,2]可补位，塞雷娅与煌费用不足。","choices":1,"image":"048-view.png","confirmed":"051-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/5"},{"name":"艾雅法拉","pos":"(4, 4) 向上","time":109.545,"before":{"cost":20,"slots":2,"kills":34,"total":83,"life":3},"after":{"cost":9,"slots":1,"kills":37,"total":83,"life":3},"calls":2,"ms":1830,"why":"艾雅法拉从下侧高台补充法术输出。两个可行高台都出现在位置候选中。","p":"仅艾雅法拉可支付且合法空位为[3,2]/[4,4]；两者均为可部署高台并对应给定朝向，现有三名阻挡已封住三路，可补法术输出。","e":"已部署三名阻挡且余位仅两格，20费正好可部署艾雅法拉补充法术输出，炎熔费用不足且不可用。","choices":2,"image":"056-view.png","confirmed":"059-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/6"},{"name":"塞雷娅","pos":"(6, 3) 向左","time":124.024,"before":{"cost":22,"slots":1,"kills":42,"total":83,"life":3},"after":{"cost":10,"slots":0,"kills":46,"total":83,"life":3},"calls":2,"ms":1971,"why":"塞雷娅补中路。第八次回执后余位为零，耐久仍是 3。之后执行器只读画面，不操作技能。","p":"塞雷娅可部署于中路[6,3]向左补阻挡，或于下游[5,4]向左覆盖通道；煌未付费可用。","e":"费用22可部署塞雷娅，已有地面阻挡但需补强中路近战与治疗覆盖。","choices":2,"image":"065-view.png","confirmed":"068-feedback.png","href":"../../runs/action-walk/index.html#3c901520a42c0cae/7"}]</script>
+<script>
+"use strict";
+const $=s=>document.getElementById(s), v=$("video"), rows=JSON.parse($("records").textContent);
+let active=-1;
+const movie="3-1-三星实战.mp4";
+function updateLink(){
+ if(active<0)return;
+ const r=rows[active], hash=r.href.slice(r.href.indexOf("#"));
+ $("trace").href=v.readyState>=1&&!v.error?"回执.html"+hash:r.href;
+}
+v.addEventListener("error",()=>{
+ v.hidden=true;$("controls").hidden=true;$("missing").hidden=false;$("direct").hidden=true;updateLink();
+});
+v.addEventListener("loadedmetadata",()=>{
+ $("direct").href=movie;$("direct").hidden=false;updateLink();
+});
+const fmt=t=>String(Math.floor(t/60)).padStart(2,"0")+":"+String(Math.floor(t%60)).padStart(2,"0");
+function select(k){
+ if(active===k)return;active=k;const r=rows[k];
+ $("phase").textContent="部署 "+(k+1)+" / 8";$("when").textContent="选向 "+r.time.toFixed(3)+" 秒";
+ $("name").textContent=r.name;$("op").textContent=r.pos;$("why").textContent=r.why;
+ $("cost").textContent=r.before.cost+" → "+r.after.cost;$("count").textContent=r.after.slots+" · "+r.after.life;
+ $("choices").textContent=r.choices+" 项 · "+(r.ms/1000).toFixed(2)+" 秒";
+ updateLink();$("spatial").textContent=r.p;$("economy").textContent=r.e;
+ [...$("list").children].forEach((b,i)=>b.setAttribute("aria-pressed",k===i))
+}
+function sync(){let k=0;for(let j=1;j<rows.length;j++){if(v.currentTime>=rows[j].time-4.05)k=j}select(k)}
+function jump(t,play=true){if(v.error)return;v.pause();v.currentTime=t;sync();if(play)v.play().catch(()=>{})}
+rows.forEach((r,i)=>{const btn=document.createElement("button"),time=document.createElement("small");time.textContent=fmt(r.time);
+ btn.append(time,r.name);btn.onclick=()=>{select(i);jump(r.time-4)};$("list").append(btn)});
+$("start").onclick=()=>jump(18);$("first").onclick=()=>jump(0);$("grade").onclick=()=>jump(166.8);
+$("freeze").onclick=()=>jump(rows[active].time+.002,false);
+v.addEventListener("timeupdate",sync);v.addEventListener("seeked",sync);select(0);v.src=movie;
+</script></body></html>

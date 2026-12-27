@@ -1,0 +1,42 @@
+{
+  "all": {
+    "n": 41,
+    "valid": 41,
+    "first_change": 9,
+    "repeat_change": 14,
+    "c_noise": 18,
+    "d_noise": 11,
+    "stable_change": 0,
+    "stable_same": 19
+  },
+  "2-2": {
+    "n": 15,
+    "valid": 15,
+    "first_change": 4,
+    "repeat_change": 4,
+    "c_noise": 7,
+    "d_noise": 4,
+    "stable_change": 0,
+    "stable_same": 8
+  },
+  "3-1": {
+    "n": 13,
+    "valid": 13,
+    "first_change": 4,
+    "repeat_change": 5,
+    "c_noise": 8,
+    "d_noise": 5,
+    "stable_change": 0,
+    "stable_same": 3
+  },
+  "2-4": {
+    "n": 13,
+    "valid": 13,
+    "first_change": 1,
+    "repeat_change": 5,
+    "c_noise": 3,
+    "d_noise": 2,
+    "stable_change": 0,
+    "stable_same": 8
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "guide-22-3-2",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      5,
+      2
+    ],
+    "direction": "right",
+    "frame_id": 14
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 14,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1829,
+          "completion_tokens": 89,
+          "cost_micro_cny": 4370,
+          "elapsed_ms": 2414
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "仅克洛丝可用且费用足够；[5,2]朝右可覆盖多路要道，[6,3]朝右靠近蓝门可兼顾汇合通道。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                5,
+                2
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "克洛丝",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1833,
+          "completion_tokens": 55,
+          "cost_micro_cny": 4106,
+          "elapsed_ms": 1327
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "当前费用10，克洛丝可用且需9费，其余干员不可用或费用过高；部署后需保留1费。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8476,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "44e5bfca12c7bcd76bb4f5d8937d33ff93f9fc3bf8d6e5c97fa0b83710bf3131",
+    "context_sha256": "49056d443222d838e55cb32d83d7d64b92883d12cb9bc2125a5233487e901269",
+    "elapsed_ms": 2438,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        5,
+        2
+      ],
+      "direction": "right",
+      "frame_id": 14
+    },
+    "reason": "joint"
+  }
+}

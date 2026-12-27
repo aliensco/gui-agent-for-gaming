@@ -1,0 +1,89 @@
+{
+  "slot": "fixed-22-2",
+  "stage": "2-2",
+  "mode": "ark-fixed",
+  "group": "fixed",
+  "model": null,
+  "reference": "1bcc78a0a62be0f017319162907f7f1ed77b7dcb4ed697439b4a78c9b2504d92",
+  "max_placements": 8,
+  "eligible": [
+    "克洛丝",
+    "塞雷娅",
+    "夜莺",
+    "棘刺",
+    "炎熔",
+    "煌",
+    "玫兰莎",
+    "红豆",
+    "能天使",
+    "艾雅法拉",
+    "蛇屠箱",
+    "讯使"
+  ],
+  "plan": [
+    {
+      "operator": "讯使",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left"
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        6,
+        3
+      ],
+      "direction": "right"
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        5,
+        2
+      ],
+      "direction": "right"
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "down"
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right"
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left"
+    },
+    {
+      "operator": "棘刺",
+      "tile": [
+        6,
+        2
+      ],
+      "direction": "up"
+    },
+    {
+      "operator": "炎熔",
+      "tile": [
+        4,
+        2
+      ],
+      "direction": "down"
+    }
+  ]
+}

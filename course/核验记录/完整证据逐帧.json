@@ -1,0 +1,160 @@
+{
+  "ok": true,
+  "episodes": 80,
+  "held_out": {
+    "formal28": {
+      "E_F": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "two_sided_p": 1.0
+    },
+    "round2c": {
+      "E_F": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "two_sided_p": 0.4
+    }
+  },
+  "formal": [
+    {
+      "study": "formal28",
+      "episodes": 28,
+      "frames": 1088,
+      "omitted": 8,
+      "clips": 28,
+      "winners": {
+        "E": [
+          "P1",
+          "E1"
+        ],
+        "F": [
+          "P2",
+          "E1"
+        ]
+      },
+      "outcomes": {
+        "win": 25,
+        "interrupted": 3
+      }
+    },
+    {
+      "study": "round2c",
+      "episodes": 28,
+      "frames": 1721,
+      "omitted": 0,
+      "clips": 42,
+      "winners": {
+        "E": [
+          "P3-E",
+          "E3-E"
+        ],
+        "F": [
+          "P3-F",
+          "E3-F"
+        ]
+      },
+      "outcomes": {
+        "win": 15,
+        "loss": 10,
+        "interrupted": 3
+      }
+    }
+  ],
+  "supplemental": [
+    {
+      "study": "fixed6",
+      "episodes": 6,
+      "frames": 643,
+      "clips": 12,
+      "outcomes": {
+        "win": 3,
+        "interrupted": 3
+      },
+      "calls": 0
+    },
+    {
+      "study": "guide9",
+      "episodes": 9,
+      "frames": 610,
+      "clips": 15,
+      "outcomes": {
+        "win": 6,
+        "loss": 2,
+        "interrupted": 1
+      },
+      "calls": 144
+    },
+    {
+      "study": "repair3",
+      "episodes": 3,
+      "frames": 252,
+      "clips": 4,
+      "outcomes": {
+        "win": 2,
+        "interrupted": 1
+      },
+      "calls": 52
+    },
+    {
+      "study": "edge3",
+      "episodes": 3,
+      "frames": 308,
+      "clips": 5,
+      "outcomes": {
+        "win": 3
+      },
+      "calls": 0
+    },
+    {
+      "study": "lanes3",
+      "episodes": 3,
+      "frames": 230,
+      "clips": 6,
+      "outcomes": {
+        "win": 3
+      },
+      "calls": 52
+    }
+  ],
+  "pairs": {
+    "n": 41,
+    "valid": 41,
+    "changed": 9,
+    "operator": 0,
+    "tile_only": 3,
+    "timing": 6,
+    "C": {
+      "deploy": 36,
+      "wait": 5,
+      "error": 0,
+      "micro": 323860,
+      "calls": 82
+    },
+    "D": {
+      "deploy": 40,
+      "wait": 1,
+      "error": 0,
+      "micro": 373126,
+      "calls": 82
+    }
+  },
+  "repeats": {
+    "n": 41,
+    "valid": 41,
+    "first_change": 9,
+    "repeat_change": 14,
+    "c_noise": 18,
+    "d_noise": 11,
+    "stable_change": 0,
+    "stable_same": 19
+  },
+  "verified_files": 6742,
+  "manifest_sha256": "59f69e400afef2c11794f0c896b26511eb1a9df4bd893f4192a5f0054c323bcf",
+  "video_decoded": true
+}

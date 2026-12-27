@@ -1,0 +1,89 @@
+{
+  "id": "guide-22-2-1",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 7
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 7,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1683,
+          "completion_tokens": 80,
+          "cost_micro_cny": 4006,
+          "elapsed_ms": 1804
+        },
+        "answer": {
+          "frame_id": 7,
+          "reason": "仅有讯使可部署，费用11足够；优先放在要道[7,2]并朝左，拦截上方汇入蓝门的敌路。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1687,
+          "completion_tokens": 50,
+          "cost_micro_cny": 3774,
+          "elapsed_ms": 1698
+        },
+        "answer": {
+          "frame_id": 7,
+          "reason": "当前仅讯使可用且费用11足够部署，其余干员均不可用，部署后需保留1费。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7780,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "f8a2068fb56f973a7b1bf3e60d150f5998f0a1267d925081f155d92f29ad579d",
+    "context_sha256": "9ba30527ddf2c6ad68c5e71be37593c960b6ceabb0f4abf4c7b638d5af2631c5",
+    "elapsed_ms": 1822,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 7
+    },
+    "reason": "joint"
+  }
+}

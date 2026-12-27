@@ -1,0 +1,91 @@
+{
+  "id": "guide-22-1-4",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "蛇屠箱",
+    "tile": [
+      7,
+      3
+    ],
+    "direction": "left",
+    "frame_id": 38
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 38,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1693,
+          "completion_tokens": 80,
+          "cost_micro_cny": 4026,
+          "elapsed_ms": 1185
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "蛇屠箱可用且费用足够，可在要道[7,3]或[7,4]向左拦截汇向蓝门的敌人。",
+          "candidates": [
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                3
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "蛇屠箱",
+              "tile": [
+                7,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1697,
+          "completion_tokens": 64,
+          "cost_micro_cny": 3906,
+          "elapsed_ms": 1093
+        },
+        "answer": {
+          "frame_id": 38,
+          "reason": "费用18，仅蛇屠箱已就绪且可部署于[7,3]或[7,4]，可封堵近蓝门要道并预留1费。",
+          "priority": [
+            "蛇屠箱"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7932,
+    "skills": {},
+    "rejected": [
+      "unverified_direction"
+    ],
+    "image_sha256": "af65311c0d90c54acd67b38038144d7a5c775c699f177799bc568950d753bbd6",
+    "context_sha256": "43e6bff24409645843ba6edf5075d794be86236bb5af1d29a2ae436856c9bc0c",
+    "elapsed_ms": 1204,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "蛇屠箱",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left",
+      "frame_id": 38
+    },
+    "reason": "joint"
+  }
+}

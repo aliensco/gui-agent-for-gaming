@@ -1,0 +1,116 @@
+{
+  "model": null,
+  "max_calls": 0,
+  "max_seconds": 265,
+  "max_age_ms": 12000,
+  "model_timeout": 0,
+  "max_recovery": 0,
+  "drag_px": 165,
+  "calibration": "round2-720p-v1-2-2",
+  "reference_sha256": "1bcc78a0a62be0f017319162907f7f1ed77b7dcb4ed697439b4a78c9b2504d92",
+  "profile_sha256": "3234e5686d4d73c56c927a9dff8f0c6d0dbbdb4e595887c4818c4f010b37ac22",
+  "profile": {
+    "stage": "2-2",
+    "projection": [
+      [
+        [
+          1,
+          1,
+          "left"
+        ],
+        [
+          4,
+          3,
+          "left"
+        ],
+        [
+          6,
+          2,
+          "up"
+        ],
+        [
+          7,
+          2,
+          "left"
+        ],
+        [
+          7,
+          3,
+          "left"
+        ],
+        [
+          7,
+          4,
+          "down"
+        ]
+      ],
+      [
+        [
+          2,
+          2,
+          "left"
+        ],
+        [
+          4,
+          2,
+          "down"
+        ],
+        [
+          5,
+          2,
+          "right"
+        ],
+        [
+          6,
+          3,
+          "right"
+        ],
+        [
+          6,
+          4,
+          "right"
+        ]
+      ],
+      "蓝门(10,3)，常规红门(0,1)、(3,3)、(7,6)。多路汇向单蓝门。上方横道、中部折路与下方纵道都连向右侧，近蓝侧通道比入口侧宽。"
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "mode": "practice"
+  },
+  "speed": 2,
+  "max_placements": 8,
+  "minimum_drag_ms": 1550,
+  "face_tolerance_px": 32,
+  "allow_natural_recovery": true,
+  "recheck": "card+available+cost_non_decrease+slots+life+tile",
+  "skill_execution": "deployment only",
+  "camera": "normal/side",
+  "transport": "Android input",
+  "eligible": [
+    "克洛丝",
+    "塞雷娅",
+    "夜莺",
+    "棘刺",
+    "炎熔",
+    "煌",
+    "玫兰莎",
+    "红豆",
+    "能天使",
+    "艾雅法拉",
+    "蛇屠箱",
+    "讯使"
+  ],
+  "speed_after_battle_ms": 37000,
+  "direction_retries": 1,
+  "face_swipe_ms": 780,
+  "opening": "fixed-six-v2",
+  "opening_filter": false,
+  "simultaneous_casualty": true,
+  "reserve_when_stable": null,
+  "overlap_at_s": 148,
+  "drag_ms_per_pixel": 2.75,
+  "cards_sha256": "cd06406f3637b94faaaa889d0bce3a9eef72581787bf137845b2702dfc11f676",
+  "prices_sha256": "0ea59db4908ea3416038d1366522e2990347a3558b6d6728690753cf6101a5e8"
+}

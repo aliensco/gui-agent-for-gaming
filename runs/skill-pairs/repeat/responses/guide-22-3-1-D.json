@@ -1,0 +1,84 @@
+{
+  "id": "guide-22-3-1",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1996,
+          "completion_tokens": 73,
+          "cost_micro_cny": 4576,
+          "elapsed_ms": 1351
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "仅讯使可用且可支付，棘刺等干员未就绪；要道格 [7,2] 是合法落点，朝左可覆盖左侧来路并尽早拦截。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1965,
+          "completion_tokens": 44,
+          "cost_micro_cny": 4282,
+          "elapsed_ms": 1219
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "当前空场且仅有讯使可用并已支付，先部署先锋阻挡回费。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8858,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "8fa72d902040029182af9af3b7cfd4fccf26f8047e3863fb0c097abaeed9382b",
+    "context_sha256": "6f589d998ea7014126bb3e4457b25df0209b816f4f89075b1d7faead1cecdc3e",
+    "elapsed_ms": 1369,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

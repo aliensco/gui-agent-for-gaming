@@ -1,0 +1,81 @@
+{
+  "id": "guide-22-3-5",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      6,
+      4
+    ],
+    "direction": "right",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1809,
+          "completion_tokens": 61,
+          "cost_micro_cny": 4106,
+          "elapsed_ms": 1499
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使当前可部署且[6,4]向右可覆盖近蓝门要道并协助拦截；其余合法空格不影响当前防线。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1813,
+          "completion_tokens": 59,
+          "cost_micro_cny": 4098,
+          "elapsed_ms": 1584
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使费用13可用且格[6,4]可覆盖两处要道，艾雅法拉不可用；部署后无余额需等待回费。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8204,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "2bace2e3c8554b3e392ab0a8f716d555a14d24137579a1f64d4be0ee82ed59ea",
+    "context_sha256": "3ed32badcea133f3f10c29fc3d2ef17fe3f076e08d8bb9fd81b92293ae661223",
+    "elapsed_ms": 1752,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

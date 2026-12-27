@@ -1,0 +1,89 @@
+{
+  "id": "guide-24-2-1",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "讯使",
+    "tile": [
+      1,
+      3
+    ],
+    "direction": "up",
+    "frame_id": 8
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 8,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1658,
+          "completion_tokens": 83,
+          "cost_micro_cny": 3980,
+          "elapsed_ms": 1304
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "讯使可用且费用足够，优先在靠前的[1,3]向上拦截左路来敌，备选[2,2]向右兼顾中段。",
+          "candidates": [
+            {
+              "operator": "讯使",
+              "tile": [
+                1,
+                3
+              ],
+              "direction": "up"
+            },
+            {
+              "operator": "讯使",
+              "tile": [
+                2,
+                2
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1662,
+          "completion_tokens": 49,
+          "cost_micro_cny": 3716,
+          "elapsed_ms": 1233
+        },
+        "answer": {
+          "frame_id": 8,
+          "reason": "当前仅讯使可用且费用10，恰好可部署，其余干员不可用，暂无更优选择。",
+          "priority": [
+            "讯使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7696,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "f06c570039977851607e10f2cba5bed82fc0106084845b88802ee227327b599e",
+    "context_sha256": "054acbbe34ae5fa29802fef8c39f574a835e2c60bc15e3652a961a0950c0f852",
+    "elapsed_ms": 1323,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "讯使",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "up",
+      "frame_id": 8
+    },
+    "reason": "joint"
+  }
+}

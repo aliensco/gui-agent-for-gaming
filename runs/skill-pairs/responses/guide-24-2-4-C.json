@@ -1,0 +1,122 @@
+{
+  "id": "guide-24-2-4",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      2,
+      4
+    ],
+    "direction": "left",
+    "frame_id": 32
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 32,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1960,
+          "completion_tokens": 156,
+          "cost_micro_cny": 5168,
+          "elapsed_ms": 1758
+        },
+        "answer": {
+          "frame_id": 32,
+          "reason": "[2,4]面向左可覆盖左侧纵向要道并照顾蓝门前，[2,5]面向左可补守下方通路；二者均为可用高台空格。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "艾雅法拉",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "艾雅法拉",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "炎熔",
+              "tile": [
+                2,
+                4
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "炎熔",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1964,
+          "completion_tokens": 61,
+          "cost_micro_cny": 4416,
+          "elapsed_ms": 1493
+        },
+        "answer": {
+          "frame_id": 32,
+          "reason": "费用34可部署能天使或艾雅法拉；蛇屠箱已承压，优先补能天使守多路，预留费用给后续治疗。",
+          "priority": [
+            "能天使",
+            "艾雅法拉"
+          ],
+          "reserve": 14,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9584,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "70265431d115c9f7f851eed60f1971c292466f50670794a411cf43d52e0f8f63",
+    "context_sha256": "89af9690ba1fb0599c6e62c39af013c6f121fa9fd30c82e86f64848a9ef86ddf",
+    "elapsed_ms": 1776,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        2,
+        4
+      ],
+      "direction": "left",
+      "frame_id": 32
+    },
+    "reason": "joint"
+  }
+}

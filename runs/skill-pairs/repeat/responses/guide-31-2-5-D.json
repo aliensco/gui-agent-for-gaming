@@ -1,0 +1,92 @@
+{
+  "id": "guide-31-2-5",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      3,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2121,
+          "completion_tokens": 82,
+          "cost_micro_cny": 4898,
+          "elapsed_ms": 1443
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使可部署，[3,2]高台面向左可覆盖中排来路，[6,4]面向左可支援下游要道。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                3,
+                2
+              ],
+              "direction": "left"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2090,
+          "completion_tokens": 50,
+          "cost_micro_cny": 4580,
+          "elapsed_ms": 1364
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "当前可部署且费用足够的只有能天使（13费），艾雅法拉不可用，部署后留1费。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9478,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "c0bfbd4fc6f8bce15749215eeadfd9a7252183db92c5c1222111ea9ab1cf6554",
+    "context_sha256": "98107363d137a774d4f4e33a66f1d75268da8b39785d2de74e97fffac51fc78f",
+    "elapsed_ms": 1462,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        3,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

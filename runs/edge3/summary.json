@@ -1,0 +1,346 @@
+{
+  "protocol": "edge-cv-24-v1",
+  "missing": [],
+  "groups": [
+    {
+      "stage": "2-4",
+      "started": 3,
+      "wins": 3,
+      "three_stars": 3,
+      "interrupted": 0
+    }
+  ],
+  "calls": 0,
+  "rows": [
+    {
+      "slot": "edge-24-1",
+      "stage": "2-4",
+      "mode": "ark-fixed",
+      "group": "fixed",
+      "started": true,
+      "manual": false,
+      "outcome": "win",
+      "stars": 3,
+      "life": 5,
+      "confirmed": 8,
+      "actions": 8,
+      "retries": 0,
+      "exchanges": [],
+      "dispatched": [
+        {
+          "type": "deploy",
+          "frame_id": 8,
+          "operator": "讯使",
+          "tile": [
+            1,
+            3
+          ],
+          "direction": "up"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 18,
+          "operator": "能天使",
+          "tile": [
+            2,
+            4
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 35,
+          "operator": "夜莺",
+          "tile": [
+            2,
+            3
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 48,
+          "operator": "塞雷娅",
+          "tile": [
+            1,
+            5
+          ],
+          "direction": "up"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 58,
+          "operator": "艾雅法拉",
+          "tile": [
+            2,
+            5
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 70,
+          "operator": "煌",
+          "tile": [
+            2,
+            2
+          ],
+          "direction": "right"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 79,
+          "operator": "棘刺",
+          "tile": [
+            4,
+            5
+          ],
+          "direction": "right"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 93,
+          "operator": "炎熔",
+          "tile": [
+            5,
+            3
+          ],
+          "direction": "right"
+        }
+      ],
+      "failures": [],
+      "calls": 0,
+      "cost_micro_cny": 0,
+      "duration_ms": 168519,
+      "settlement": "102-settlement.png",
+      "events": "events.jsonl",
+      "events_sha256": "47679a79548253a9209fe831a7e20c960c89ec5d749e9a46ba0391c85e45f15a",
+      "source_sha256": "c5c2427ba751e745c74053d9d01dfe88179d1a9ea1cce9d7abf87b6f4497edde",
+      "settings_sha256": "da1bb225a5c96a1c35efb10d9e3c34f5ba9463ef9fa0afa1a05f8acbd78d7c09",
+      "ticket_sha256": "b75996bc5e9e3e967ca24ce15e728cfa6855df105835cab8779721cfa8ede018",
+      "video": "trial.mp4",
+      "media": "ready",
+      "fallbacks": 1
+    },
+    {
+      "slot": "edge-24-2",
+      "stage": "2-4",
+      "mode": "ark-fixed",
+      "group": "fixed",
+      "started": true,
+      "manual": false,
+      "outcome": "win",
+      "stars": 3,
+      "life": 5,
+      "confirmed": 8,
+      "actions": 8,
+      "retries": 0,
+      "exchanges": [],
+      "dispatched": [
+        {
+          "type": "deploy",
+          "frame_id": 8,
+          "operator": "讯使",
+          "tile": [
+            1,
+            3
+          ],
+          "direction": "up"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 18,
+          "operator": "能天使",
+          "tile": [
+            2,
+            4
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 34,
+          "operator": "夜莺",
+          "tile": [
+            2,
+            3
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 47,
+          "operator": "塞雷娅",
+          "tile": [
+            1,
+            5
+          ],
+          "direction": "up"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 56,
+          "operator": "艾雅法拉",
+          "tile": [
+            2,
+            5
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 68,
+          "operator": "煌",
+          "tile": [
+            2,
+            2
+          ],
+          "direction": "right"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 78,
+          "operator": "棘刺",
+          "tile": [
+            4,
+            5
+          ],
+          "direction": "right"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 92,
+          "operator": "炎熔",
+          "tile": [
+            5,
+            3
+          ],
+          "direction": "right"
+        }
+      ],
+      "failures": [],
+      "calls": 0,
+      "cost_micro_cny": 0,
+      "duration_ms": 169635,
+      "settlement": "102-settlement.png",
+      "events": "events.jsonl",
+      "events_sha256": "32f751295a71a2cdd9c74967f2deb97cdcab93e92728697879615ed5fd6336d0",
+      "source_sha256": "a0b06fa3f1e826b7ec9aa40d36cbb65027ef460ab8a0583d798638699c184fc7",
+      "settings_sha256": "da1bb225a5c96a1c35efb10d9e3c34f5ba9463ef9fa0afa1a05f8acbd78d7c09",
+      "ticket_sha256": "4bee7cd9ef3199bb4cec539744d407d34cda1804e9ec4215f43e83c3a9cac98f",
+      "video": "trial.mp4",
+      "media": "ready",
+      "fallbacks": 1
+    },
+    {
+      "slot": "edge-24-3",
+      "stage": "2-4",
+      "mode": "ark-fixed",
+      "group": "fixed",
+      "started": true,
+      "manual": false,
+      "outcome": "win",
+      "stars": 3,
+      "life": 5,
+      "confirmed": 8,
+      "actions": 8,
+      "retries": 0,
+      "exchanges": [],
+      "dispatched": [
+        {
+          "type": "deploy",
+          "frame_id": 8,
+          "operator": "讯使",
+          "tile": [
+            1,
+            3
+          ],
+          "direction": "up"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 19,
+          "operator": "能天使",
+          "tile": [
+            2,
+            4
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 37,
+          "operator": "夜莺",
+          "tile": [
+            2,
+            3
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 47,
+          "operator": "塞雷娅",
+          "tile": [
+            1,
+            5
+          ],
+          "direction": "up"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 58,
+          "operator": "艾雅法拉",
+          "tile": [
+            2,
+            5
+          ],
+          "direction": "left"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 69,
+          "operator": "煌",
+          "tile": [
+            2,
+            2
+          ],
+          "direction": "right"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 79,
+          "operator": "棘刺",
+          "tile": [
+            4,
+            5
+          ],
+          "direction": "right"
+        },
+        {
+          "type": "deploy",
+          "frame_id": 94,
+          "operator": "炎熔",
+          "tile": [
+            5,
+            3
+          ],
+          "direction": "right"
+        }
+      ],
+      "failures": [],
+      "calls": 0,
+      "cost_micro_cny": 0,
+      "duration_ms": 167316,
+      "settlement": "104-settlement.png",
+      "events": "events.jsonl",
+      "events_sha256": "4fa97247b3632c69fc4fb04f8de18f2318629df0651562ccbaa62641e16ee5e5",
+      "source_sha256": "18b7811c921408befc003220310ce74d141ec470ae2403ceafa8f55ec8e7e71d",
+      "settings_sha256": "da1bb225a5c96a1c35efb10d9e3c34f5ba9463ef9fa0afa1a05f8acbd78d7c09",
+      "ticket_sha256": "924d6293f8276503a40abdeba497b6707813ef9587061ced3ec2a09c79d52e8e",
+      "video": "trial.mp4",
+      "media": "ready",
+      "fallbacks": 1
+    }
+  ]
+}

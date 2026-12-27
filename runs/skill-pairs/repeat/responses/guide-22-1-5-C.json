@@ -1,0 +1,89 @@
+{
+  "id": "guide-22-1-5",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "能天使",
+    "tile": [
+      6,
+      4
+    ],
+    "direction": "right",
+    "frame_id": 43
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 43,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1809,
+          "completion_tokens": 95,
+          "cost_micro_cny": 4378,
+          "elapsed_ms": 1395
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使可用且费用足够，候选格中[6,4]朝右可覆盖下方要道[x7,4]，[2,2]朝左可提前覆盖上方来路，其他合法格覆盖较弱。",
+          "candidates": [
+            {
+              "operator": "能天使",
+              "tile": [
+                6,
+                4
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "能天使",
+              "tile": [
+                2,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1813,
+          "completion_tokens": 51,
+          "cost_micro_cny": 4034,
+          "elapsed_ms": 1238
+        },
+        "answer": {
+          "frame_id": 43,
+          "reason": "能天使费用13且可用，当前14费足够，但部署后仅余1费；艾雅法拉不可用。",
+          "priority": [
+            "能天使"
+          ],
+          "reserve": 1,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8412,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "4ed0822c53e79622f3a1f7c5790a9817c07c47da636da8ce278b0ddd20affa50",
+    "context_sha256": "0d90b8cd92f85f9dd1b1704ea89bb0a54e407ba147eecd4a1bb03e52004969c8",
+    "elapsed_ms": 1412,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "能天使",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "frame_id": 43
+    },
+    "reason": "joint"
+  }
+}

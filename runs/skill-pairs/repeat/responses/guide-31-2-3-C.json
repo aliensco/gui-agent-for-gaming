@@ -1,0 +1,81 @@
+{
+  "id": "guide-31-2-3",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      7,
+      2
+    ],
+    "direction": "left",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1634,
+          "completion_tokens": 57,
+          "cost_micro_cny": 3724,
+          "elapsed_ms": 1663
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺仅可部署在[7,2]，向左可同时覆盖讯使和克洛丝并覆盖要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                7,
+                2
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1638,
+          "completion_tokens": 56,
+          "cost_micro_cny": 3724,
+          "elapsed_ms": 1799
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "费用18刚好可部署夜莺，且[7,2]合法空格能覆盖讯使与克洛丝，优先尽早布防治疗。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7448,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "44868f0bda7d8dd043930dd3333dce0a56689de59992cd0a335ed0b83956a8f6",
+    "context_sha256": "7c6a65e5db3d9f2f1a045140057024753a56741cd47b8dbdb8bb26eeff95895d",
+    "elapsed_ms": 1868,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        7,
+        2
+      ],
+      "direction": "left",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

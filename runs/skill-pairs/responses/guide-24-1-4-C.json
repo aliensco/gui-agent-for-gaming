@@ -1,0 +1,81 @@
+{
+  "id": "guide-24-1-4",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      2,
+      5
+    ],
+    "direction": "left",
+    "frame_id": 40
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 40,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1666,
+          "completion_tokens": 57,
+          "cost_micro_cny": 3788,
+          "elapsed_ms": 1222
+        },
+        "answer": {
+          "frame_id": 40,
+          "reason": "夜莺可部署于[2,5]，朝左可覆盖蛇屠箱与克洛丝并兼顾要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                2,
+                5
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1670,
+          "completion_tokens": 50,
+          "cost_micro_cny": 3740,
+          "elapsed_ms": 1363
+        },
+        "answer": {
+          "frame_id": 40,
+          "reason": "费用25足够部署夜莺18费，且[2,5]可落入给定合法格并补充治疗覆盖。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7528,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "98584af4fe4c53cf0c8177fa9c53842bfdb1624bae404de87d3311b61dc95d0e",
+    "context_sha256": "31774e655eb6a4c4c54f95db4c182b88f739d142f7e570f3d5d38dece6b66b21",
+    "elapsed_ms": 1385,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "left",
+      "frame_id": 40
+    },
+    "reason": "joint"
+  }
+}

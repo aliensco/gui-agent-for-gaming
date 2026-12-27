@@ -1,0 +1,14 @@
+{
+  "slot": "base-A",
+  "group": "A",
+  "phase": "base",
+  "stage": "2-2",
+  "generation": 0,
+  "model": "deepseek-flash",
+  "p_id": null,
+  "p_text": "",
+  "p_hash": null,
+  "e_id": null,
+  "e_text": "",
+  "e_hash": null
+}

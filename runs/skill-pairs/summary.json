@@ -1,0 +1,90 @@
+{
+  "all": {
+    "n": 41,
+    "valid": 41,
+    "changed": 9,
+    "operator": 0,
+    "tile_only": 3,
+    "timing": 6,
+    "C": {
+      "deploy": 36,
+      "wait": 5,
+      "error": 0,
+      "micro": 323860,
+      "calls": 82
+    },
+    "D": {
+      "deploy": 40,
+      "wait": 1,
+      "error": 0,
+      "micro": 373126,
+      "calls": 82
+    }
+  },
+  "2-2": {
+    "n": 15,
+    "valid": 15,
+    "changed": 4,
+    "operator": 0,
+    "tile_only": 1,
+    "timing": 3,
+    "C": {
+      "deploy": 12,
+      "wait": 3,
+      "error": 0,
+      "micro": 120220,
+      "calls": 30
+    },
+    "D": {
+      "deploy": 15,
+      "wait": 0,
+      "error": 0,
+      "micro": 138930,
+      "calls": 30
+    }
+  },
+  "3-1": {
+    "n": 13,
+    "valid": 13,
+    "changed": 4,
+    "operator": 0,
+    "tile_only": 1,
+    "timing": 3,
+    "C": {
+      "deploy": 11,
+      "wait": 2,
+      "error": 0,
+      "micro": 102420,
+      "calls": 26
+    },
+    "D": {
+      "deploy": 12,
+      "wait": 1,
+      "error": 0,
+      "micro": 117310,
+      "calls": 26
+    }
+  },
+  "2-4": {
+    "n": 13,
+    "valid": 13,
+    "changed": 1,
+    "operator": 0,
+    "tile_only": 1,
+    "timing": 0,
+    "C": {
+      "deploy": 13,
+      "wait": 0,
+      "error": 0,
+      "micro": 101220,
+      "calls": 26
+    },
+    "D": {
+      "deploy": 13,
+      "wait": 0,
+      "error": 0,
+      "micro": 116886,
+      "calls": 26
+    }
+  }
+}

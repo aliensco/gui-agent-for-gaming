@@ -1,0 +1,81 @@
+{
+  "id": "guide-31-1-2",
+  "condition": "C",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      4,
+      4
+    ],
+    "direction": "left",
+    "frame_id": 14
+  },
+  "trace": {
+    "group": "C",
+    "frame_id": 14,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1698,
+          "completion_tokens": 66,
+          "cost_micro_cny": 3924,
+          "elapsed_ms": 1654
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "克洛丝可用且费用够，部署在[4,4]朝左可覆盖左方来袭通道，并避开已占用的[7,4]。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                4,
+                4
+              ],
+              "direction": "left"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1702,
+          "completion_tokens": 57,
+          "cost_micro_cny": 3860,
+          "elapsed_ms": 1833
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "当前费用10，克洛丝费用9且已可部署于[4,4]，能天使等其余干员不可用或费用不足。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 7784,
+    "skills": {},
+    "rejected": [],
+    "image_sha256": "7076d07381412c32a64a3af538455638c45ed5b13dedc451a762259c99b5526c",
+    "context_sha256": "29ce04fb0e35eb8b90fcd6ba0c78b603a0ae5227ad6a0c91c7a0c01dc6a6a101",
+    "elapsed_ms": 1903,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        4,
+        4
+      ],
+      "direction": "left",
+      "frame_id": 14
+    },
+    "reason": "joint"
+  }
+}

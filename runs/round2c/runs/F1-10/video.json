@@ -1,0 +1,159 @@
+{
+  "stage": "2-2",
+  "slot": "F1-10",
+  "group": "F",
+  "group_trial": true,
+  "mode": "ark-adb",
+  "events_sha256": "87c4c7d275040b3da7331e0fddbf02392ad5ef70242176416fac4a534769be16",
+  "log_outcomes": [
+    "settlement"
+  ],
+  "terminal": "settlement",
+  "covers_formation_to_result": true,
+  "stable_badges": 3,
+  "source_backup_present": true,
+  "synchronization": {
+    "request_offset_s": 154.932331,
+    "measured_offset_s": 154.951222,
+    "pairs": [
+      {
+        "trial_pts_s": 154.796778,
+        "continuation_pts_s": 0.0,
+        "mae_96x54": 2.361
+      },
+      {
+        "trial_pts_s": 157.049144,
+        "continuation_pts_s": 2.0967,
+        "mae_96x54": 1.715
+      },
+      {
+        "trial_pts_s": 159.073289,
+        "continuation_pts_s": 4.125333,
+        "mae_96x54": 1.972
+      },
+      {
+        "trial_pts_s": 161.180356,
+        "continuation_pts_s": 6.228456,
+        "mae_96x54": 1.809
+      },
+      {
+        "trial_pts_s": 163.263433,
+        "continuation_pts_s": 8.311844,
+        "mae_96x54": 1.753
+      },
+      {
+        "trial_pts_s": 165.448044,
+        "continuation_pts_s": 10.497344,
+        "mae_96x54": 1.884
+      },
+      {
+        "trial_pts_s": 167.501389,
+        "continuation_pts_s": 12.550656,
+        "mae_96x54": 1.833
+      },
+      {
+        "trial_pts_s": 169.546133,
+        "continuation_pts_s": 14.589867,
+        "mae_96x54": 1.645
+      },
+      {
+        "trial_pts_s": 171.647656,
+        "continuation_pts_s": 16.696,
+        "mae_96x54": 1.628
+      },
+      {
+        "trial_pts_s": 173.6886,
+        "continuation_pts_s": 18.737678,
+        "mae_96x54": 1.598
+      },
+      {
+        "trial_pts_s": 175.731244,
+        "continuation_pts_s": 20.782711,
+        "mae_96x54": 1.485
+      },
+      {
+        "trial_pts_s": 177.818122,
+        "continuation_pts_s": 22.862322,
+        "mae_96x54": 1.491
+      },
+      {
+        "trial_pts_s": 179.830678,
+        "continuation_pts_s": 24.879456,
+        "mae_96x54": 1.58
+      }
+    ],
+    "estimated_overlap_s": 25.079545
+  },
+  "video": {
+    "frame_origin": 0,
+    "time_base": "seconds, start/end relative to primary",
+    "size": [
+      1280,
+      720
+    ],
+    "retained_xywh": [
+      0,
+      46,
+      400,
+      346
+    ],
+    "audio_streams": 0,
+    "source_metadata_removed": true
+  },
+  "clips": [
+    {
+      "filename": "trial.mp4",
+      "capture_request_utc": "2026-12-26T14:44:32.363860+00:00",
+      "source_sha256": "29134af6d902399e43eb49a76797560b7c9c56cf504cceb3ac9be8c42f3e14f2",
+      "source_bytes": 34907915,
+      "frames": 3022,
+      "first_pts_s": 0.0,
+      "last_pts_s": 180.030767,
+      "max_pts_gap_s": 2.376189,
+      "start_s": 0.0,
+      "end_s": 180.030767,
+      "first_hud_s": 31.451178,
+      "last_hud_s": 180.030767,
+      "black_transition_pts_s": null,
+      "terminal": "battle",
+      "first_terminal_pts_s": null,
+      "first_settlement_pts_s": null,
+      "stable_badges": null,
+      "stable_badges_from_s": null,
+      "cutoff_s": null,
+      "masked_frames": 0,
+      "sha256": "1317f1adc2d12735a5dca0d74471515ebb947d5fb74f68dd71848ee27193bb17",
+      "bytes": 34905281,
+      "frames_and_pts_checked_against_source": true
+    },
+    {
+      "filename": "continuation.mp4",
+      "capture_request_utc": "2026-12-26T14:47:07.296191+00:00",
+      "source_sha256": "101caed2d4d5f702d5544b51bdfe502a5467456488e657786327bbdca563d911",
+      "source_bytes": 11320046,
+      "frames": 1148,
+      "first_pts_s": 0.0,
+      "last_pts_s": 73.242678,
+      "max_pts_gap_s": 2.042122,
+      "start_s": 154.951222,
+      "end_s": 228.1939,
+      "first_hud_s": 0.0,
+      "last_hud_s": 61.155522,
+      "black_transition_pts_s": 61.255744,
+      "terminal": "settlement",
+      "first_terminal_pts_s": 66.106144,
+      "first_settlement_pts_s": 66.106144,
+      "stable_badges": 3,
+      "stable_badges_from_s": 67.323133,
+      "cutoff_s": 60.172311,
+      "masked_frames": 239,
+      "first_mask_frame": 909,
+      "first_mask_pts_s": 60.183533,
+      "mask_checked": true,
+      "peak_bgr_outside_crop": 0,
+      "sha256": "5bc5163f23436e3a0455ea5b14599726d9587aa2991feb23716b415066c96b0b",
+      "bytes": 17923881,
+      "frames_and_pts_checked_against_source": true
+    }
+  ]
+}

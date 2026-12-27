@@ -1,0 +1,92 @@
+{
+  "id": "guide-22-3-2",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "克洛丝",
+    "tile": [
+      5,
+      2
+    ],
+    "direction": "right",
+    "frame_id": 14
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 14,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2149,
+          "completion_tokens": 86,
+          "cost_micro_cny": 4986,
+          "elapsed_ms": 1490
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "克洛丝可用且[5,2]面向右可覆盖多路通向蓝门的要道，[6,3]面向右也覆盖三处要道。",
+          "candidates": [
+            {
+              "operator": "克洛丝",
+              "tile": [
+                5,
+                2
+              ],
+              "direction": "right"
+            },
+            {
+              "operator": "克洛丝",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 2118,
+          "completion_tokens": 48,
+          "cost_micro_cny": 4620,
+          "elapsed_ms": 1511
+        },
+        "answer": {
+          "frame_id": 14,
+          "reason": "仅有先锋讯使在场且尚无射手，费用10足以部署克洛丝，应立即补齐物理输出。",
+          "priority": [
+            "克洛丝"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 9606,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "44e5bfca12c7bcd76bb4f5d8937d33ff93f9fc3bf8d6e5c97fa0b83710bf3131",
+    "context_sha256": "49056d443222d838e55cb32d83d7d64b92883d12cb9bc2125a5233487e901269",
+    "elapsed_ms": 1582,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "克洛丝",
+      "tile": [
+        5,
+        2
+      ],
+      "direction": "right",
+      "frame_id": 14
+    },
+    "reason": "joint"
+  }
+}

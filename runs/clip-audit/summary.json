@@ -1,0 +1,30 @@
+{
+  "before": {
+    "n": 465,
+    "distinct": 465,
+    "fit": 0,
+    "within": 0,
+    "median_delta": null
+  },
+  "no_placement": {
+    "n": 4,
+    "distinct": 4,
+    "fit": 0,
+    "within": 0,
+    "median_delta": null
+  },
+  "measured": {
+    "n": 454,
+    "distinct": 454,
+    "fit": 432,
+    "within": 432,
+    "median_delta": 0.371
+  },
+  "unknown": {
+    "n": 7,
+    "distinct": 7,
+    "fit": 7,
+    "within": 7,
+    "median_delta": null
+  }
+}

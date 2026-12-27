@@ -1,0 +1,39 @@
+{
+  "slot": "E1-E1",
+  "primary": "interrupted",
+  "post_hoc": "video_only",
+  "source_sha256": "7412aca9bea44dcb50c50bc2ee17dd46248f50fc7bf467879a4f692dd2c96ad6",
+  "events_sha256": "fd3d7392c66621e290076480f96588953fc1561e1a55ab508b5d7d4ffa60635c",
+  "crop_xywh": [
+    0,
+    46,
+    400,
+    346
+  ],
+  "regular_log_unchanged": true,
+  "three_star_consecutive_frames": 127,
+  "interval_seconds": [
+    112.0203,
+    116.000211
+  ],
+  "frames": [
+    {
+      "frame_index": 2455,
+      "pts_seconds": 112.0203,
+      "image": "settlement-02455.png",
+      "sha256": "a1f17113e5012855c006030195eb4d18f51f4b457bd0db854ae53fc3d31a612b"
+    },
+    {
+      "frame_index": 2518,
+      "pts_seconds": 114.211278,
+      "image": "settlement-02518.png",
+      "sha256": "5d2f909804fabb170f4b219be7bb0ab8ed11ce7253d8eececc7cbeaba77dbd2a"
+    },
+    {
+      "frame_index": 2581,
+      "pts_seconds": 116.000211,
+      "image": "settlement-02581.png",
+      "sha256": "0b70e5984abe14f40d038cc5431809495d787bff186f108ae5de6eb18912a69c"
+    }
+  ]
+}

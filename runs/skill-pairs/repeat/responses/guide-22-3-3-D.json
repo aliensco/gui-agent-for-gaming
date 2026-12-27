@@ -1,0 +1,84 @@
+{
+  "id": "guide-22-3-3",
+  "condition": "D",
+  "action": {
+    "type": "deploy",
+    "operator": "夜莺",
+    "tile": [
+      6,
+      3
+    ],
+    "direction": "right",
+    "frame_id": 29
+  },
+  "trace": {
+    "group": "D",
+    "frame_id": 29,
+    "model": "deepseek-flash",
+    "roles": {
+      "spatial": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1962,
+          "completion_tokens": 63,
+          "cost_micro_cny": 4428,
+          "elapsed_ms": 1602
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "夜莺仅可部署于高台格[6,3]，向右可同时覆盖已部署的讯使与克洛丝并兼顾要道。",
+          "candidates": [
+            {
+              "operator": "夜莺",
+              "tile": [
+                6,
+                3
+              ],
+              "direction": "right"
+            }
+          ]
+        }
+      },
+      "resource": {
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1931,
+          "completion_tokens": 45,
+          "cost_micro_cny": 4222,
+          "elapsed_ms": 1326
+        },
+        "answer": {
+          "frame_id": 29,
+          "reason": "费用18可支付夜莺，已部署先锋与射手，补医疗覆盖前排和射手。",
+          "priority": [
+            "夜莺"
+          ],
+          "reserve": 0,
+          "wait": false
+        }
+      }
+    },
+    "calls": 2,
+    "cost_micro_cny": 8650,
+    "skills": {
+      "spatial": "e2d7df7ea85187e7fa77d8d317531b1bf2bc6dda5926b9b2417645a2c675cf4c",
+      "resource": "89a9decf74c206d9a3c9a80feb90746b170b767736bb691bf523146d1a6ae040"
+    },
+    "rejected": [],
+    "image_sha256": "90eb74d89bb170f5176291dd06895abc5590b4664f6075cb99843c1f4aa84df8",
+    "context_sha256": "9d8e2f6c8ad2866ee9da2acd20d9ee29c61695880fd155a497d09f2869eb9c27",
+    "elapsed_ms": 1630,
+    "ok": true,
+    "action": {
+      "type": "deploy",
+      "operator": "夜莺",
+      "tile": [
+        6,
+        3
+      ],
+      "direction": "right",
+      "frame_id": 29
+    },
+    "reason": "joint"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "data": {
+    "group": "edge3",
+    "target": [
+      2,
+      1
+    ],
+    "times": [
+      0,
+      12,
+      35,
+      90
+    ],
+    "source": {
+      "013-view.png": "a45905861647d4b8a7a487a707e8dc482046bfba6167a75dc8a89bfb59d35329",
+      "028-view.png": "f40ce0327b159876d266d6136ce1c4a6cbbda7de30121608ee0a0babf6aa3edf"
+    },
+    "threshold": 0.65,
+    "transform": "append cv2.flip(template, 1)",
+    "metric": "TP, FP, FN, TN, unreadable; evaluate previous and new sessions separately",
+    "code": "767b53135f9a1ff4263d79b40e7bd1277dfd2daad75b105c718b1d0a9fac21f6",
+    "baseline_code": "2740aac323205f9c05c32595a20c60e2a3e4efed157385f8983f494d6ccca5c7"
+  },
+  "sha256": "67a653c5b68767f7f529ea6b6095f5314c9ff3e5cc2e049eb38c57314fa590f6"
+}

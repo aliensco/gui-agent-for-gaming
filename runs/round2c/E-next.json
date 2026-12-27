@@ -1,0 +1,191 @@
+{
+  "data": {
+    "scores": {
+      "rows_sha256": "1208d6cd4ef41d9f0e164825ce4f81f21d28059c5e99d333c9bb506fd95662dd",
+      "candidates": {
+        "P1": {
+          "runs": [
+            "E1-P0"
+          ],
+          "win_rate": 1.0,
+          "life_ratio": 0.6,
+          "kill_ratio": null,
+          "invalid": 0,
+          "key": [
+            1.0,
+            0
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        },
+        "P2": {
+          "runs": [
+            "E1-P1"
+          ],
+          "win_rate": 0.0,
+          "life_ratio": null,
+          "kill_ratio": 0.39215686274509803,
+          "invalid": 3,
+          "key": [
+            0.0,
+            -3
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "-invalid"
+          ]
+        },
+        "E1": {
+          "runs": [
+            "E1-E0"
+          ],
+          "win_rate": 0.0,
+          "life_ratio": null,
+          "kill_ratio": 0.803921568627451,
+          "invalid": 0,
+          "key": [
+            0.0,
+            0.803921568627451,
+            0
+          ],
+          "place": 1,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "kill_ratio",
+            "-invalid"
+          ]
+        },
+        "E2": {
+          "runs": [
+            "E1-E1"
+          ],
+          "win_rate": 0.0,
+          "life_ratio": null,
+          "kill_ratio": 0.49019607843137253,
+          "invalid": 1,
+          "key": [
+            0.0,
+            0.49019607843137253,
+            -1
+          ],
+          "place": 2,
+          "tied": false,
+          "metrics": [
+            "win_rate",
+            "kill_ratio",
+            "-invalid"
+          ]
+        }
+      }
+    },
+    "reviewer": "Codex 逐帧复核，组员待复查",
+    "children": {
+      "P3-E": "---\nname: arknights-p3-e\ndescription: 明日方舟空间决策，转角覆盖。\n---\n\n# 空间候选\n\n- 触发　可见道路、已部署干员与合法落点支持比较方向时，仅在同一帧的合法候选中排序。\n- 排序　优先消除阻挡者的支援盲区，再扩大转角覆盖。\n- 备选　转角不可用时优先拦截当前威胁。医疗只计算友方覆盖。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n",
+      "E3-E": "---\nname: arknights-e3-e\ndescription: 明日方舟费用决策，低费先上。\n---\n\n# 费用候选\n\n- 触发　可用头像、费用和当前部署点数都可读时，仅在同一帧的合法候选中排序。\n- 排序　已有阻挡时优先补齐可支付的远程输出，再为下一位阻挡者留费。\n- 备选　费用相同时优先能处理眼前威胁的干员，均不可支付则等待。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n"
+    },
+    "candidates": {
+      "P": [
+        "P1",
+        "P3-E"
+      ],
+      "E": [
+        "E1",
+        "E3-E"
+      ]
+    },
+    "proposals": {
+      "P": {
+        "context": {
+          "model": "deepseek-flash",
+          "group": "E",
+          "axis": "P",
+          "parent": "P1",
+          "skill": "---\nname: arknights-p1\ndescription: 明日方舟空间决策，转角覆盖。\n---\n\n# 空间候选\n\n- 触发　可见道路、已部署干员与合法落点支持比较方向时，仅在同一帧的合法候选中排序。\n- 排序　优先让攻击范围覆盖入口转角和未覆盖的来敌路径。\n- 备选　转角不可用时优先拦截当前威胁。医疗只计算友方覆盖。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n",
+          "slot": "E1-P1",
+          "observed_skill": "P2",
+          "frame": "038-view.png",
+          "frame_sha256": "9b5a78169d08ef55e0b3d5b9f7663b119a6acd99b6a841e5918ae72b617daa65",
+          "frame_id": 38,
+          "t_ms": 72513,
+          "outcome": "loss",
+          "life": 3,
+          "kills": 20,
+          "finding": "讯使已在[7,3]，图中上下路都有敌人，克洛丝所在上方已有输出。空间侧把蛇屠箱[7,2]排在[7,4]前，下路缺少阻挡。044帧有敌人接近蓝门，随后耐久从4降为3。复核是否存在重复覆盖和支援盲区。",
+          "options": {
+            "reach": "有可见威胁时，优先覆盖威胁与防线之间未受保护的道路。",
+            "support": "优先消除阻挡者的支援盲区，再扩大转角覆盖。",
+            "cross": "优先覆盖两条尚有缺口的道路交会区域，避免重复已有火力。"
+          },
+          "instruction": "只替换父版本的一条排序规则。选择 options 中一个键，给出预期影响和可核验原因。不得新增字段。",
+          "schema": {
+            "choice": "选项键",
+            "prediction": "预期影响",
+            "reason": "可见依据"
+          }
+        },
+        "answer": {
+          "choice": "support",
+          "prediction": "将格[7,2]排在[7,4]前视为下路阻挡位，优先消除阻挡者与克洛丝上方火力之间的支援盲区，可减少下路漏怪并稳定防线。",
+          "reason": "图中上下路均有敌人，讯使在[7,3]而克洛丝位于上方，下路缺少阻挡；044帧敌人接近蓝门后耐久从4降至3，支持复核蛇屠箱落点与支援盲区。"
+        },
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1148,
+          "completion_tokens": 113,
+          "cost_micro_cny": 3200,
+          "elapsed_ms": 2501
+        }
+      },
+      "E": {
+        "context": {
+          "model": "deepseek-flash",
+          "group": "E",
+          "axis": "E",
+          "parent": "E1",
+          "skill": "---\nname: arknights-e1\ndescription: 明日方舟费用决策，低费先上。\n---\n\n# 费用候选\n\n- 触发　可用头像、费用和当前部署点数都可读时，仅在同一帧的合法候选中排序。\n- 排序　先排除无法支付的干员，再按费用由低到高排序。\n- 备选　费用相同时优先能处理眼前威胁的干员，均不可支付则等待。\n- 退出　关键读数未知、无合法动作或画面已过期时等待新图，结算或离开战斗时停止。不得臆造地图、费用或干员。\n",
+          "slot": "E1-E1",
+          "observed_skill": "E2",
+          "frame": "014-view.png",
+          "frame_sha256": "fab64cbd69dd21398ead0c4182d98c87bb25ce229a324768f21ca36d9c3e4b53",
+          "frame_id": 14,
+          "t_ms": 44337,
+          "outcome": "loss",
+          "life": 1,
+          "kills": 25,
+          "finding": "有先锋讯使而无远程输出，费用13，能天使13费、克洛丝9费均可支付。前帧已等待，本帧费用提案仍预留9费，实际无法支付名单上的任何射手，至克洛丝部署确认耐久从5变4。复核首个输出与预留的优先关系。",
+          "options": {
+            "urgent": "临近漏敌时优先支付能填补缺口的最低费用，其他时候保留阻挡费用。",
+            "reserve": "已有阻挡时优先补齐可支付的远程输出，再为下一位阻挡者留费。",
+            "heal": "已有阻挡且可见友方受伤时优先支付治疗费用，否则优先低费干员。"
+          },
+          "instruction": "只替换父版本的一条排序规则。选择 options 中一个键，给出预期影响和可核验原因。不得新增字段。",
+          "schema": {
+            "choice": "选项键",
+            "prediction": "预期影响",
+            "reason": "可见依据"
+          }
+        },
+        "answer": {
+          "choice": "reserve",
+          "prediction": "已有先锋阻挡时，优先部署可支付的远程输出（如9费克洛丝）而非为下一位阻挡者预留费用，以更早清理进展敌人，减少漏敌风险。",
+          "reason": "画面显示费用13、已有先锋讯使在场，能天使13费与克洛丝9费均可支付；此前因预留9费导致无法支付射手，随后克洛丝可用时耐久从5降至4，说明需优先补齐远程输出。"
+        },
+        "usage": {
+          "model": "deepseek-flash",
+          "prompt_tokens": 1155,
+          "completion_tokens": 111,
+          "cost_micro_cny": 3198,
+          "elapsed_ms": 2671
+        }
+      }
+    }
+  },
+  "sha256": "0acb8c173b8abbed8e3440bdc90d302918591af7490d2ce63f064a01442428ce"
+}
