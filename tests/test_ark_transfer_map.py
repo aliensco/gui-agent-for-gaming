@@ -3,7 +3,6 @@
 import unittest
 from pathlib import Path
 
-import cv2
 import numpy as np
 
 from ark.pilot import center as original
@@ -129,5 +128,5 @@ class TransferMapTests(unittest.TestCase):
         before, after = folder / "028-pre-drop.png", folder / "031-feedback.png"
         if not (before.is_file() and after.is_file()):
             self.skipTest("需本地 1-7 记录")
-        self.assertFalse(locate("1-8", cv2.imread(str(before)), (2, 3), False))
-        self.assertTrue(locate("1-8", cv2.imread(str(after)), (2, 3), False))
+        self.assertFalse(locate("1-8", read_image(folder, before.name), (2, 3), False))
+        self.assertTrue(locate("1-8", read_image(folder, after.name), (2, 3), False))

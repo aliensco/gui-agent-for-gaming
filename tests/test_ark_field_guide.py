@@ -14,6 +14,7 @@ from ark import field_guide as fg
 from ark import partial_record, round2, round2_rules, skill_pairs, study, transfer
 from ark.brain import Brain, _Board, _State
 from ark.formal import sha
+from vision.images import read_image
 
 
 class GuideTests(unittest.TestCase):
@@ -120,7 +121,7 @@ class GuideTests(unittest.TestCase):
         )
         file = folder / obs["image"]
         with fg.profile():
-            _, state, board = fg.scene("2-2", cv2.imread(str(file)), [], sha(file))
+            _, state, board = fg.scene("2-2", read_image(folder, obs["image"]), [], sha(file))
         obs.update(state=state, board=board)
         context = dict(
             frame_id=obs["frame_id"],

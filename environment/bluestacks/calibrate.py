@@ -7,6 +7,8 @@ from time import sleep
 
 import cv2
 
+from vision.images import save_image
+
 from .platform_io import window_type
 
 
@@ -31,13 +33,11 @@ def calibrate(window, target):
         pixels_per_point=[w / width, h / height],
         aspect=w / h,
     )
-    for i in range(2):
-        if i:
-            sleep(0.5)
-            other = window.grab()
-            meta["mean_abs_change"] = float(cv2.absdiff(image, other).mean())
-        if not cv2.imwrite(str(target / f"preview{i}.png"), other if i else image):
-            raise OSError("preview write failed")
+    save_image(target / "preview0.png", image)
+    sleep(0.5)
+    other = window.grab()
+    meta["mean_abs_change"] = float(cv2.absdiff(image, other).mean())
+    save_image(target / "preview1.png", other)
     overlay = image.copy()
     for axis, length, scale in [(0, width, w / width), (1, height, h / height)]:
         for pt in range(0, length, 50):
@@ -53,8 +53,7 @@ def calibrate(window, target):
                 (0, 220, 255),
                 2,
             )
-    if not cv2.imwrite(str(target / "ruler.png"), overlay):
-        raise OSError("ruler write failed")
+    save_image(target / "ruler.png", overlay)
     (target / "window.json").write_text(json.dumps(meta, indent=2))
     return meta
 

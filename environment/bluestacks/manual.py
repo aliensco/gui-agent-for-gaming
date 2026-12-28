@@ -10,6 +10,8 @@ from time import sleep
 
 import cv2
 
+from vision.images import save_image
+
 from .client import Game, check_reference, choose_window
 from .platform_io import DEFAULT_CROP, desktop, window_type
 from .recorder import Recorder
@@ -115,8 +117,7 @@ def manual(args):
             cv2.circle(preview, point, 12, (0, 240, 255), 3)
         if len(points) == 2:
             cv2.arrowedLine(preview, *points, (0, 240, 255), 3)
-        if not cv2.imwrite(str(path / "preview.png"), preview):
-            raise OSError("preview write failed")
+        save_image(path / "preview.png", preview)
         print(path, flush=True)
         if not args.execute:
             return

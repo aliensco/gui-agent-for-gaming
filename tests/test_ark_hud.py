@@ -3,10 +3,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-import cv2
 import numpy as np
 
 from ark.hud import audit, report, run_case, save, scoped_merge, sha, zoom
+from vision.images import save_image
 
 VALUES = dict(kills=0, total=53, life=3, cost=10, slots=8)
 
@@ -36,13 +36,13 @@ class Fake:
 
 class HUDTests(unittest.TestCase):
     def setUp(self):
-        temp = tempfile.TemporaryDirectory()
+        temp = tempfile.TemporaryDirectory(prefix="战斗读数-")
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
         inputs = self.root / "inputs"
         inputs.mkdir()
         self.image = inputs / "one.png"
-        cv2.imwrite(str(self.image), np.zeros((180, 320, 3), np.uint8))
+        save_image(self.image, np.zeros((180, 320, 3), np.uint8))
         self.label = dict(sha256=sha(self.image.read_bytes()), values=VALUES)
         save(inputs / "labels.json", dict(one=self.label))
         self.target = self.root / "one"

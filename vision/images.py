@@ -20,8 +20,11 @@ def read_image(folder, name):
 
 def save_image(path, img):
     path = Path(path)
+    ok, encoded = cv2.imencode(".png", img)
+    if not ok:
+        raise OSError(f"无法编码 PNG 图像 {path.name}")
     path.parent.mkdir(exist_ok=True, parents=True)
-    path.write_bytes(cv2.imencode(".png", img)[1].tobytes())
+    path.write_bytes(encoded.tobytes())
 
 
 def crop(img, rect):

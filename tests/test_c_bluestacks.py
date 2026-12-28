@@ -6,6 +6,29 @@ from tempfile import TemporaryDirectory
 from unittest.mock import Mock, patch
 
 
+@unittest.skipUnless(find_spec("cv2"), "optional GUI dependencies")
+class CalibrationTests(unittest.TestCase):
+    def test_previews_in_chinese_directory(self):
+        import numpy as np
+
+        from environment.bluestacks.calibrate import calibrate
+        from vision.images import read_image
+
+        first = np.zeros((90, 160, 3), np.uint8)
+        first[20:50, 30:60] = (10, 90, 200)
+        second = 255 - first
+        window = Mock(wid=1, rect=(0, 0, 160, 90), original=(0, 0, 160, 90))
+        window.grab.side_effect = [first, second]
+        with TemporaryDirectory() as root, patch("environment.bluestacks.calibrate.sleep"):
+            target = Path(root) / "蓝叠 标定" / "第一局"
+            calibrate(window, target)
+            np.testing.assert_array_equal(read_image(target, "preview0.png"), first)
+            np.testing.assert_array_equal(read_image(target, "preview1.png"), second)
+            ruler = read_image(target, "ruler.png")
+            self.assertEqual(ruler.shape, first.shape)
+            self.assertFalse(np.array_equal(ruler, first))
+
+
 @unittest.skipUnless(
     sys.platform == "darwin" and find_spec("Quartz") and find_spec("cv2"),
     "optional macOS capture dependencies",
