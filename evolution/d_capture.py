@@ -34,7 +34,8 @@ def decode_raw(data):
 
 def shared_frame(device, folder=SHARE):
     # 每次新建空文件并从同一文件描述符读。写入中断、旧文件或路径不对应均不能通过。
-    with NamedTemporaryFile(prefix=".ark-frame-", dir=folder) as temp:
+    # Windows 下让写入端可以再次打开文件。退出 with 时仍自动删除，异常也会清理。
+    with NamedTemporaryFile(prefix=".ark-frame-", dir=folder, delete_on_close=False) as temp:
         path = ANDROID + "/" + Path(temp.name).name
         cmd = f"test -f {path} && screencap | dd of={path} bs=64k 2>/dev/null && echo complete"
         if device.shell(cmd).strip() != "complete":
