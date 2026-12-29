@@ -1,6 +1,10 @@
 # 2-5 的澄闪已经落地，为什么第一张截图没认出来？
 
-2-5 的两次对照演习中，澄闪放上左上高台后，卡片都消失了，部署余位也从 2 减到 1。程序还要在目标格附近找到蓝色血条，第一张截图两次都没找到，等到第二张才确认。遇到这种情况，先要分清是干员没放上去，还是程序在错误的位置找人。
+2-5 的两次对照演习中，澄闪放上左上高台后，卡片都消失了，部署余位也从 2 减到 1。程序还要在目标格附近找到蓝色血条，两次都要等到第二张截图才确认落地。遇到这种情况，先要分清是干员没放上去，还是程序在错误的位置找人。
+
+![澄闪落地后的同一张截图。原版预测点和蓝条中点水平相差 24.5 像素，超出 24 像素容差。校准后相差 0.5 像素，首帧就能确认。](figures/camera.png)
+
+左右两图取自[原版第一局的第 117 帧](figures/frames.csv)。[蓝条判定](../../ark/round2_maps.py)要求横、纵偏差各不超过 24 像素。原版找到了蓝条，但水平偏差超出上限 0.5 像素，因而没有确认落地。校准后横、纵偏差分别为 0.5 和 2 像素。下表另算拖动时的选向框偏差，两个视角的坐标不同。
 
 ## 用前三次成功部署校准后面的落点
 
@@ -46,7 +50,7 @@ python -m unittest tests.test_d_camera
 python -c "import csv; rows=list(csv.DictReader(open('docs/d-vision/camera.csv'))); print({k:sum(int(r[k]) for r in rows) for k in ('attempts','before','after','gained','lost')})"
 ```
 
-完整复算需要包含 `events.jsonl` 和对应原图的本地演习目录，原图未随本分支发布。运行 `python -m evolution.d_camera_audit 原始演习目录` 可校验每张所用原图的摘要，向标准输出写出同格式计数。`switched` 表示本局是否切换投影，`before_occupied` 和 `after_occupied` 是两种投影在部署前检出占位的次数。
+完整复算需要包含 `events.jsonl` 和对应原图的本地演习目录，完整原图留在本机。运行 `python -m evolution.d_camera_audit 原始演习目录` 可校验每张所用原图的摘要，向标准输出写出同格式计数。`switched` 表示本局是否切换投影，`before_occupied` 和 `after_occupied` 是两种投影在部署前检出占位的次数。
 
 接入使用第二轮地图的串行演习时，在已有的 `round2.profile()` 环境中，给已有的 `trial.run()` 包一层即可。公开版本从原执行器的 `observe("feedback")` 直接取帧，不依赖本地 MuMu 适配器缓存。
 
