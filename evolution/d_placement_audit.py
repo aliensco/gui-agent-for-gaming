@@ -5,6 +5,7 @@ import csv
 import hashlib
 import json
 import sys
+from functools import partial
 from pathlib import Path
 
 import cv2
@@ -39,8 +40,10 @@ def check(im, dest, edge):
             return {}
 
 
-def selectors(root):
+def selectors(root, *, wide=False):
     """从每次拖动收据找目标，完整框优先，统计额外确认与原确认丢失。"""
+    baseline = extended_face if wide else edge_face.edge_face
+    candidate = partial(extended_face, wide=True) if wide else extended_face
     for batch in ("night", "coach", "transfer-coach"):
         for record in sorted((root / batch / "games").glob("*/*/*/events.jsonl")):
             folder = record.parent
@@ -55,10 +58,10 @@ def selectors(root):
                 ):
                     continue
                 im = load(folder, event)
-                original = check(im, pos, edge_face.edge_face)
-                extended = check(im, pos, extended_face)
+                original = check(im, pos, baseline)
+                extended = check(im, pos, candidate)
                 shifted = (pos[0] - 90, pos[1])
-                negative = check(im, shifted, extended_face)
+                negative = check(im, shifted, candidate)
                 yield dict(
                     batch=batch,
                     group=folder.parents[1].name,
@@ -80,9 +83,10 @@ def selectors(root):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("root", type=Path)
+    cli.add_argument("--wide", action="store_true", help="对照原有边缘恢复和新增的右侧大选向框恢复")
     args = cli.parse_args()
     cv2.setNumThreads(1)
-    rows = list(selectors(args.root))
+    rows = list(selectors(args.root, wide=args.wide))
     if not rows:
         raise ValueError("没有对应的留档")
     output = csv.DictWriter(sys.stdout, fieldnames=list(rows[0]), lineterminator="\n")

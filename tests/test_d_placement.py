@@ -61,3 +61,25 @@ class Placement(unittest.TestCase):
                     pass
                 raise RuntimeError("中止")
         self.assertIs(edge_face.edge_face, original)
+
+    def test_large_right_requires_explicit_opt_in_and_clear_geometry(self):
+        im = np.zeros((720, 1280, 3), np.uint8)
+        box = np.int32([[1008, 191], [778, 430], [1129, 700], [1364, 385]])
+        cv2.polylines(im, [box], True, (255,) * 3, 3)
+        dest = (1060, 410)
+        original = edge_face.edge_face
+        with extended_selectors():
+            with self.assertRaises(ValueError):
+                edge_face.edge_face(im, dest)
+        with extended_selectors(wide=True):
+            g = edge_face.edge_face(im, dest)
+            self.assertTrue(g["aligned"])
+            self.assertEqual(g["reconstructed"], "right")
+            self.assertEqual(g["limit_px"], 32)
+            self.assertFalse(edge_face.edge_face(im, (1140, 410))["aligned"])
+            with self.assertRaises(ValueError):
+                edge_face.edge_face(np.minimum(im, 220), dest)
+            im[350:470, :900] = 0
+            with self.assertRaises(ValueError):
+                edge_face.edge_face(im, dest)
+        self.assertIs(edge_face.edge_face, original)

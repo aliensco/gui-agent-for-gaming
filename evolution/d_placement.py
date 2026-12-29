@@ -1,6 +1,7 @@
 """可选的右侧和下沿选向框恢复。只读取已有图像和状态，不发出操作。"""
 
 from contextlib import contextmanager
+from functools import partial
 from unittest.mock import patch
 
 import cv2
@@ -11,7 +12,7 @@ from ark.edge_face import _alignment, _clipped
 from ark.edge_face import edge_face as _standard
 
 
-def _right(im, dest):
+def _right(im, dest, *, wide=False):
     for threshold in (235, 210):
         mask = cv2.inRange(im, (threshold,) * 3, (255,) * 3)
         if threshold == 210:
@@ -28,7 +29,22 @@ def _right(im, dest):
                 and 1250 <= a <= 12500
             ):
                 continue
-            corners = _clipped(np.rot90(labels == i), True)
+            rotated = np.rot90(labels == i)
+            corners = _clipped(rotated, True)
+            if (
+                corners is None
+                and wide
+                and threshold == 235
+                and 480 <= w <= 560
+                and h >= 470
+                and 2500 <= a <= 9500
+            ):
+                # 近景右缘只扩展清晰的原始白框，不对形态学补线图放宽。
+                corners = _clipped(rotated, True, max_area=165000)
+                if corners is not None:
+                    dy, dx = np.ptp(corners, axis=0)
+                    if not (545 <= dx <= 620 and 1.00 <= dx / dy <= 1.23):
+                        continue
             if corners is None:
                 continue
             # 逆转九十度，恢复为上、左、下、右，保留裁出画面的角点。
@@ -72,7 +88,7 @@ def _near_bottom(im, dest):
     return g
 
 
-def extended_face(im, dest):
+def extended_face(im, dest, *, wide=False):
     """原识别器无结果后调用，缺少明确几何证据时中止。"""
     try:
         return _standard(im, dest)
@@ -80,7 +96,7 @@ def extended_face(im, dest):
         if im.shape != (720, 1280, 3) or im.dtype != np.uint8:
             raise
     if dest[0] >= 970:
-        right = _right(im, dest)
+        right = _right(im, dest, wide=wide)
         if right is not None:
             return right
     if 470 <= dest[1] <= 564:
@@ -89,9 +105,10 @@ def extended_face(im, dest):
 
 
 @contextmanager
-def extended_selectors():
+def extended_selectors(*, wide=False):
     """仅当前串行演习允许恢复边缘框，Transfer 原有的偏格拦截和禁止补滑保持不变。"""
     if edge_face.edge_face is not _standard:
         raise ValueError("不可叠加多个选向框识别器")
-    with patch.object(edge_face, "edge_face", extended_face):
+    handler = partial(extended_face, wide=True) if wide else extended_face
+    with patch.object(edge_face, "edge_face", handler):
         yield
