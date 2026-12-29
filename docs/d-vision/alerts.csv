@@ -1,0 +1,7 @@
+group,stage,run,frames,original,replay,ground_on,extra_ground_when_off,different,changed_frames,first_original,first_replay
+pilot-air,2-4,1,128,0,0,0,0,0,,,
+pilot-air,2-6,1,141,0,0,0,3,0,,,
+pilot-air,3-1,1,164,26,26,0,2,0,,159,159
+pilot-air,3-1,2,165,26,27,0,0,1,179,160,160
+pilot-radar,2-6,1,483,65,67,1,0,2,504 506,356,356
+pilot-radar,2-6,2,492,67,69,1,0,2,456 514,357,357
