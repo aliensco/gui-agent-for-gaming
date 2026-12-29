@@ -4,6 +4,30 @@
 
 在官服演习中，先用截图识别费用、卡栏、耐久与地形。空间角色筛选可部署位置，费用角色确定出人顺序与预留，执行器复拍当前局面并校验输入。下一步取决于费用变化、卡片消失、血条与部署余位等回执。地图、干员库和可选方向来自已标定的范围。
 
+## D 岗补充实验
+
+[2-5 的澄闪已经落地，为什么第一张截图没认出来？](docs/d-vision/camera.md) 用已经站稳的三名干员校准画面，重复两次，澄闪都从第二张才确认变成第一张就确认。
+
+[在 MuMu 上把读帧中位耗时降到 48 毫秒](docs/d-vision/capture.md) 同机交替测了三种读图方式，另外五局的 814 帧中有 784 帧低于 100 毫秒。文中保留了最慢帧和失败局。
+
+[拖到边缘的干员，怎样确认落点？](docs/d-vision/placement.md) 在 513 张选向截图中多确认 52 张，保留原有的 32 像素偏格限制。
+
+[为什么读一帧只要几十毫秒，观察战场却要半秒？](docs/d-vision/sampling.md) 缩短轮询等待后，三关的观察间隔中位数降至 207–211 毫秒。另取 63 张原图单独测量，PNG 编码耗时中位数下降约 25%。
+
+投影与读帧对照沿用已有战术选择，选向实验用旧局截图复算。短轮询组和对照组三关都为三星。以上结果与原报告的 80 局分开统计，默认设置不变。
+
+在已校验地图和编队的独立演习中，可以按需选择以下模块。示例放在已有的 `round2.profile()` 作用域内，各选项可单独移除。MuMu 的共享读帧需要对应的设备适配器，接入方法见[读帧说明](docs/d-vision/capture.md)。
+
+```python
+from ark import round2
+from evolution.d_camera import calibrate
+from evolution.d_placement import extended_selectors
+from evolution.d_sampling import sampling
+
+with calibrate(trial, round2), extended_selectors(), sampling(trial):
+    trial.run()
+```
+
 ## 先看一次实战
 
 ![3-1 第八次部署后的回执](runs/lanes3/runs/lane-31-3/068-feedback.png)

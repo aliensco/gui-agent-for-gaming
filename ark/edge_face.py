@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 
 
-def _clipped(mask, top):
+def _clipped(mask, top, *, max_area=145000):
     border = 0 if top else 719
     ends = np.flatnonzero(mask[border])
     runs = np.split(ends, np.flatnonzero(np.diff(ends) > 1) + 1)
@@ -32,7 +32,7 @@ def _clipped(mask, top):
         return None
     vertices = np.array([hidden, left, apex, right] if top else [apex, left, hidden, right])
     polygon = np.rint(vertices).astype(np.int32)
-    if not cv2.isContourConvex(polygon) or not 65000 <= cv2.contourArea(polygon) <= 145000:
+    if not cv2.isContourConvex(polygon) or not 65000 <= cv2.contourArea(polygon) <= max_area:
         return None
     edges = np.rint(np.linspace([left, right, left, right], [*cuts, apex, apex], 80)).astype(int)
     near = cv2.dilate(mask.astype(np.uint8), np.ones((9, 9), np.uint8))
