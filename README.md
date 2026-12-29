@@ -10,12 +10,12 @@
 
 | 实验报告 | 演习截图对比 | 结果 |
 |---|---|---|
-| [边缘选向](docs/d-vision/placement.md) | [2-6 右角](docs/d-vision/figures/right.png) · [3-6 底角](docs/d-vision/figures/bottom.png) | 同一批 513 张截图，确认数从 459 增至 511，容差仍为 32 像素 |
+| [边缘选向](docs/d-vision/placement.md) | [2-6 右角](docs/d-vision/figures/right.png) · [3-6 底角](docs/d-vision/figures/bottom.png) · [3-3 实测](docs/d-vision/figures/near-right.png) | 同一批 513 张截图，确认数从 459 增至 511，容差仍为 32 像素 |
 | [部署坐标校准](docs/d-vision/camera.md) | [2-5 澄闪的蓝条](docs/d-vision/figures/camera.png) | 两次复测都在首帧确认落地，原版都要等到第二帧 |
 | [MuMu 读帧](docs/d-vision/capture.md) | [2-4 凛御银灰部署对照](docs/d-vision/figures/capture.png) | 五关交替测试，读帧中位耗时从 279.92 降至 48.00 毫秒。另测五局，814 帧中有 784 帧低于 100 毫秒 |
 | [观察频率](docs/d-vision/sampling.md) | [2-4 下路的一秒](docs/d-vision/figures/sampling.png) | 三关的观察间隔中位数降至 207–211 毫秒。另测 63 张原图，PNG 编码耗时中位数下降约 25% |
 
-选向和蓝条图在同一张演习截图上对比两版识别结果。读帧和观察频率图取自不同局，按[帧号与原图摘要](docs/d-vision/figures/frames.csv)核对。投影与读帧对照沿用已有战术选择，短轮询组和对照组三关均为三星。以上结果与原报告的 80 局分开统计，默认设置不变。
+2-6、3-6 的选向图和蓝条图在同一帧上对比两版识别结果，3-3 展示两局的选向与部署回执。读帧和观察频率图取自不同局，按[帧号与原图摘要](docs/d-vision/figures/frames.csv)核对。投影与读帧对照沿用已有战术选择，短轮询组和对照组三关均为三星。以上结果与原报告的 80 局分开统计，默认设置不变。
 
 在已校验地图和编队的独立演习中，可以按需选择以下模块。示例放在已有的 `round2.profile()` 作用域内，各选项可单独移除。MuMu 的共享读帧需要对应的设备适配器，接入方法见[读帧说明](docs/d-vision/capture.md)。
 
