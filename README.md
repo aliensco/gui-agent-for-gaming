@@ -12,7 +12,21 @@
 
 [拖到边缘的干员，怎样确认落点？](docs/d-vision/placement.md) 在 513 张选向截图中多确认 52 张，保留原有的 32 像素偏格限制。
 
-投影与读帧对照沿用已有战术选择，选向实验用旧局截图复算。补充实验与原报告的 80 局分开统计，原有入口和默认设置不变。
+[为什么读一帧只要几十毫秒，观察战场却要半秒？](docs/d-vision/sampling.md) 缩短轮询等待后，三关的观察间隔中位数降至 207–211 毫秒。另取 63 张原图单独测量，PNG 编码耗时中位数下降约 25%。
+
+投影与读帧对照沿用已有战术选择，选向实验用旧局截图复算。短轮询组和对照组三关都为三星。以上结果与原报告的 80 局分开统计，默认设置不变。
+
+在已校验地图和编队的独立演习中，可以按需选择以下模块。示例放在已有的 `round2.profile()` 作用域内，各选项可单独移除。MuMu 的共享读帧需要对应的设备适配器，接入方法见[读帧说明](docs/d-vision/capture.md)。
+
+```python
+from ark import round2
+from evolution.d_camera import calibrate
+from evolution.d_placement import extended_selectors
+from evolution.d_sampling import sampling
+
+with calibrate(trial, round2), extended_selectors(), sampling(trial):
+    trial.run()
+```
 
 ## 先看一次实战
 

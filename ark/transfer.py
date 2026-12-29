@@ -93,6 +93,7 @@ def scene(stage, im, deployed, image_sha):
 
 
 class Transfer(Pilot):
+    sample_interval = 0.36
     minimum_drag_ms = 1250
     max_seconds = 172
     drag_ms_per_pixel = 2.15
@@ -320,7 +321,7 @@ class Transfer(Pilot):
         self.start_once()
         last = 0
         while time.monotonic() - self.started < self.max_seconds:
-            time.sleep(0.36 if self.autoplay else 0.72)
+            time.sleep(self.sample_interval if self.autoplay else 0.72)
             im = self.observe("probe", False)
             t = time.monotonic() - self.started
             failure = Path("runs/ark-p16/020-transition.png")
