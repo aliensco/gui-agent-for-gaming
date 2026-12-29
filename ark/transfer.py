@@ -317,6 +317,12 @@ class Transfer(Pilot):
             self.model.discard(action)
             self.log("stale", action=action)
 
+    def process_view(self, im):
+        self.save_frame(im, "view")
+        self.log("view", hud=read_hud(im))
+        if self.autoplay:
+            self.advance(im)
+
     def run(self):
         self.start_once()
         last = 0
@@ -365,18 +371,15 @@ class Transfer(Pilot):
                 self.log("battle", hud=read_hud(im), anchors=anchors(self.stage, im))
                 continue
             if self.autoplay or t - last >= 6:
-                self.save_frame(im, "view")
                 last = t
-                self.log("view", hud=read_hud(im))
-                if self.autoplay:
-                    try:
-                        self.advance(im)
-                    except (BrainError, ValueError) as exc:
-                        self.autoplay = False
-                        self.log(
-                            "input_stop", reason=str(exc)[:110], trace=getattr(exc, "trace", {})
-                        )
-                        print("input_stop", str(exc)[:110], flush=True)
+                try:
+                    self.process_view(im)
+                except (BrainError, ValueError) as exc:
+                    self.autoplay = False
+                    self.log(
+                        "input_stop", reason=str(exc)[:110], trace=getattr(exc, "trace", {})
+                    )
+                    print("input_stop", str(exc)[:110], flush=True)
         self.log("timeout")
 
 

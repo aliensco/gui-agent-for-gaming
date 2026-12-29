@@ -1,0 +1,1 @@
+{"features": ["can_act", "near_open", "nearby", "lost", "casualty", "target_ready", "newly_lit", "holding", "due"], "examples": 384, "tree": [0, [2, [3, [4, [6, [8, 0, 1], 1], 1], 1], 1], [3, [4, [5, [1, [7, [6, [2, [8, 0, 1], 1], 2], [2, [6, [8, 0, 1], 1], 1]], 2], 2], 2], 2]]}
