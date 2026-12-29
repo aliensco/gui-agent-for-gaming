@@ -88,7 +88,7 @@ def _near_bottom(im, dest):
     return g
 
 
-def extended_face(im, dest, *, wide=False):
+def extended_face(im, dest, *, wide=False, bar_corner=False):
     """原识别器无结果后调用，缺少明确几何证据时中止。"""
     try:
         return _standard(im, dest)
@@ -100,15 +100,24 @@ def extended_face(im, dest, *, wide=False):
         if right is not None:
             return right
     if 470 <= dest[1] <= 564:
-        return _near_bottom(im, dest)
+        try:
+            return _near_bottom(im, dest)
+        except ValueError:
+            if not bar_corner:
+                raise
+            from .d_bar_corner import bar_corner as recover
+
+            return recover(im, dest)
     raise ValueError("目标与可恢复的屏幕边缘不符")
 
 
 @contextmanager
-def extended_selectors(*, wide=False):
+def extended_selectors(*, wide=False, bar_corner=False):
     """仅当前串行演习允许恢复边缘框，Transfer 原有的偏格拦截和禁止补滑保持不变。"""
     if edge_face.edge_face is not _standard:
         raise ValueError("不可叠加多个选向框识别器")
     handler = partial(extended_face, wide=True) if wide else extended_face
+    if bar_corner:
+        handler = partial(extended_face, wide=wide, bar_corner=True)
     with patch.object(edge_face, "edge_face", handler):
         yield

@@ -40,10 +40,13 @@ def check(im, dest, edge):
             return {}
 
 
-def selectors(root, *, wide=False):
+def selectors(root, *, wide=False, bar_corner=False):
     """从每次拖动收据找目标，完整框优先，统计额外确认与原确认丢失。"""
     baseline = extended_face if wide else edge_face.edge_face
     candidate = partial(extended_face, wide=True) if wide else extended_face
+    if bar_corner:
+        baseline = partial(extended_face, wide=wide)
+        candidate = partial(extended_face, wide=wide, bar_corner=True)
     for batch in ("night", "coach", "transfer-coach"):
         for record in sorted((root / batch / "games").glob("*/*/*/events.jsonl")):
             folder = record.parent
@@ -84,9 +87,12 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("root", type=Path)
     cli.add_argument("--wide", action="store_true", help="对照原有边缘恢复和新增的右侧大选向框恢复")
+    cli.add_argument(
+        "--bar-corner", action="store_true", help="只比较是否分离卡栏白线，wide 在两组保持一致"
+    )
     args = cli.parse_args()
     cv2.setNumThreads(1)
-    rows = list(selectors(args.root, wide=args.wide))
+    rows = list(selectors(args.root, wide=args.wide, bar_corner=args.bar_corner))
     if not rows:
         raise ValueError("没有对应的留档")
     output = csv.DictWriter(sys.stdout, fieldnames=list(rows[0]), lineterminator="\n")
