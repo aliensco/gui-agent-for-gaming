@@ -1,0 +1,15 @@
+用途,组别,关卡,局号,文件名,相对观察时间_ms,原图_sha256
+右侧选向,door,2-6,2,069-selector.png,,1fdb74f36ccc4256d3dede03383c98a8c7df9307d4267708aa6996925b12d787
+底边选向,ds-full-both-v2,3-6,3,010-frozen-selector.png,,b4402ed3e32bb960b866c8c567880a68be82a0d7e653a52747e5f5f3c66f4507
+澄闪首次回执,original,2-5,1,117-feedback.png,,134977448a3c8be4c6e203357c5b0a50bdd9a82ab52fdcec21715fe5278d94b0
+拖动前复拍,normal,2-4,1,006-pre-drop.png,,7901c4276d469a260bd3e70f8025b8e3be46ef311bfff0208336d6e2d35de541
+中止后观察,normal,2-4,1,007-view.png,,4eb417f90396f19112da6fa561af0b4d54403d2f746cff16831e5690fbab8aa3
+拖动前复拍,quick,2-4,1,006-pre-drop.png,,1b8c8c00eeeb43e39818cccd38f0cac4aad45ee145a50cde84754ec514743c9f
+落地回执,quick,2-4,1,008-feedback.png,,7f4b7118d604ff01a6c7d2df79a7d9fba85d6d4d282a781c5ac1ee13fffb7dc9
+下路连续观察,pilot-air,2-4,1,016-view.png,0,7a84c8a641c974958d3967e10387875f4d79ca2e46ebcfb115ed03b99d94c179
+下路连续观察,pilot-air,2-4,1,017-view.png,623,500bb8551ab0cf204a1764086e185c35403b7155e996f26fdae636872c8a397e
+下路连续观察,pilot-scan,2-4,1,028-view.png,0,08581099da0e0e8789a9cc934f26e080cf7a37037d0d2bb7dcad9ab5d2adf0b0
+下路连续观察,pilot-scan,2-4,1,029-view.png,200,66604fb903a2b1ec38077611de96814f77e86f9121fc8b07f59d8524ad3b00d5
+下路连续观察,pilot-scan,2-4,1,030-view.png,404,9f7ba4b746b3fc92d5ca65ae503e34956b7017ec50b54c8d429e943a632dbf0d
+下路连续观察,pilot-scan,2-4,1,031-view.png,613,185da246dd60887a65a0a7847d3f357df8452247e4fec84faa69c640d5c77cf2
+下路连续观察,pilot-scan,2-4,1,032-view.png,813,7241de8f4fd049a39d5ba915feccdb3fc702e2b63f1ed41ea8314c26e6a8cbe6
