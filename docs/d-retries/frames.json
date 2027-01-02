@@ -1,0 +1,102 @@
+{
+  "gate-1.png": {
+    "image": "081-view.png",
+    "sha256": "893abe85f81657143a87e65519c6f1275137d6ed7f5530f3804a87be4581c752",
+    "log": "de325400e3719cc176e199ff95153b9acac36d57c64f77bb5d52f60a160345cf"
+  },
+  "gate-2.png": {
+    "image": "093-view.png",
+    "sha256": "f67cb72a421ee1d162a3a30b5614e2f6e2f2e5537de6963e3baa2ad0c3ed3c61",
+    "log": "66ae7676a3fe4ff8b4b8af8fabfc3e8bdfa68a7aae8810d6f6386e467fe5826c"
+  },
+  "before.png": {
+    "image": "108-view.png",
+    "sha256": "b55b2afe57a8d14235b2175cf8e97552f00dcd704a56e34b4abd4e0249d2afd1",
+    "log": "721a5c5a7055b5eeac6854d0152109f7db6a8b0206c6c53231877fdbfcfddfd0"
+  },
+  "after.png": {
+    "image": "107-view.png",
+    "sha256": "f7f2358d9a7efdef92d5278c6e7fc8f420317e3b1f0c45f34fbe6a7b2079e24f",
+    "log": "74b41b98f54146a17ae6e82e7d6360cfe66aeed4922e941cc58e3b1920548bf2"
+  },
+  "stars-seven7-win-align-1-1.png": {
+    "image": "1169-settlement.png",
+    "sha256": "8d8374b2dc1deb3660d74833a1beca8fc8b36fe1789967a984b9b4a9ccba14a5",
+    "log": "74b41b98f54146a17ae6e82e7d6360cfe66aeed4922e941cc58e3b1920548bf2"
+  },
+  "stars-seven7-win-align-1-2.png": {
+    "image": "1170-settlement.png",
+    "sha256": "153527f820080d6c0312cfda0c6e6df7e5fdf03c1d1a7b8e55c306a5872ee232",
+    "log": "74b41b98f54146a17ae6e82e7d6360cfe66aeed4922e941cc58e3b1920548bf2"
+  },
+  "stars-seven7-win-align-2-1.png": {
+    "image": "1235-settlement.png",
+    "sha256": "5aa5fc5972cc14710b2ce907da8b04ddb4161b798ecad51ed10b2325b36c12fb",
+    "log": "4c34405583926d2703fe96755a8b713626f4ee206f9ffaac0a07f5d0346a9a58"
+  },
+  "stars-seven7-win-align-2-2.png": {
+    "image": "1236-settlement.png",
+    "sha256": "ca17e918a7957259a372b63cef99f5c2ae15dbeb738c76bf8647fef7a458900c",
+    "log": "4c34405583926d2703fe96755a8b713626f4ee206f9ffaac0a07f5d0346a9a58"
+  },
+  "approach.png": {
+    "image": "084-view.png",
+    "sha256": "4588d3cc44e8e54bd7ab2bf193677705da03b871b0aca9797410b21d9812494a",
+    "log": "b4f47d3be52ffc9d80ee2198075da4cec81373f8bbcf4a98653e4f96bb9b0783"
+  },
+  "entry.png": {
+    "image": "085-view.png",
+    "sha256": "2d8d381de2624c4a53683d85b474a6018fccc792e8e050188ea4f94bc00b8332",
+    "log": "b4f47d3be52ffc9d80ee2198075da4cec81373f8bbcf4a98653e4f96bb9b0783"
+  },
+  "early.png": {
+    "image": "121-view.png",
+    "sha256": "d6184d5a8e2c60cf77a1679c08eb12231ee660584b3ea689dcb4dce9a17be1e9",
+    "log": "e7be0c8eb57a5c86b3d1b8f87ac00bb14aa2ad7a63968de4c89fd081d8bcaf57"
+  },
+  "motion.png": {
+    "image": "121-view.png",
+    "sha256": "7741e1a40916ad3fea73f3c09d9074f94d9ef3d83c7af531cc086347c646941c",
+    "log": "09ad3378ae3e57d8e9cc18ecb2bff645531827fe9c6499d01f3464fe0431c75b"
+  },
+  "stars-genH51-early-flow-1-1.png": {
+    "image": "884-settlement.png",
+    "sha256": "373c77f1d02623455d9930f949ad44af6c01e0068e8882724803545fd1652766",
+    "log": "09ad3378ae3e57d8e9cc18ecb2bff645531827fe9c6499d01f3464fe0431c75b"
+  },
+  "stars-genH51-early-flow-1-2.png": {
+    "image": "885-settlement.png",
+    "sha256": "d1e87b47c09373a47db36c296d68568949352a5f69e7810b6750b18bba2976f8",
+    "log": "09ad3378ae3e57d8e9cc18ecb2bff645531827fe9c6499d01f3464fe0431c75b"
+  },
+  "stars-genH51-win-1-1.png": {
+    "image": "1018-settlement.png",
+    "sha256": "2ee108702cde326f38ef82f71e03eb2b5f917bdf46008dde27009d6f544474e3",
+    "log": "f67a0e874efb2fbab5e2a8b5c5b802d517e97a2b0fb4f022026828c6744842c8"
+  },
+  "stars-genH51-win-1-2.png": {
+    "image": "1019-settlement.png",
+    "sha256": "234dee3949740b9a5786ce982bc2492d47f751ade6069c8632f7e3ce8f153cd3",
+    "log": "f67a0e874efb2fbab5e2a8b5c5b802d517e97a2b0fb4f022026828c6744842c8"
+  },
+  "stars-genH51-win-align-1-1.png": {
+    "image": "1007-settlement.png",
+    "sha256": "00fa1e3e2140ccf3aadbff1e5d41c589efbcef5dcfccdb4cfd41445c7cf34f13",
+    "log": "5b529aa02809ab0c48ee76bc4dc569ac70ed12b04ab08983079c04997d43e837"
+  },
+  "stars-genH51-win-align-1-2.png": {
+    "image": "1008-settlement.png",
+    "sha256": "affd8d1d113a97ebf28e33cf7bc351cc107ec2f474d253f675ce939b48eaddcc",
+    "log": "5b529aa02809ab0c48ee76bc4dc569ac70ed12b04ab08983079c04997d43e837"
+  },
+  "stars-genH51-win-align-2-1.png": {
+    "image": "1009-settlement.png",
+    "sha256": "49d892f49ccf73d7a1be6b5c4bdf28de9b9d72363baa8cb39fdf45e6fb93fb50",
+    "log": "7907075034d49478fab7ea57ef35443595f1f460d34426b6cb90b59b053f3dab"
+  },
+  "stars-genH51-win-align-2-2.png": {
+    "image": "1010-settlement.png",
+    "sha256": "2928b12c3a022536315b5406fb662b0c3acba416bf09580c4358a4a5f2eae201",
+    "log": "7907075034d49478fab7ea57ef35443595f1f460d34426b6cb90b59b053f3dab"
+  }
+}

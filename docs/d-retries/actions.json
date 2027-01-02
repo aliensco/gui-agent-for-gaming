@@ -1,0 +1,2470 @@
+{
+  "fcfed682b6c24a601e409cc19ec51f113fec02978ad87daca80aae0aa229f217": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        1
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 14
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        10,
+        7
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 23
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        7,
+        1
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 2,
+      "cost": 11
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        9,
+        1
+      ],
+      "direction": "right",
+      "slots": 7,
+      "life": 1,
+      "kills": 5,
+      "cost": 21
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        10,
+        4
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 1,
+      "kills": 5,
+      "cost": 16
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 1,
+      "kills": 5,
+      "cost": 19
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        10,
+        6
+      ],
+      "direction": "right",
+      "slots": 4,
+      "life": 1,
+      "kills": 7,
+      "cost": 20
+    },
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        1
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 1,
+      "kills": 7,
+      "cost": 16
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        11,
+        6
+      ],
+      "direction": "left",
+      "slots": 4,
+      "life": 1,
+      "kills": 7,
+      "cost": 23
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        7
+      ],
+      "direction": "up",
+      "slots": 5,
+      "life": 1,
+      "kills": 10,
+      "cost": 22
+    }
+  ],
+  "d2d362942902383125e27228628a30afa1c192656c00f6dcf45ee9fd20be9179": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 15
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        6,
+        2
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 14
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        10,
+        7
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 28
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "up",
+      "slots": 7,
+      "life": 2,
+      "kills": 3,
+      "cost": 17
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 6,
+      "life": 1,
+      "kills": 5,
+      "cost": 19
+    }
+  ],
+  "cbdc13fc2107901061b3e12950d1a606564d82d69b739c1b12cec516deaad625": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        1
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 14
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 1,
+      "kills": 2,
+      "cost": 19
+    }
+  ],
+  "8f9352b0e167b79d09833ff6b8386192ea2382954e91fe85967434bd9e4c1933": [
+    {
+      "operator": "伊内丝",
+      "tile": [
+        9,
+        1
+      ],
+      "direction": "down",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 15
+    },
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        1
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 8
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "right",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 14
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        1
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 1,
+      "kills": 2,
+      "cost": 22
+    }
+  ],
+  "6fcf126a2e318509daf84c109d1528d8946c2696982a4e2fa8e197d64746d5f1": [
+    {
+      "operator": "伊内丝",
+      "tile": [
+        9,
+        1
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 15
+    },
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        1
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 9
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "right",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 14
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        1
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 1,
+      "kills": 2,
+      "cost": 21
+    }
+  ],
+  "2cd78d1cbfc7ced76777cb9de388aa6617facde6c9b375337090c8914bcc8aa2": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        5
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        1,
+        4
+      ],
+      "direction": "down",
+      "slots": 6,
+      "life": 1,
+      "kills": 1,
+      "cost": 21
+    }
+  ],
+  "29e262295097cbf998bb027e9f88ee0a106cd77dbc89f7b4368cec42491fcee2": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "down",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "up",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "down",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 22
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "slots": 6,
+      "life": 1,
+      "kills": 1,
+      "cost": 11
+    }
+  ],
+  "13ad1513ec07cc74c10236d5f687538340b4654038ebb43feda3c62b10b28c89": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "down",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 12
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        1,
+        4
+      ],
+      "direction": "down",
+      "slots": 6,
+      "life": 1,
+      "kills": 1,
+      "cost": 22
+    }
+  ],
+  "de325400e3719cc176e199ff95153b9acac36d57c64f77bb5d52f60a160345cf": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 12
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        1,
+        4
+      ],
+      "direction": "down",
+      "slots": 6,
+      "life": 1,
+      "kills": 1,
+      "cost": 23
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        2,
+        1
+      ],
+      "direction": "down",
+      "slots": 5,
+      "life": 1,
+      "kills": 7,
+      "cost": 27
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        1,
+        1
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 1,
+      "kills": 8,
+      "cost": 23
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        3,
+        3
+      ],
+      "direction": "left",
+      "slots": 3,
+      "life": 1,
+      "kills": 10,
+      "cost": 22
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "left",
+      "slots": 2,
+      "life": 1,
+      "kills": 11,
+      "cost": 23
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        4,
+        3
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 1,
+      "kills": 15,
+      "cost": 24
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 1,
+      "kills": 51,
+      "cost": 99
+    },
+    {
+      "operator": "铃兰",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 1,
+      "kills": 59,
+      "cost": 99
+    },
+    {
+      "operator": "澄闪",
+      "tile": [
+        6,
+        5
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 1,
+      "kills": 67,
+      "cost": 99
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        2,
+        4
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 1,
+      "kills": 75,
+      "cost": 99
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        3,
+        4
+      ],
+      "direction": "left",
+      "slots": 2,
+      "life": 1,
+      "kills": 75,
+      "cost": 99
+    },
+    {
+      "operator": "铃兰",
+      "tile": [
+        6,
+        1
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 1,
+      "kills": 76,
+      "cost": 88
+    },
+    {
+      "operator": "澄闪",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 1,
+      "kills": 82,
+      "cost": 99
+    },
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "down",
+      "slots": 1,
+      "life": 1,
+      "kills": 84,
+      "cost": 76
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 1,
+      "kills": 88,
+      "cost": 79
+    }
+  ],
+  "66ae7676a3fe4ff8b4b8af8fabfc3e8bdfa68a7aae8810d6f6386e467fe5826c": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 10
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "down",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 22
+    }
+  ],
+  "eda2b2742ed273979bad08bafdab791b6aecc072941a4ea297e515afd8268425": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "down",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 13
+    },
+    {
+      "operator": "德克萨斯",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 12
+    },
+    {
+      "operator": "圣聆初雪",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "right",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 23
+    },
+    {
+      "operator": "遥",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "right",
+      "slots": 6,
+      "life": 2,
+      "kills": 0,
+      "cost": 14
+    },
+    {
+      "operator": "维什戴尔",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 5,
+      "life": 1,
+      "kills": 4,
+      "cost": 26
+    }
+  ],
+  "721a5c5a7055b5eeac6854d0152109f7db6a8b0206c6c53231877fdbfcfddfd0": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 13
+    },
+    {
+      "operator": "德克萨斯",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 12
+    },
+    {
+      "operator": "圣聆初雪",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "right",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 23
+    },
+    {
+      "operator": "遥",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "right",
+      "slots": 6,
+      "life": 2,
+      "kills": 0,
+      "cost": 14
+    },
+    {
+      "operator": "维什戴尔",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 5,
+      "life": 1,
+      "kills": 4,
+      "cost": 26
+    }
+  ],
+  "74b41b98f54146a17ae6e82e7d6360cfe66aeed4922e941cc58e3b1920548bf2": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 13
+    },
+    {
+      "operator": "德克萨斯",
+      "tile": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 12
+    },
+    {
+      "operator": "遥",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 18
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        2,
+        4
+      ],
+      "direction": "down",
+      "slots": 6,
+      "life": 2,
+      "kills": 0,
+      "cost": 24
+    },
+    {
+      "operator": "维什戴尔",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 5,
+      "life": 2,
+      "kills": 4,
+      "cost": 27
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        2,
+        1
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 2,
+      "kills": 5,
+      "cost": 17
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "up",
+      "slots": 3,
+      "life": 2,
+      "kills": 10,
+      "cost": 28
+    },
+    {
+      "operator": "圣聆初雪",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 2,
+      "kills": 13,
+      "cost": 24
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        1,
+        1
+      ],
+      "direction": "down",
+      "slots": 1,
+      "life": 2,
+      "kills": 17,
+      "cost": 20
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        2,
+        6
+      ],
+      "direction": "up",
+      "slots": 1,
+      "life": 2,
+      "kills": 78,
+      "cost": 99
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        6,
+        5
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 2,
+      "kills": 80,
+      "cost": 94
+    },
+    {
+      "operator": "风笛",
+      "tile": [
+        7,
+        3
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 2,
+      "kills": 82,
+      "cost": 99
+    },
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "down",
+      "slots": 1,
+      "life": 2,
+      "kills": 93,
+      "cost": 99
+    }
+  ],
+  "4c34405583926d2703fe96755a8b713626f4ee206f9ffaac0a07f5d0346a9a58": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        2
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 2,
+      "kills": 0,
+      "cost": 13
+    },
+    {
+      "operator": "德克萨斯",
+      "tile": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 2,
+      "kills": 0,
+      "cost": 12
+    },
+    {
+      "operator": "遥",
+      "tile": [
+        2,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 2,
+      "kills": 0,
+      "cost": 18
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        2,
+        4
+      ],
+      "direction": "down",
+      "slots": 6,
+      "life": 2,
+      "kills": 0,
+      "cost": 24
+    },
+    {
+      "operator": "维什戴尔",
+      "tile": [
+        3,
+        1
+      ],
+      "direction": "down",
+      "slots": 5,
+      "life": 2,
+      "kills": 4,
+      "cost": 26
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        2,
+        1
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 2,
+      "kills": 8,
+      "cost": 18
+    },
+    {
+      "operator": "风笛",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 2,
+      "kills": 10,
+      "cost": 26
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        1,
+        1
+      ],
+      "direction": "down",
+      "slots": 2,
+      "life": 2,
+      "kills": 11,
+      "cost": 21
+    },
+    {
+      "operator": "圣聆初雪",
+      "tile": [
+        2,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 2,
+      "kills": 14,
+      "cost": 25
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        1,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 2,
+      "kills": 77,
+      "cost": 99
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        6,
+        1
+      ],
+      "direction": "left",
+      "slots": 2,
+      "life": 2,
+      "kills": 80,
+      "cost": 99
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        6,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 2,
+      "kills": 80,
+      "cost": 82
+    },
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 2,
+      "kills": 88,
+      "cost": 99
+    },
+    {
+      "operator": "风笛",
+      "tile": [
+        1,
+        3
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 2,
+      "kills": 96,
+      "cost": 99
+    }
+  ],
+  "b4f47d3be52ffc9d80ee2198075da4cec81373f8bbcf4a98653e4f96bb9b0783": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 13
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 1,
+      "kills": 3,
+      "cost": 24
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        8,
+        5
+      ],
+      "direction": "right",
+      "slots": 5,
+      "life": 1,
+      "kills": 6,
+      "cost": 24
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 1,
+      "kills": 6,
+      "cost": 20
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        5,
+        4
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 1,
+      "kills": 8,
+      "cost": 22
+    }
+  ],
+  "b526d1305cdb09bf500ae8c43cdedaadb64e4d7e224350b7a53f5760facb872a": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        1,
+        4
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 10
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "right",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 1,
+      "kills": 2,
+      "cost": 22
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 1,
+      "kills": 6,
+      "cost": 23
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 1,
+      "kills": 6,
+      "cost": 15
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 3,
+      "life": 1,
+      "kills": 8,
+      "cost": 22
+    }
+  ],
+  "e7be0c8eb57a5c86b3d1b8f87ac00bb14aa2ad7a63968de4c89fd081d8bcaf57": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 10
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 2,
+      "kills": 2,
+      "cost": 24
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 2,
+      "kills": 6,
+      "cost": 23
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "right",
+      "slots": 4,
+      "life": 2,
+      "kills": 6,
+      "cost": 16
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "left",
+      "slots": 3,
+      "life": 2,
+      "kills": 8,
+      "cost": 20
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        5,
+        4
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 1,
+      "kills": 11,
+      "cost": 23
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        8,
+        5
+      ],
+      "direction": "left",
+      "slots": 1,
+      "life": 1,
+      "kills": 15,
+      "cost": 21
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 1,
+      "kills": 36,
+      "cost": 99
+    }
+  ],
+  "09ad3378ae3e57d8e9cc18ecb2bff645531827fe9c6499d01f3464fe0431c75b": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 10
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        5
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 3,
+      "kills": 1,
+      "cost": 22
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 3,
+      "kills": 6,
+      "cost": 24
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 3,
+      "kills": 6,
+      "cost": 21
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        5,
+        4
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 3,
+      "kills": 9,
+      "cost": 25
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 10,
+      "cost": 22
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "left",
+      "slots": 2,
+      "life": 3,
+      "kills": 80,
+      "cost": 99
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        5,
+        6
+      ],
+      "direction": "up",
+      "slots": 1,
+      "life": 3,
+      "kills": 80,
+      "cost": 83
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 84,
+      "cost": 98
+    }
+  ],
+  "88bb3fd21d39eb70f084657461f213519b7ba5fe7749506362dc9fa00f70c1a6": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 17
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 2,
+      "kills": 2,
+      "cost": 24
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 2,
+      "kills": 6,
+      "cost": 24
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 2,
+      "kills": 6,
+      "cost": 20
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        8,
+        5
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 2,
+      "kills": 9,
+      "cost": 25
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        5,
+        4
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 1,
+      "kills": 11,
+      "cost": 23
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 1,
+      "kills": 18,
+      "cost": 23
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        6,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 1,
+      "kills": 38,
+      "cost": 99
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "down",
+      "slots": 1,
+      "life": 1,
+      "kills": 40,
+      "cost": 90
+    }
+  ],
+  "f67a0e874efb2fbab5e2a8b5c5b802d517e97a2b0fb4f022026828c6744842c8": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        5
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 15
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 3,
+      "kills": 1,
+      "cost": 22
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 3,
+      "kills": 6,
+      "cost": 24
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 3,
+      "kills": 6,
+      "cost": 20
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        5,
+        4
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 3,
+      "kills": 8,
+      "cost": 24
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 12,
+      "cost": 23
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 16,
+      "cost": 23
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 40,
+      "cost": 99
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 44,
+      "cost": 99
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        4,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 52,
+      "cost": 99
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 65,
+      "cost": 99
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 1,
+      "life": 3,
+      "kills": 67,
+      "cost": 96
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 71,
+      "cost": 91
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        5,
+        6
+      ],
+      "direction": "up",
+      "slots": 1,
+      "life": 3,
+      "kills": 75,
+      "cost": 95
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 84,
+      "cost": 99
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 2,
+      "life": 3,
+      "kills": 88,
+      "cost": 99
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 88,
+      "cost": 71
+    }
+  ],
+  "5b529aa02809ab0c48ee76bc4dc569ac70ed12b04ab08983079c04997d43e837": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        5
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 11
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 16
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 3,
+      "kills": 1,
+      "cost": 22
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 3,
+      "kills": 6,
+      "cost": 24
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 3,
+      "kills": 6,
+      "cost": 20
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        5,
+        4
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 3,
+      "kills": 8,
+      "cost": 22
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 11,
+      "cost": 23
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 16,
+      "cost": 23
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 40,
+      "cost": 99
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 44,
+      "cost": 99
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        4,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 52,
+      "cost": 99
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 64,
+      "cost": 99
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 1,
+      "life": 3,
+      "kills": 67,
+      "cost": 97
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 71,
+      "cost": 92
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        5,
+        6
+      ],
+      "direction": "up",
+      "slots": 1,
+      "life": 3,
+      "kills": 74,
+      "cost": 95
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 83,
+      "cost": 99
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 2,
+      "life": 3,
+      "kills": 88,
+      "cost": 99
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 88,
+      "cost": 72
+    }
+  ],
+  "7907075034d49478fab7ea57ef35443595f1f460d34426b6cb90b59b053f3dab": [
+    {
+      "operator": "桃金娘",
+      "tile": [
+        8,
+        4
+      ],
+      "direction": "left",
+      "slots": 9,
+      "life": 3,
+      "kills": 0,
+      "cost": 10
+    },
+    {
+      "operator": "伊内丝",
+      "tile": [
+        8,
+        5
+      ],
+      "direction": "left",
+      "slots": 8,
+      "life": 3,
+      "kills": 0,
+      "cost": 12
+    },
+    {
+      "operator": "能天使",
+      "tile": [
+        8,
+        3
+      ],
+      "direction": "left",
+      "slots": 7,
+      "life": 3,
+      "kills": 0,
+      "cost": 17
+    },
+    {
+      "operator": "星熊",
+      "tile": [
+        9,
+        5
+      ],
+      "direction": "left",
+      "slots": 6,
+      "life": 3,
+      "kills": 1,
+      "cost": 22
+    },
+    {
+      "operator": "黍",
+      "tile": [
+        9,
+        4
+      ],
+      "direction": "left",
+      "slots": 5,
+      "life": 3,
+      "kills": 6,
+      "cost": 24
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 4,
+      "life": 3,
+      "kills": 6,
+      "cost": 20
+    },
+    {
+      "operator": "艾雅法拉",
+      "tile": [
+        5,
+        4
+      ],
+      "direction": "right",
+      "slots": 3,
+      "life": 3,
+      "kills": 8,
+      "cost": 22
+    },
+    {
+      "operator": "塞雷娅",
+      "tile": [
+        7,
+        4
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 13,
+      "cost": 26
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 16,
+      "cost": 23
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 40,
+      "cost": 99
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 44,
+      "cost": 99
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        4,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 53,
+      "cost": 99
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 64,
+      "cost": 99
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 1,
+      "life": 3,
+      "kills": 67,
+      "cost": 97
+    },
+    {
+      "operator": "夜莺",
+      "tile": [
+        9,
+        3
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 71,
+      "cost": 92
+    },
+    {
+      "operator": "纯烬艾雅法拉",
+      "tile": [
+        5,
+        6
+      ],
+      "direction": "up",
+      "slots": 1,
+      "life": 3,
+      "kills": 74,
+      "cost": 95
+    },
+    {
+      "operator": "乌尔比安",
+      "tile": [
+        6,
+        4
+      ],
+      "direction": "right",
+      "slots": 1,
+      "life": 3,
+      "kills": 83,
+      "cost": 99
+    },
+    {
+      "operator": "逻各斯",
+      "tile": [
+        8,
+        2
+      ],
+      "direction": "down",
+      "slots": 2,
+      "life": 3,
+      "kills": 88,
+      "cost": 99
+    },
+    {
+      "operator": "煌",
+      "tile": [
+        7,
+        5
+      ],
+      "direction": "right",
+      "slots": 2,
+      "life": 3,
+      "kills": 88,
+      "cost": 73
+    }
+  ]
+}
