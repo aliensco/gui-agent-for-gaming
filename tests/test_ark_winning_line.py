@@ -61,3 +61,14 @@ class WinTests(unittest.TestCase):
         self.assertFalse(has_three_stars(".", [dict(event="abort"), dict(event="usage")]))
         frames = [dict(event="frame", image="001-settlement.png")] * 2
         self.assertFalse(has_three_stars(".", frames + [dict(event="usage")]))
+
+    def test_review_compares_facing_and_funding(self):
+        from ark.winning_line import reconsider
+
+        hint = suggest(self.steps, [], self.ctx, 8)
+        self.assertFalse(reconsider(hint, self.steps[0], None))
+        self.assertIn("方向up", reconsider(hint, dict(self.steps[0], direction="left"), None))
+        self.assertIsNone(reconsider(None, None, None))
+        waiting = dict(hint, need=1)
+        self.assertFalse(reconsider(waiting, None, "甲"))
+        self.assertIn("等费", reconsider(waiting, self.steps[0], None))

@@ -135,3 +135,22 @@ def transfer_prompt(rows):
         + "。优先重现这套分路和动作先后，缺人时自己找能承担同类任务的替代。"
         "以当前亮卡、费用、地块、输出范围和敌情为准，必要时等费或改变顺序。"
     )
+
+
+def reconsider(hint, move, wait_for):
+    """若模型首答和本队三星下一手冲突，只在当前原图上请求一次明确复核。"""
+    if not hint:
+        return
+    if hint["need"]:
+        if move is None and wait_for == hint["operator"]:
+            return
+        proposal = f"点名等费，wait_for 填{hint['operator']}，move=null"
+    else:
+        if move and signature(hint) == signature(move):
+            return
+        proposal = f"部署{hint['operator']}，精确坐标{hint['tile']}，方向{hint['direction']}"
+    return (
+        f"刚才首答与本队已验证三星的第{hint['number']}步不一致。"
+        f"请重看同一原图。若没有新威胁，优先原样执行这一步，{proposal}。"
+        "坐标相同也要检查方向。若当前局面确需改变，请明确原因后自主选择。"
+    )
