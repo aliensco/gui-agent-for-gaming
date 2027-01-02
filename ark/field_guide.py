@@ -72,7 +72,7 @@ def route_support(im, stage):
         # A long thin path is evidence; short health bars are downweighted.
         best = 0
         lines = cv2.HoughLinesP(mask, 1, np.pi / 180, 15, minLineLength=34, maxLineGap=7)
-        for a, b, c, d in () if lines is None else lines[:, 0]:
+        for a, b, c, d in () if lines is None else lines.reshape(-1, 4):
             best = max(best, round(float(np.hypot(int(c - a), int(d - b)))))
         values.append([list(tile), best])
     return values

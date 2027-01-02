@@ -17,7 +17,7 @@ def _lines(mask):
     if detected is None:
         return [], []
     segments = []
-    for x, y, u, v in detected[:, 0].astype(float):
+    for x, y, u, v in detected.reshape(-1, 4).astype(float):
         if abs(x - u) < 55:
             continue
         slope = (v - y) / (u - x)
