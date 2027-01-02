@@ -8,8 +8,6 @@ from .spatial_review import options
 
 def has_three_stars(folder, events):
     """复核两张独立登记的结算帧。调用端还须校验同编队、模型、来源和完整战斗回执。"""
-    from ark.transfer_report import star_pixels
-
     if (
         not events
         or events[-1]["event"] != "usage"
@@ -18,6 +16,12 @@ def has_three_stars(folder, events):
         )
     ):
         return False
+    return has_result_pair(folder, events)
+
+
+def has_result_pair(folder, events):
+    from ark.transfer_report import star_pixels
+
     scores = [r for r in events if r["event"] == "frame" and r["image"].endswith("-settlement.png")]
     if len(scores) != 2 or scores[0]["image"] == scores[1]["image"]:
         return False
