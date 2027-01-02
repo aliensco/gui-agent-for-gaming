@@ -9,11 +9,12 @@ from evolution.d_rehearsal import latest
 
 
 class MemoryBrain(Brain):
-    def __init__(self, condition, verified, *, review=True, **kwargs):
+    def __init__(self, condition, verified, *, review=True, opening=None, **kwargs):
         super().__init__("B", **kwargs)
         self.condition = condition
         self.previous = latest(verified, condition)
         self.review = review
+        self.opening = opening if opening and opening.key == condition else None
 
     def decide(self, png, frame_id, state, board, *, condition, slots):
         if condition != self.condition:
@@ -24,6 +25,10 @@ class MemoryBrain(Brain):
     def _query(self, roles, png, context, trace):
         prev = self.previous
         if prev is None:
+            if self.opening and len(self._history) < 6:
+                system, skill = roles["single"]
+                roles = {"single": (system + "\n" + self.opening.prompt(), skill)}
+                trace.update(early_source=self.opening.log, entry_motion=self.opening.motion)
             return super()._query(roles, png, context, trace)
         hint = prev.advise(self.condition, self._history, context, self._slots)
         trace.update(victory_source=prev.log, victory_hint=hint)

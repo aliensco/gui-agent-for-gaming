@@ -2,7 +2,7 @@ import unittest
 from dataclasses import replace
 
 from evolution.d_memory_brain import MemoryBrain
-from evolution.d_rehearsal import Conditions, Victory
+from evolution.d_rehearsal import Conditions, Opening, Victory
 from tests import test_ark_brain as fixtures
 
 
@@ -54,3 +54,16 @@ class Callback(unittest.TestCase):
         current = replace(self.prior, steps=(dict(self.prior.steps[0], **fixtures.FIRST),))
         b = MemoryBrain(self.key, [current], client=fixtures.Stub())
         self.assertEqual(self.act(b)[1]["calls"], 1)
+
+    def test_opening_cannot_override_victory_or_cross_teams(self):
+        note = {"首次掉耐久": [2, 1], "首次空位回升": None, "开局实落": []}
+        prior = Opening(self.key, "earlier", note, {"door": [1, 4], "lane": [[1, 3]]})
+        _, trace = self.act(MemoryBrain(self.key, [], opening=prior, client=fixtures.Stub()))
+        self.assertEqual(trace["early_source"], "earlier")
+        self.assertEqual(trace["entry_motion"]["door"], [1, 4])
+        for old, wins in [
+            (prior, [self.prior]),
+            (replace(prior, key=replace(self.key, stage="other")), []),
+        ]:
+            b = MemoryBrain(self.key, wins, opening=old, client=fixtures.Stub())
+            self.assertNotIn("early_source", self.act(b)[1])

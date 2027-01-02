@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from hashlib import sha256
 from pathlib import Path
 
-from ark import winning_line
+from ark import gate_motion, opening_review, winning_line
 
 
 @dataclass(frozen=True)
@@ -61,6 +61,65 @@ class Victory:
 
 def latest(records, current):
     return max((r for r in records if r and r.key == current), key=lambda r: r.time, default=None)
+
+
+@dataclass(frozen=True)
+class Opening:
+    """可选的同队早期失守复盘。接收执行器已验收的原日志和同一地图的投影。"""
+
+    key: Conditions
+    log: str
+    note: dict
+    motion: dict | None
+
+    @classmethod
+    def read(cls, folder, key, receipt, *, lanes=None, center=None):
+        if (
+            receipt["condition"] != key
+            or receipt["status"] != "有效"
+            or receipt["stars"] not in (0, 2)
+            or receipt["decisions"] < 1
+            or not receipt["autonomous"]
+            or receipt["external_reference"]
+        ):
+            return
+        folder = Path(folder)
+        raw = (folder / "events.jsonl").read_bytes()
+        if sha256(raw).hexdigest() != receipt["log"]:
+            raise ValueError("开局来源有变化")
+        rows = [json.loads(s) for s in raw.splitlines()]
+        if (
+            not rows
+            or rows[-1]["event"] != "usage"
+            or any(r["event"] in ("abort", "timeout", "input_stop", "guard_stop") for r in rows)
+        ):
+            return
+        note = opening_review.evidence(rows)
+        if not note or not all(a[0] in dict(key.gear) for a in note["开局实落"]):
+            return
+        motion = None
+        pair = gate_motion.before_loss(rows)
+        if lanes and center and pair and note["首次掉耐久"]:
+            import cv2
+            import numpy as np
+
+            images = []
+            for rec in pair:
+                f = folder / rec["image"]
+                if f.name != rec["image"] or f.is_symlink():
+                    raise ValueError("门前帧路径有误")
+                data = f.read_bytes()
+                if sha256(data).hexdigest() != rec["sha256"]:
+                    raise ValueError("门前帧与日志不符")
+                im = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_GRAYSCALE)
+                if im is None:
+                    raise ValueError("无法读取门前帧")
+                images.append(im)
+            motion = gate_motion.entering(*images, lanes, center)
+        return cls(key, receipt["log"], note, motion)
+
+    def prompt(self):
+        return opening_review.prompt(self.note) + gate_motion.prompt(self.motion)
 
 
 def replay_sample(folder):
